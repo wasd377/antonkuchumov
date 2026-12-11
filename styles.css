@@ -279,9 +279,10 @@ button {
 .sg-avatar {
   float: left;
   display: block;
-  width: 96px;
-  height: 96px;
+  width: 100px;
+  height: 160px;
   object-fit: cover;
+  object-position: center top;
   margin: 3px 12px 6px 0;
 }
 
