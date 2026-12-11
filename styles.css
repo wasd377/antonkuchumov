@@ -69,7 +69,7 @@ button {
   padding: 10px 12px 24px;
 }
 
-/* Classic Flat Doom ASCII Logo */
+/* Classic Flat Doom ASCII Logo — Sits Directly On Top Menu Line */
 .sg-header {
   margin-bottom: 14px;
 }
@@ -77,14 +77,14 @@ button {
 .sg-logo {
   color: var(--sg-logo);
   font-weight: 400;
-  line-height: 1.15;
+  line-height: 1.05;
   overflow: hidden;
-  margin-bottom: 6px;
+  margin-bottom: 0;
 }
 
 .sg-logo-desktop {
   display: none;
-  font-size: 12px;
+  font-size: 11px;
 }
 
 .sg-logo-mobile {
@@ -92,7 +92,7 @@ button {
   font-size: 12px;
 }
 
-/* Pure ASCII Framing Lines (,---. | ... | +---+ `---') */
+/* Pure ASCII Framing Lines (,____. | ... | |____|) */
 .ascii-rule,
 .ascii-pipe,
 .ascii-sep,
@@ -104,8 +104,17 @@ button {
 .ascii-rule {
   display: flex;
   align-items: baseline;
-  line-height: 1.15;
+  line-height: 0.75;
   overflow: hidden;
+}
+
+.ascii-rule-top {
+  margin-top: -0.45em;
+  margin-bottom: 4px;
+}
+
+.ascii-rule-bottom {
+  margin-top: -0.35em;
 }
 
 .ascii-dashes {
@@ -137,8 +146,8 @@ button {
 }
 
 .ascii-divider {
-  margin-top: 12px;
-  line-height: 1.1;
+  margin-top: 6px;
+  line-height: 0.9;
   overflow: hidden;
   white-space: nowrap;
 }
@@ -318,7 +327,7 @@ button {
 @media (min-width: 560px) {
   .sg-logo-desktop {
     display: block;
-    font-size: 12px;
+    font-size: 11px;
   }
 
   .sg-logo-mobile {
@@ -337,7 +346,7 @@ button {
   }
 
   .sg-logo-desktop {
-    font-size: 13px;
+    font-size: 13.5px;
   }
 
   .sg-columns {
@@ -351,6 +360,6 @@ button {
 
 @media (min-width: 780px) {
   .sg-logo-desktop {
-    font-size: 14px;
+    font-size: 15px;
   }
 }
