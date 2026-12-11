@@ -1,4 +1,12 @@
-/* Authentic SoGamed ASCII Aesthetic — Pure Black, IBM Plex Mono, Zero CSS Borders */
+/* Authentic SoGamed ASCII Aesthetic — Fixedsys 8x16 Logo/Frames + IBM Plex Mono Body */
+
+@font-face {
+  font-family: "Fixedsys Excelsior";
+  src: url("fixedsys.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --sg-bg: #000000;
@@ -69,52 +77,63 @@ button {
   padding: 10px 12px 24px;
 }
 
-/* Classic Flat Doom ASCII Logo — Sits Directly On Top Menu Line */
+/* Classic Flat Doom ASCII Logo — Authentic SoGamed Fixedsys 8x16 Font */
 .sg-header {
   margin-bottom: 14px;
 }
 
 .sg-logo {
+  font-family: "Fixedsys Excelsior", "Fixedsys", "Terminal", monospace;
   color: var(--sg-logo);
   font-weight: 400;
-  line-height: 1.05;
+  font-synthesis: none;
+  line-height: 1;
   overflow: hidden;
   margin-bottom: 0;
+  -webkit-font-smoothing: none;
+  font-smooth: never;
+  text-rendering: optimizeSpeed;
 }
 
 .sg-logo-desktop {
   display: none;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .sg-logo-mobile {
   display: block;
-  font-size: 12px;
+  font-size: 16px;
 }
 
-/* Pure ASCII Framing Lines (,____. | ... | |____|) */
+/* Pure ASCII Framing Lines (,---. | ... | `---') in Fixedsys 16px */
 .ascii-rule,
 .ascii-pipe,
 .ascii-sep,
 .ascii-divider {
+  font-family: "Fixedsys Excelsior", "Fixedsys", "Terminal", monospace;
+  font-size: 16px;
+  font-weight: 400;
+  font-synthesis: none;
   color: var(--sg-ascii);
   user-select: none;
+  -webkit-font-smoothing: none;
+  font-smooth: never;
 }
 
 .ascii-rule {
   display: flex;
   align-items: baseline;
-  line-height: 1.25;
+  line-height: 1;
   overflow: hidden;
 }
 
 .ascii-rule-top {
-  margin-top: -0.72em;
-  margin-bottom: 3px;
+  margin-top: 0;
+  margin-bottom: 2px;
 }
 
 .ascii-rule-bottom {
-  margin-top: -0.55em;
+  margin-top: 2px;
 }
 
 .ascii-dashes {
@@ -125,7 +144,7 @@ button {
 
 .ascii-row {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 0.6ch;
   line-height: 1.48;
@@ -133,6 +152,7 @@ button {
 
 .ascii-pipe {
   flex: 0 0 auto;
+  line-height: 1;
 }
 
 .ascii-row-body {
@@ -146,8 +166,8 @@ button {
 }
 
 .ascii-divider {
-  margin-top: 4px;
-  line-height: 1.25;
+  margin-top: 10px;
+  line-height: 1;
   overflow: hidden;
   white-space: nowrap;
 }
@@ -327,7 +347,7 @@ button {
 @media (min-width: 560px) {
   .sg-logo-desktop {
     display: block;
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .sg-logo-mobile {
@@ -346,7 +366,7 @@ button {
   }
 
   .sg-logo-desktop {
-    font-size: 13.5px;
+    font-size: 16px;
   }
 
   .sg-columns {
@@ -355,17 +375,5 @@ button {
 
   .ascii-divider-mobile {
     display: none;
-  }
-}
-
-@media (min-width: 780px) {
-  .sg-logo-desktop {
-    font-size: 15.5px;
-  }
-}
-
-@media (min-width: 820px) {
-  .sg-logo-desktop {
-    font-size: 16px;
   }
 }
