@@ -78,12 +78,12 @@ button {
 
 .sg-logo-desktop {
   display: none;
-  font-size: 13px;
+  font-size: 9px;
 }
 
 .sg-logo-mobile {
   display: block;
-  font-size: 9px;
+  font-size: 10px;
 }
 
 /* Pure ASCII Framing Lines (,---. | ... | `---') */
@@ -316,7 +316,7 @@ button {
 @media (min-width: 560px) {
   .sg-logo-desktop {
     display: block;
-    font-size: 11px;
+    font-size: 9px;
   }
 
   .sg-logo-mobile {
@@ -330,7 +330,7 @@ button {
   }
 
   .sg-logo-desktop {
-    font-size: 13px;
+    font-size: 11px;
   }
 
   .sg-columns {
@@ -339,5 +339,11 @@ button {
 
   .sg-columns.is-single {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 780px) {
+  .sg-logo-desktop {
+    font-size: 13px;
   }
 }
