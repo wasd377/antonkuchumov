@@ -105,35 +105,32 @@ button {
   font-size: 16px;
 }
 
-/* Pure ASCII Framing Lines (,---. | ... | `---') in Fixedsys 16px */
+/* Pure ASCII Framing Lines (,---. | ... | `---') — Crisp 1px Thin Dashes */
 .ascii-rule,
 .ascii-pipe,
 .ascii-sep,
 .ascii-divider {
-  font-family: "Fixedsys Excelsior", "Fixedsys", "Terminal", monospace;
-  font-size: 16px;
+  font-family: "Courier New", "IBM Plex Mono", monospace;
+  font-size: 13px;
   font-weight: 400;
-  font-synthesis: none;
   color: var(--sg-ascii);
   user-select: none;
-  -webkit-font-smoothing: none;
-  font-smooth: never;
 }
 
 .ascii-rule {
   display: flex;
   align-items: baseline;
-  line-height: 1;
+  line-height: 1.05;
   overflow: hidden;
 }
 
 .ascii-rule-top {
   margin-top: 0;
-  margin-bottom: 2px;
+  margin-bottom: 1px;
 }
 
 .ascii-rule-bottom {
-  margin-top: 2px;
+  margin-top: 1px;
 }
 
 .ascii-dashes {
@@ -167,7 +164,7 @@ button {
 
 .ascii-divider {
   margin-top: 10px;
-  line-height: 1;
+  line-height: 1.05;
   overflow: hidden;
   white-space: nowrap;
 }
