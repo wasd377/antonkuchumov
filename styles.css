@@ -264,7 +264,8 @@ button {
 }
 
 .sg-bullet {
-  color: var(--sg-ascii);
+  color: #ffffff;
+  font-weight: 700;
   flex: 0 0 auto;
   user-select: none;
 }
