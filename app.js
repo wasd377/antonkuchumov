@@ -1,49 +1,6 @@
 (function () {
   "use strict";
 
-  var THEME_STORAGE_KEY = "sg_kuchumov_theme_v1";
-
-  function storageGet(key) {
-    try {
-      return window.localStorage.getItem(key);
-    } catch (_) {
-      return null;
-    }
-  }
-
-  function storageSet(key, value) {
-    try {
-      window.localStorage.setItem(key, value);
-    } catch (_) {
-      // Ignore storage errors in restricted contexts
-    }
-  }
-
-  /* --- Dark / Light theme toggle --- */
-  var themeToggle = document.getElementById("theme-toggle");
-  var currentTheme = storageGet(THEME_STORAGE_KEY) === "light" ? "light" : "dark";
-
-  function applyTheme(theme) {
-    currentTheme = theme === "light" ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", currentTheme);
-    if (themeToggle) {
-      themeToggle.textContent = currentTheme === "dark" ? "Light" : "Dark";
-      themeToggle.title =
-        currentTheme === "dark"
-          ? "Переключить на светлую тему"
-          : "Переключить на тёмную тему";
-    }
-    storageSet(THEME_STORAGE_KEY, currentTheme);
-  }
-
-  applyTheme(currentTheme);
-
-  if (themeToggle) {
-    themeToggle.addEventListener("click", function () {
-      applyTheme(currentTheme === "dark" ? "light" : "dark");
-    });
-  }
-
   /* --- Inline [copy] links --- */
   function copyText(text, onDone) {
     if (navigator.clipboard && navigator.clipboard.writeText) {

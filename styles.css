@@ -1,7 +1,6 @@
-/* Authentic SoGamed ASCII Aesthetic — Zero CSS Borders + Dark/Light Themes */
+/* Authentic SoGamed ASCII Aesthetic — Pure Black, Zero CSS Borders */
 
-:root,
-[data-theme="dark"] {
+:root {
   --sg-bg: #000000;
   --sg-ascii: #6e6e6e;
   --sg-logo: #9a9a9a;
@@ -11,18 +10,6 @@
   --sg-red-hover: #ff664d;
   --sg-text: #d0d0d0;
   --sg-muted: #8a8a8a;
-}
-
-[data-theme="light"] {
-  --sg-bg: #ffffff;
-  --sg-ascii: #8c8c8c;
-  --sg-logo: #333333;
-  --sg-orange: #0055cc;
-  --sg-yellow: #3319cc;
-  --sg-red: #006b7d;
-  --sg-red-hover: #004452;
-  --sg-text: #1a1a1a;
-  --sg-muted: #666666;
 }
 
 *,
@@ -81,17 +68,9 @@ button {
   padding: 10px 12px 24px;
 }
 
-/* 3D Up-Right Extruded ASCII Logo + Bottom-Right Theme Switcher */
+/* 3D Up-Right Extruded ASCII Logo */
 .sg-header {
   margin-bottom: 14px;
-}
-
-.sg-logo-row {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 6px;
 }
 
 .sg-logo {
@@ -99,23 +78,17 @@ button {
   font-weight: 400;
   line-height: 1.1;
   overflow-x: auto;
-  min-width: 0;
+  margin-bottom: 6px;
 }
 
 .sg-logo-desktop {
   display: none;
-  font-size: 9px;
+  font-size: 9.5px;
 }
 
 .sg-logo-mobile {
   display: block;
-  font-size: 9.5px;
-}
-
-.sg-theme-wrap {
-  flex: 0 0 auto;
-  white-space: nowrap;
-  line-height: 1.1;
+  font-size: 11px;
 }
 
 /* Pure ASCII Framing Lines (,---. | ... | +---+ `---') */
@@ -315,7 +288,7 @@ button {
 @media (min-width: 560px) {
   .sg-logo-desktop {
     display: block;
-    font-size: 8.5px;
+    font-size: 9.5px;
   }
 
   .sg-logo-mobile {
@@ -329,7 +302,7 @@ button {
   }
 
   .sg-logo-desktop {
-    font-size: 10.5px;
+    font-size: 12px;
   }
 
   .sg-columns {
@@ -339,6 +312,6 @@ button {
 
 @media (min-width: 780px) {
   .sg-logo-desktop {
-    font-size: 11px;
+    font-size: 13px;
   }
 }
