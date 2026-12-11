@@ -9,20 +9,20 @@
   --sg-yellow: #ffe600;
   --sg-red: #ff3b1f;
   --sg-red-hover: #ff664d;
-  --sg-text: #cccccc;
-  --sg-muted: #969696;
+  --sg-text: #d0d0d0;
+  --sg-muted: #8a8a8a;
 }
 
 [data-theme="light"] {
-  --sg-bg: #f6f5f0;
-  --sg-ascii: #8a867d;
-  --sg-logo: #3d3a34;
-  --sg-orange: #c95d00;
-  --sg-yellow: #c49200;
-  --sg-red: #cc1f0a;
-  --sg-red-hover: #991404;
-  --sg-text: #1c1c1c;
-  --sg-muted: #5a5750;
+  --sg-bg: #ffffff;
+  --sg-ascii: #8c8c8c;
+  --sg-logo: #333333;
+  --sg-orange: #0055cc;
+  --sg-yellow: #3319cc;
+  --sg-red: #006b7d;
+  --sg-red-hover: #004452;
+  --sg-text: #1a1a1a;
+  --sg-muted: #666666;
 }
 
 *,
@@ -278,8 +278,6 @@ button {
 
 .sg-note {
   color: var(--sg-muted);
-  font-size: 12px;
-  line-height: 1.38;
   margin-top: 1px;
 }
 
@@ -296,12 +294,10 @@ button {
 
 .sg-quote {
   color: var(--sg-text);
-  line-height: 1.45;
 }
 
 .sg-quote-author {
   color: var(--sg-muted);
-  font-size: 12px;
   margin-top: 4px;
 }
 
@@ -313,7 +309,6 @@ button {
 .sg-footer-text {
   margin-top: 6px;
   color: var(--sg-muted);
-  font-size: 12px;
 }
 
 @media (min-width: 560px) {
