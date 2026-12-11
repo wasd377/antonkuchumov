@@ -337,4 +337,8 @@ button {
   .sg-columns {
     grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
   }
+
+  .ascii-divider-mobile {
+    display: none;
+  }
 }
