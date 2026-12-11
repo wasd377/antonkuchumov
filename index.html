@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ru" data-skin="red">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Антон Кучумов (WasD) :: SoGamed ASCII Homepage</title>
+  <meta name="description" content="Личная визитка Антона Кучумова (WasD) в стиле олдскульного SoGamed 2004–2005: профиль, проекты (НаукаТурника, SOTKA, Street Workout, Kuchumov.shop), научные статьи, награды и контакты.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Crect x='1' y='1' width='30' height='30' fill='none' stroke='%23dd3333' stroke-width='2'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='monospace' font-size='18' font-weight='bold' fill='%23ff4d4d'%3EW%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&subset=cyrillic,latin&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="crt-overlay" class="sg-scanlines" aria-hidden="true" hidden></div>
+
+  <div class="sg-shell">
+    <!-- TOP HEADER & ASCII BANNER -->
+    <header class="sg-box">
+      <div class="sg-topbar">
+        <div class="sg-topbar-left">
+          <span class="sg-accent">sogamed.oldschool</span>
+          <span>//</span>
+          <span>member.php?id=wasd37</span>
+          <span class="sg-hide-sm">//</span>
+          <span class="sg-hide-sm">0 gfx · pure html + ascii</span>
+        </div>
+
+        <div class="sg-topbar-right">
+          <span>SKIN:</span>
+          <button type="button" class="sg-btn sg-btn-active" data-skin-btn="red" title="SoGamed Classic Red">[RED]</button>
+          <button type="button" class="sg-btn" data-skin-btn="green" title="Matrix / GeekBoys Green">[GRN]</button>
+          <button type="button" class="sg-btn" data-skin-btn="blue" title="Ice Blue">[BLU]</button>
+          <button type="button" class="sg-btn" data-skin-btn="amber" title="CRT Amber">[AMB]</button>
+          <button type="button" class="sg-btn" id="crt-toggle" title="Переключить CRT scanlines">[CRT:OFF]</button>
+          <span class="sg-hide-md">MSK <span id="msk-clock">--:--:--</span></span>
+        </div>
+      </div>
+
+      <div class="sg-banner-wrap">
+        <pre class="sg-banner sg-banner-desktop" aria-label="KUCHUMOV"> _   __ _   _  _____  _   _  _   _  __  __  _____  _   _ 
+| | / /| | | |/  __ \| | | || | | ||  \/  |/  _  \| | | |
+| |/ / | | | || /  \/| |_| || | | || .  . || | | || | | |
+|    \ | | | || |    |  _  || | | || |\/| || | | || | | |
+| |\  \| |_| || \__/|| | | || |_| || |  | |\ \_/ / \ V / 
+\_| \_/ \___/  \____/\_| |_/ \___/ \_|  |_/ \___/   \_/  </pre>
+
+        <pre class="sg-banner sg-banner-mobile" aria-label="KUCHUMOV // WasD">+-------------------------------+
+|  K U C H U M O V  //  W a s D |
+|  sogamed.ascii.edition  v2.04 |
++-------------------------------+</pre>
+
+        <div class="sg-subline">
+          <div>
+            <strong class="sg-bright">Антон Кучумов</strong>
+            <span class="sg-accent">(WasD)</span>
+            <span class="sg-muted">:: Street Workout · SOTKA · НаукаТурника · Product &amp; Research</span>
+          </div>
+          <div class="sg-muted sg-small">
+            theme: <span id="skin-label">SoGamed Classic Red</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="sg-nav" aria-label="Разделы сайта">
+        <span class="sg-muted sg-hide-sm">NAV ::</span>
+        <button type="button" class="sg-btn sg-btn-active" data-nav="all">[0] ВСЕ</button>
+        <button type="button" class="sg-btn" data-nav="profile">[1] ПРОФИЛЬ</button>
+        <button type="button" class="sg-btn" data-nav="projects">[2] ПРОЕКТЫ</button>
+        <button type="button" class="sg-btn" data-nav="publications">[3] СТАТЬИ</button>
+        <button type="button" class="sg-btn" data-nav="awards">[4] НАГРАДЫ</button>
+        <button type="button" class="sg-btn" data-nav="contacts">[5] КОНТАКТЫ</button>
+        <button type="button" class="sg-btn sg-nav-cfg" data-open-cfg>[wasd.cfg]</button>
+      </nav>
+    </header>
+
+    <!-- MAIN 3-COLUMN SOGAMED GRID -->
+    <div class="sg-grid">
+      <!-- LEFT COLUMN -->
+      <aside class="sg-col sg-col-left">
+        <section class="sg-box">
+          <div class="sg-box-header">
+            <span>:: MEMBER :: INFO</span>
+            <span class="sg-badge">[ID #37]</span>
+          </div>
+          <div class="sg-box-body">
+            <pre class="sg-avatar" aria-label="ASCII pull-up bar emblem">+---------------------+
+|  =================  |
+|   ||    \o/    ||   |
+|   ||     |     ||   |
+|   ||    / \    ||   |
+|   ||           ||   |
+|  [  W a s D  37  ]  |
++---------------------+</pre>
+
+            <div class="sg-member-head">
+              <div class="sg-member-nick">
+                <span class="sg-bright">WasD</span>
+                <span class="sg-accent" title="SoGamed 7-star oldschool rank">★★★★★★★</span>
+              </div>
+              <div class="sg-muted sg-small">[Founder / Oldschool]</div>
+            </div>
+
+            <dl class="sg-kv">
+              <div class="sg-kv-row">
+                <dt>Name:</dt>
+                <dd class="sg-bright">Антон Кучумов</dd>
+              </div>
+              <div class="sg-kv-row">
+                <dt>City:</dt>
+                <dd>Москва, RU</dd>
+              </div>
+              <div class="sg-kv-row">
+                <dt>Status:</dt>
+                <dd class="sg-accent">online · building</dd>
+              </div>
+              <div class="sg-kv-row">
+                <dt>Mood:</dt>
+                <dd>[focused]</dd>
+              </div>
+              <div class="sg-kv-row">
+                <dt>Edu:</dt>
+                <dd>НИУ ВШЭ</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <section class="sg-box">
+          <div class="sg-box-header">
+            <span>:: SETUP :: CFG</span>
+            <span class="sg-badge">[GEAR]</span>
+          </div>
+          <div class="sg-box-body">
+            <dl class="sg-setup">
+              <div>
+                <dt>&gt; Stack:</dt>
+                <dd>Python, AI, SwiftUI, Product</dd>
+              </div>
+              <div>
+                <dt>&gt; Study:</dt>
+                <dd>Physics, EE, Biomechanics</dd>
+              </div>
+              <div>
+                <dt>&gt; Gear:</dt>
+                <dd>Турник, брусья, петли</dd>
+              </div>
+              <div>
+                <dt>&gt; Style:</dt>
+                <dd>SoGamed v2.04 ASCII (0 gfx)</dd>
+              </div>
+            </dl>
+            <button type="button" class="sg-btn sg-btn-full" data-open-cfg>[OPEN wasd.cfg]</button>
+          </div>
+        </section>
+
+        <section class="sg-box">
+          <div class="sg-box-header">
+            <span>:: QUICK :: LINKS</span>
+            <span class="sg-badge">[EXT]</span>
+          </div>
+          <div class="sg-box-body">
+            <ul class="sg-link-list">
+              <li><span class="sg-arrow">&gt;&gt;</span> <a class="sg-link" href="https://naukaturnika.ru/" target="_blank" rel="noopener noreferrer">naukaturnika.ru</a></li>
+              <li><span class="sg-arrow">&gt;&gt;</span> <a class="sg-link" href="https://100.workout.su/" target="_blank" rel="noopener noreferrer">100.workout.su</a></li>
+              <li><span class="sg-arrow">&gt;&gt;</span> <a class="sg-link" href="https://workout.su/" target="_blank" rel="noopener noreferrer">workout.su</a></li>
+              <li><span class="sg-arrow">&gt;&gt;</span> <a class="sg-link" href="https://kuchumov.shop/" target="_blank" rel="noopener noreferrer">kuchumov.shop</a></li>
+              <li><span class="sg-arrow">&gt;&gt;</span> <a class="sg-link" href="https://www.youtube.com/workoutshop" target="_blank" rel="noopener noreferrer">youtube.com/workoutshop</a></li>
+              <li><span class="sg-arrow">&gt;&gt;</span> <a class="sg-link" href="https://t.me/wasd37" target="_blank" rel="noopener noreferrer">t.me/wasd37</a></li>
+              <li><span class="sg-arrow">&gt;&gt;</span> <a class="sg-link" href="https://github.com/wasd377" target="_blank" rel="noopener noreferrer">github.com/wasd377</a></li>
+            </ul>
+          </div>
+        </section>
+      </aside>
+
+      <!-- CENTER COLUMN -->
+      <main class="sg-col sg-col-main">
+        <div id="filter-bar" class="sg-box sg-filter-bar" hidden>
+          <span class="sg-muted">
+            FILTER :: показан раздел <strong id="filter-name" class="sg-accent">[ПРОФИЛЬ]</strong>
+          </span>
+          <button type="button" class="sg-btn" data-nav="all">[0] ПОКАЗАТЬ ВСЕ</button>
+        </div>
+
+        <!-- 01 PROFILE -->
+        <section class="sg-box" data-section="profile" id="profile">
+          <div class="sg-box-header">
+            <span>:: 01 // ПРОФИЛЬ</span>
+            <span class="sg-badge">[ABOUT]</span>
+          </div>
+          <div class="sg-box-body">
+            <p class="sg-bright sg-lead">
+              Социальный предприниматель, продакт-менеджер, один из основателей движения Street Workout в России, автор бесплатной образовательной программы SOTKA и создатель сервиса НаукаТурника.
+            </p>
+            <p class="sg-para">
+              Более 15 лет создаю физические и цифровые продукты на стыке образования, спорта и технологий. Верю в системный подход, открытые знания и измеримый результат. В свободное время изучаю физику, электротехнику и программирование.
+            </p>
+
+            <div class="sg-divider">
+              <div class="sg-subhead">+--- CHANGELOG / ИСТОРИЯ ---+</div>
+              <ul class="sg-timeline">
+                <li>
+                  <span class="sg-period">[2024–2026]</span>
+                  <div>
+                    <strong class="sg-bright">НаукаТурника &amp; научные статьи</strong>
+                    <p>Соло-разработка сервиса персональных планов тренировок на Python + AI; публикации в рецензируемых педагогических и спортивных журналах.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="sg-period">[2021–2026]</span>
+                  <div>
+                    <strong class="sg-bright">Kuchumov.shop &amp; бренд «СЕГОДНЯ»</strong>
+                    <p>Развитие линейки инвентаря для тренировок с собственным весом и бренда уличной спортивной одежды «СЕГОДНЯ».</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="sg-period">[2013–2026]</span>
+                  <div>
+                    <strong class="sg-bright">SOTKA: 100-дневный воркаут</strong>
+                    <p>Бесплатная 100-дневная образовательная программа и приложение (~1 млн участников, неоднократно «Приложение дня» в App Store).</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="sg-period">[2009–2012]</span>
+                  <div>
+                    <strong class="sg-bright">Street Workout &amp; WorkOut.su</strong>
+                    <p>Запуск движения Street Workout в России и СНГ, создание портала workout.su и крупнейшей базы знаний по тренировкам на улице.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="sg-period">[2005–2011]</span>
+                  <div>
+                    <strong class="sg-bright">НИУ ВШЭ &amp; IT-проекты (Lakehouse)</strong>
+                    <p>Факультет менеджмента НИУ ВШЭ (бакалавриат и магистратура), работа руководителем проектов по электронной статистике и данным.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02 PROJECTS -->
+        <section class="sg-box" data-section="projects" id="projects">
+          <div class="sg-box-header">
+            <span>:: 02 // ПРОЕКТЫ</span>
+            <span class="sg-badge">[5 ACTIVE]</span>
+          </div>
+          <div class="sg-box-body sg-projects">
+            <article class="sg-project">
+              <div class="sg-project-head">
+                <div class="sg-project-title">
+                  <span class="sg-muted sg-small">[PRJ-01]</span>
+                  <h3 class="sg-bright">НаукаТурника</h3>
+                  <span class="sg-accent sg-small">&lt;PYTHON / AI&gt;</span>
+                </div>
+                <span class="sg-muted sg-small">2024–2026</span>
+              </div>
+              <p>Сервис персональных тренировочных роутов (подтягивания, брусья, элементы), адаптирующих нагрузку по данным завершённых тренировок.</p>
+              <div class="sg-project-foot">
+                <span class="sg-muted">* 3800+ тренировок · 400+ роутов</span>
+                <a class="sg-link sg-bold" href="https://naukaturnika.ru/" target="_blank" rel="noopener noreferrer">[naukaturnika.ru -&gt;]</a>
+              </div>
+            </article>
+
+            <article class="sg-project">
+              <div class="sg-project-head">
+                <div class="sg-project-title">
+                  <span class="sg-muted sg-small">[PRJ-02]</span>
+                  <h3 class="sg-bright">SOTKA: 100-дневный воркаут</h3>
+                  <span class="sg-accent sg-small">&lt;EDTECH / MOOC&gt;</span>
+                </div>
+                <span class="sg-muted sg-small">2013–2026</span>
+              </div>
+              <p>Бесплатная образовательная система: тренировки с собственным весом, питание, восстановление и системное вхождение в ЗОЖ.</p>
+              <div class="sg-project-foot">
+                <span class="sg-muted">* ~1 000 000 участников · App of the Day</span>
+                <a class="sg-link sg-bold" href="https://100.workout.su/" target="_blank" rel="noopener noreferrer">[100.workout.su -&gt;]</a>
+              </div>
+            </article>
+
+            <article class="sg-project">
+              <div class="sg-project-head">
+                <div class="sg-project-title">
+                  <span class="sg-muted sg-small">[PRJ-03]</span>
+                  <h3 class="sg-bright">Street Workout / WorkOut.su</h3>
+                  <span class="sg-accent sg-small">&lt;COMMUNITY&gt;</span>
+                </div>
+                <span class="sg-muted sg-small">2009–2026</span>
+              </div>
+              <p>Портал, сообщество и открытая библиотека методик и статей по уличным тренировкам, объединившая сотни городов.</p>
+              <div class="sg-project-foot">
+                <span class="sg-muted">* Основатель движения в РФ и СНГ</span>
+                <a class="sg-link sg-bold" href="https://workout.su/" target="_blank" rel="noopener noreferrer">[workout.su -&gt;]</a>
+              </div>
+            </article>
+
+            <article class="sg-project">
+              <div class="sg-project-head">
+                <div class="sg-project-title">
+                  <span class="sg-muted sg-small">[PRJ-04]</span>
+                  <h3 class="sg-bright">Kuchumov.shop &amp; СЕГОДНЯ</h3>
+                  <span class="sg-accent sg-small">&lt;E-COMMERCE&gt;</span>
+                </div>
+                <span class="sg-muted sg-small">2011–2026</span>
+              </div>
+              <p>Магазин инвентаря для тренировок (турники, брусья, резиновые петли) и бренд уличной спортивной одежды «СЕГОДНЯ».</p>
+              <div class="sg-project-foot">
+                <span class="sg-muted">* Инвентарь и одежда для тренировок</span>
+                <a class="sg-link sg-bold" href="https://kuchumov.shop/" target="_blank" rel="noopener noreferrer">[kuchumov.shop -&gt;]</a>
+              </div>
+            </article>
+
+            <article class="sg-project">
+              <div class="sg-project-head">
+                <div class="sg-project-title">
+                  <span class="sg-muted sg-small">[PRJ-05]</span>
+                  <h3 class="sg-bright">YouTube: Kuchumov</h3>
+                  <span class="sg-accent sg-small">&lt;MEDIA&gt;</span>
+                </div>
+                <span class="sg-muted sg-small">2015–2026</span>
+              </div>
+              <p>Научно обоснованные разборы тренировок и бесплатные программы: «Из 10 в 30», «Передний вис за 5 шагов» и руководства по восстановлению.</p>
+              <div class="sg-project-foot">
+                <span class="sg-muted">* 11+ лет в эфире</span>
+                <a class="sg-link sg-bold" href="https://www.youtube.com/workoutshop" target="_blank" rel="noopener noreferrer">[youtube.com/workoutshop -&gt;]</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 03 PUBLICATIONS -->
+        <section class="sg-box" data-section="publications" id="publications">
+          <div class="sg-box-header">
+            <span>:: 03 // НАУЧНЫЕ ПУБЛИКАЦИИ</span>
+            <span class="sg-badge">[А.Д. КУЧУМОВ]</span>
+          </div>
+          <div class="sg-box-body">
+            <ul class="sg-pubs">
+              <li>
+                <div>
+                  <strong class="sg-accent">[2026]</strong>
+                  <strong class="sg-bright">Использование резиновых эспандеров в виде петель для улучшения результативности подтягиваний на перекладине</strong>
+                </div>
+                <div class="sg-muted sg-small">// Физическая культура: воспитание, образование, тренировка. 2026. № 3. С. 64–66</div>
+              </li>
+              <li>
+                <div>
+                  <strong class="sg-accent">[2026]</strong>
+                  <strong class="sg-bright">Подводящие упражнения для обучения школьников подтягиваниям из положения виса на высокой перекладине</strong>
+                </div>
+                <div class="sg-muted sg-small">// Физическая культура в школе. 2026. № 3. С. 2–6</div>
+              </li>
+              <li>
+                <div>
+                  <strong class="sg-accent">[2024]</strong>
+                  <strong class="sg-bright">Методика увеличения количества подтягиваний на перекладине у обучающихся с использованием резиновых эспандеров в виде петель</strong>
+                </div>
+                <div class="sg-muted sg-small">// Физическая культура в школе. 2024. № 6. С. 19–22</div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 04 AWARDS -->
+        <section class="sg-box" data-section="awards" id="awards">
+          <div class="sg-box-header">
+            <span>:: 04 // HALL OF FAME &amp; НАГРАДЫ</span>
+            <span class="sg-badge">[TROPHIES]</span>
+          </div>
+          <div class="sg-box-body">
+            <ul class="sg-awards">
+              <li><span class="sg-star">★</span><div><strong class="sg-bright">Просветительская премия «Знание»</strong> <span class="sg-muted sg-small">— Номинация «За вклад в просвещение в сфере „Спорт и ЗОЖ“»</span></div></li>
+              <li><span class="sg-star">★</span><div><strong class="sg-bright">Всероссийский конкурс «Лидеры России»</strong> <span class="sg-muted sg-small">— Полуфиналист</span></div></li>
+              <li><span class="sg-star">★</span><div><strong class="sg-bright">Национальная премия «Гражданская инициатива»</strong> <span class="sg-muted sg-small">— Номинация «Здоровье нации»</span></div></li>
+              <li><span class="sg-star">★</span><div><strong class="sg-bright">HSE Alumni Awards</strong> <span class="sg-muted sg-small">— Премия выдающихся выпускников ВШЭ, номинация «Железный человек»</span></div></li>
+              <li><span class="sg-star">★</span><div><strong class="sg-bright">Всероссийский конкурс «Моя страна — моя Россия»</strong> <span class="sg-muted sg-small">— Номинация «Реализованные проекты»</span></div></li>
+              <li><span class="sg-star">★</span><div><strong class="sg-bright">Проект «Фабрика Здоровья»</strong> <span class="sg-muted sg-small">— Победитель (Министерство здравоохранения РФ)</span></div></li>
+              <li><span class="sg-star">★</span><div><strong class="sg-bright">Федеральный конкурс Минспорта РФ</strong> <span class="sg-muted sg-small">— Лучший проект по уличным видам спорта</span></div></li>
+              <li><span class="sg-star">★</span><div><strong class="sg-bright">Герой книги «Дельфины капитализма»</strong> <span class="sg-muted sg-small">— История социального предпринимательства в России</span></div></li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 05 CONTACTS -->
+        <section class="sg-box" data-section="contacts" id="contacts">
+          <div class="sg-box-header">
+            <span>:: 05 // КОНТАКТЫ</span>
+            <span class="sg-badge">[PING]</span>
+          </div>
+          <div class="sg-box-body sg-contacts">
+            <div class="sg-contact-row">
+              <div class="sg-contact-info">
+                <span class="sg-contact-label">Telegram:</span>
+                <a class="sg-link sg-bold" href="https://t.me/wasd37" target="_blank" rel="noopener noreferrer">@wasd37</a>
+                <span class="sg-muted sg-small">// Личный контакт (быстрее всего)</span>
+              </div>
+              <button type="button" class="sg-btn sg-small" data-copy="@wasd37">[COPY]</button>
+            </div>
+
+            <div class="sg-contact-row">
+              <div class="sg-contact-info">
+                <span class="sg-contact-label">TG Channel:</span>
+                <a class="sg-link sg-bold" href="https://t.me/naukaturnika" target="_blank" rel="noopener noreferrer">@naukaturnika</a>
+                <span class="sg-muted sg-small">// Канал проекта НаукаТурника</span>
+              </div>
+              <button type="button" class="sg-btn sg-small" data-copy="https://t.me/naukaturnika">[COPY]</button>
+            </div>
+
+            <div class="sg-contact-row">
+              <div class="sg-contact-info">
+                <span class="sg-contact-label">E-mail:</span>
+                <a class="sg-link sg-bold" href="mailto:anton@workout.su">anton@workout.su</a>
+                <span class="sg-muted sg-small">// Проекты, лекции, СМИ</span>
+              </div>
+              <button type="button" class="sg-btn sg-small" data-copy="anton@workout.su">[COPY]</button>
+            </div>
+
+            <div class="sg-contact-row">
+              <div class="sg-contact-info">
+                <span class="sg-contact-label">GitHub:</span>
+                <a class="sg-link sg-bold" href="https://github.com/wasd377" target="_blank" rel="noopener noreferrer">github.com/wasd377</a>
+                <span class="sg-muted sg-small">// Код и эксперименты</span>
+              </div>
+              <button type="button" class="sg-btn sg-small" data-copy="https://github.com/wasd377">[COPY]</button>
+            </div>
+
+            <div class="sg-contact-row">
+              <div class="sg-contact-info">
+                <span class="sg-contact-label">LinkedIn:</span>
+                <a class="sg-link sg-bold" href="https://www.linkedin.com/in/anton37" target="_blank" rel="noopener noreferrer">linkedin.com/in/anton37</a>
+                <span class="sg-muted sg-small">// Опыт и карьера</span>
+              </div>
+              <button type="button" class="sg-btn sg-small" data-copy="https://www.linkedin.com/in/anton37">[COPY]</button>
+            </div>
+
+            <div class="sg-contact-row">
+              <div class="sg-contact-info">
+                <span class="sg-contact-label">YouTube:</span>
+                <a class="sg-link sg-bold" href="https://www.youtube.com/workoutshop" target="_blank" rel="noopener noreferrer">youtube.com/workoutshop</a>
+                <span class="sg-muted sg-small">// Видео и программы</span>
+              </div>
+              <button type="button" class="sg-btn sg-small" data-copy="https://www.youtube.com/workoutshop">[COPY]</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- RIGHT COLUMN -->
+      <aside class="sg-col sg-col-right">
+        <div class="sg-right-grid">
+          <section class="sg-box">
+            <div class="sg-box-header">
+              <span>:: MOTD :: ФОКУС</span>
+              <span class="sg-badge">[NOW]</span>
+            </div>
+            <div class="sg-box-body">
+              <p class="sg-bright">
+                Развиваю <a class="sg-link" href="https://naukaturnika.ru/" target="_blank" rel="noopener noreferrer">NaukaTurnika.ru</a> (Python + AI), публикую научные статьи по методике подтягиваний и строю полезные продукты.<span class="sg-cursor" aria-hidden="true"></span>
+              </p>
+              <div class="sg-note-foot">&gt; Знания — НЕ товар!</div>
+            </div>
+          </section>
+
+          <section class="sg-box">
+            <div class="sg-box-header">
+              <span>:: SPEAKER'S CORNER</span>
+              <span class="sg-badge">[QUOTE]</span>
+            </div>
+            <div class="sg-box-body">
+              <blockquote id="quote-text" class="sg-bright sg-quote">«Кто не сворачивает, тот дойдёт.»</blockquote>
+              <div class="sg-quote-foot">
+                <span id="quote-author" class="sg-muted sg-small">— (c) DoXoD / жизненное кредо</span>
+                <button type="button" id="quote-next" class="sg-btn sg-small">[NEXT &gt;&gt;]</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="sg-box">
+            <div class="sg-box-header">
+              <span>:: POLL :: ОПРОС</span>
+              <span class="sg-badge">[LIVE]</span>
+            </div>
+            <div class="sg-box-body">
+              <p class="sg-bright sg-poll-q">Твой максимум в подтягиваниях?</p>
+              <div id="poll-options" class="sg-poll-list"></div>
+              <div id="poll-status" class="sg-note-foot">Кликни вариант · всего: 120</div>
+            </div>
+          </section>
+
+          <section class="sg-box">
+            <div class="sg-box-header">
+              <span>:: HOTKEYS :: INFO</span>
+              <span class="sg-badge">[KEYS]</span>
+            </div>
+            <div class="sg-box-body">
+              <ul class="sg-hotkeys">
+                <li><span class="sg-accent">[0..5]</span> — выбор раздела</li>
+                <li><span class="sg-accent">[T]</span> — сменить скин SoGamed</li>
+                <li><span class="sg-accent">[C]</span> — открыть wasd.cfg</li>
+              </ul>
+            </div>
+          </section>
+        </div>
+      </aside>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="sg-box sg-footer">
+      <div class="sg-hr">====================================================================================================</div>
+      <div class="sg-footer-line">
+        <span class="sg-text">© 2004–2026 Антон Кучумов (WasD)</span>
+        <span>::</span>
+        <span>SoGamed / GeekBoys Oldschool ASCII Tribute</span>
+        <span>::</span>
+        <span>pure HTML/CSS/JS · 0 raster images</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- NATIVE DIALOG FOR wasd.cfg -->
+  <dialog id="cfg-dialog" class="sg-dialog" aria-labelledby="cfg-title">
+    <div class="sg-box-header">
+      <span id="cfg-title">:: FILE VIEWER // wasd.cfg</span>
+      <button type="button" class="sg-btn sg-small" id="cfg-close-x">[X]</button>
+    </div>
+    <div class="sg-box-body">
+      <pre id="cfg-content" class="sg-cfg-pre">// ======================================================
+// wasd.cfg — Anton Kuchumov personal config (est. 2004)
+// SoGamed Oldschool Profile :: Moscow, RU
+// ======================================================
+
+name "WasD"
+cl_clan "StreetWorkout // SOTKA // NaukaTurnika"
+cl_location "Moscow, RU"
+cl_education "HSE_Management_2005_2011"
+
+// --- core principles ---
+sv_knowledge_is_commodity "0"
+mp_never_turn_back "1"
+cl_focus_day "TODAY"
+cl_open_stats "1"
+
+// --- training setup ---
+bind "w" "+pullups_strict"
+bind "a" "+dips_parallel_bars"
+bind "s" "+front_lever_progression"
+bind "d" "+data_driven_routes"
+bind "SPACE" "+sotka_100_days"
+
+// --- dev &amp; research ---
+setinfo "lang" "python / swiftui / ai"
+setinfo "research" "pullup_biomechanics_2024_2026"
+setinfo "motto" "Kto ne svorachivaet, tot doydet"
+
+echo "&gt;&gt;&gt; wasd.cfg loaded. GL &amp; HF on the pull-up bar!"</pre>
+
+      <div class="sg-dialog-foot">
+        <span id="cfg-meta" class="sg-muted sg-small">ascii plain text</span>
+        <div class="sg-dialog-actions">
+          <button type="button" class="sg-btn" id="cfg-copy">[COPY CFG]</button>
+          <button type="button" class="sg-btn" id="cfg-close">[CLOSE]</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
