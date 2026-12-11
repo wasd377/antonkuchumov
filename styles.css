@@ -104,17 +104,17 @@ button {
 .ascii-rule {
   display: flex;
   align-items: baseline;
-  line-height: 0.75;
+  line-height: 1.25;
   overflow: hidden;
 }
 
 .ascii-rule-top {
-  margin-top: -0.45em;
-  margin-bottom: 4px;
+  margin-top: -0.72em;
+  margin-bottom: 3px;
 }
 
 .ascii-rule-bottom {
-  margin-top: -0.35em;
+  margin-top: -0.55em;
 }
 
 .ascii-dashes {
@@ -146,8 +146,8 @@ button {
 }
 
 .ascii-divider {
-  margin-top: 6px;
-  line-height: 0.9;
+  margin-top: 4px;
+  line-height: 1.25;
   overflow: hidden;
   white-space: nowrap;
 }
@@ -360,6 +360,12 @@ button {
 
 @media (min-width: 780px) {
   .sg-logo-desktop {
-    font-size: 15px;
+    font-size: 15.5px;
+  }
+}
+
+@media (min-width: 820px) {
+  .sg-logo-desktop {
+    font-size: 16px;
   }
 }
