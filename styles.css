@@ -236,6 +236,16 @@ button {
   margin-bottom: 0;
 }
 
+.sg-profile-title {
+  margin-bottom: 1.42em;
+}
+
+.sg-profile-name {
+  color: #ffffff;
+  font-weight: 700;
+  margin-right: 0.4ch;
+}
+
 .sg-profile-body::after {
   content: "";
   display: table;
