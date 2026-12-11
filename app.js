@@ -3,21 +3,6 @@
 
   var THEME_STORAGE_KEY = "sg_kuchumov_theme_v1";
 
-  var QUOTES = [
-    {
-      text: "«Кто не сворачивает, тот дойдёт.»",
-      author: "— (c) DoXoD / жизненное кредо",
-    },
-    {
-      text: "«Знания — это НЕ товар!»",
-      author: "— Принцип открытых программ",
-    },
-    {
-      text: "«Сегодня — единственный день, который есть в твоём распоряжении.»",
-      author: "— Миссия бренда «СЕГОДНЯ»",
-    },
-  ];
-
   function storageGet(key) {
     try {
       return window.localStorage.getItem(key);
@@ -56,20 +41,6 @@
   if (themeToggle) {
     themeToggle.addEventListener("click", function () {
       applyTheme(currentTheme === "dark" ? "light" : "dark");
-    });
-  }
-
-  /* --- Speaker's Corner quote switcher --- */
-  var quoteIndex = 0;
-  var quoteTextEl = document.getElementById("quote-text");
-  var quoteAuthorEl = document.getElementById("quote-author");
-  var quoteNextBtn = document.getElementById("quote-next");
-
-  if (quoteNextBtn && quoteTextEl && quoteAuthorEl) {
-    quoteNextBtn.addEventListener("click", function () {
-      quoteIndex = (quoteIndex + 1) % QUOTES.length;
-      quoteTextEl.textContent = QUOTES[quoteIndex].text;
-      quoteAuthorEl.textContent = QUOTES[quoteIndex].author;
     });
   }
 
