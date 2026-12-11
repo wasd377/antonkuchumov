@@ -6,6 +6,7 @@
   --sg-ascii: #6e6e6e;
   --sg-logo: #9a9a9a;
   --sg-orange: #ff9900;
+  --sg-yellow: #ffe600;
   --sg-red: #ff3b1f;
   --sg-red-hover: #ff664d;
   --sg-text: #cccccc;
@@ -17,6 +18,7 @@
   --sg-ascii: #8a867d;
   --sg-logo: #3d3a34;
   --sg-orange: #c95d00;
+  --sg-yellow: #c49200;
   --sg-red: #cc1f0a;
   --sg-red-hover: #991404;
   --sg-text: #1c1c1c;
@@ -263,6 +265,13 @@ button {
 
 .sg-bullet {
   color: var(--sg-ascii);
+  flex: 0 0 auto;
+  user-select: none;
+}
+
+.sg-star {
+  color: var(--sg-yellow);
+  font-weight: 700;
   flex: 0 0 auto;
   user-select: none;
 }
