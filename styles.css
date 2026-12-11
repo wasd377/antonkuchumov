@@ -281,10 +281,6 @@ button {
   margin-top: 1px;
 }
 
-.sg-featured {
-  line-height: 1.42;
-}
-
 .sg-contacts-list li > div {
   display: flex;
   flex-wrap: wrap;
