@@ -282,7 +282,7 @@ button {
   margin-top: 1px;
 }
 
-.sg-contacts-list li > div {
+.sg-contacts-row {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
