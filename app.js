@@ -1,23 +1,7 @@
 (function () {
   "use strict";
 
-  var SECTION_LABELS = {
-    all: "Main",
-    profile: "Профиль",
-    projects: "Проекты",
-    publications: "Публикации",
-    awards: "Награды",
-    contacts: "Контакты",
-  };
-
-  var SECTION_BY_KEY = {
-    "0": "all",
-    "1": "profile",
-    "2": "projects",
-    "3": "publications",
-    "4": "awards",
-    "5": "contacts",
-  };
+  var THEME_STORAGE_KEY = "sg_kuchumov_theme_v1";
 
   var QUOTES = [
     {
@@ -34,49 +18,46 @@
     },
   ];
 
-  /* --- Section navigation --- */
-  var navButtons = Array.prototype.slice.call(
-    document.querySelectorAll("[data-nav]")
-  );
-  var sectionEls = Array.prototype.slice.call(
-    document.querySelectorAll("[data-section]")
-  );
-  var columnsEl = document.getElementById("sg-columns");
-  var filterNotice = document.getElementById("filter-notice");
-  var filterLabel = document.getElementById("filter-label");
-
-  function setSection(sectionId) {
-    var showAll = sectionId === "all";
-
-    sectionEls.forEach(function (sec) {
-      var id = sec.getAttribute("data-section");
-      sec.hidden = !showAll && id !== sectionId;
-    });
-
-    if (columnsEl) {
-      columnsEl.classList.toggle("is-single", !showAll);
-    }
-
-    navButtons.forEach(function (btn) {
-      if (btn.classList.contains("sg-nav-btn")) {
-        btn.classList.toggle(
-          "is-active",
-          btn.getAttribute("data-nav") === sectionId
-        );
-      }
-    });
-
-    if (filterNotice && filterLabel) {
-      filterNotice.hidden = showAll;
-      filterLabel.textContent = SECTION_LABELS[sectionId] || sectionId;
+  function storageGet(key) {
+    try {
+      return window.localStorage.getItem(key);
+    } catch (_) {
+      return null;
     }
   }
 
-  navButtons.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      setSection(btn.getAttribute("data-nav") || "all");
+  function storageSet(key, value) {
+    try {
+      window.localStorage.setItem(key, value);
+    } catch (_) {
+      // Ignore storage errors in restricted contexts
+    }
+  }
+
+  /* --- Dark / Light theme toggle --- */
+  var themeToggle = document.getElementById("theme-toggle");
+  var currentTheme = storageGet(THEME_STORAGE_KEY) === "light" ? "light" : "dark";
+
+  function applyTheme(theme) {
+    currentTheme = theme === "light" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", currentTheme);
+    if (themeToggle) {
+      themeToggle.textContent = currentTheme === "dark" ? "Light" : "Dark";
+      themeToggle.title =
+        currentTheme === "dark"
+          ? "Переключить на светлую тему"
+          : "Переключить на тёмную тему";
+    }
+    storageSet(THEME_STORAGE_KEY, currentTheme);
+  }
+
+  applyTheme(currentTheme);
+
+  if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+      applyTheme(currentTheme === "dark" ? "light" : "dark");
     });
-  });
+  }
 
   /* --- Speaker's Corner quote switcher --- */
   var quoteIndex = 0;
@@ -130,23 +111,4 @@
         });
       });
     });
-
-  /* --- Keyboard shortcuts (0-5) --- */
-  window.addEventListener("keydown", function (event) {
-    if (event.metaKey || event.ctrlKey || event.altKey) return;
-    var target = event.target;
-    if (
-      target &&
-      (target.tagName === "INPUT" ||
-        target.tagName === "TEXTAREA" ||
-        target.isContentEditable)
-    ) {
-      return;
-    }
-
-    var targetSection = SECTION_BY_KEY[event.key];
-    if (targetSection) {
-      setSection(targetSection);
-    }
-  });
 })();

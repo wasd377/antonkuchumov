@@ -1,14 +1,26 @@
-/* Authentic SoGamed (2002-2005) ASCII Aesthetic — Zero CSS Borders */
+/* Authentic SoGamed ASCII Aesthetic — Zero CSS Borders + Dark/Light Themes */
 
-:root {
+:root,
+[data-theme="dark"] {
   --sg-bg: #000000;
-  --sg-ascii: #666666;
-  --sg-logo: #828282;
-  --sg-yellow: #e6c840;
-  --sg-orange: #d84818;
-  --sg-orange-hover: #ff6a33;
-  --sg-text: #bcbcbc;
-  --sg-muted: #8a8a8a;
+  --sg-ascii: #6e6e6e;
+  --sg-logo: #9a9a9a;
+  --sg-orange: #ff9900;
+  --sg-red: #ff3b1f;
+  --sg-red-hover: #ff664d;
+  --sg-text: #cccccc;
+  --sg-muted: #969696;
+}
+
+[data-theme="light"] {
+  --sg-bg: #f6f5f0;
+  --sg-ascii: #8a867d;
+  --sg-logo: #3d3a34;
+  --sg-orange: #c95d00;
+  --sg-red: #cc1f0a;
+  --sg-red-hover: #991404;
+  --sg-text: #1c1c1c;
+  --sg-muted: #5a5750;
 }
 
 *,
@@ -26,13 +38,13 @@ body {
   color: var(--sg-text);
   font-family: "IBM Plex Mono", "Fixedsys", "Consolas", "Courier New", monospace;
   font-size: 13px;
-  line-height: 1.4;
+  line-height: 1.42;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background: var(--sg-orange);
-  color: #000000;
+  background: var(--sg-red);
+  color: #ffffff;
 }
 
 h2,
@@ -63,7 +75,7 @@ button {
   padding: 10px 12px 24px;
 }
 
-/* Slanted Outline ASCII Logo */
+/* 3D Right-Extruded Connected ASCII Logo */
 .sg-header {
   margin-bottom: 14px;
 }
@@ -78,15 +90,15 @@ button {
 
 .sg-logo-desktop {
   display: none;
-  font-size: 9px;
+  font-size: 10px;
 }
 
 .sg-logo-mobile {
   display: block;
-  font-size: 10px;
+  font-size: 11px;
 }
 
-/* Pure ASCII Framing Lines (,---. | ... | `---') */
+/* Pure ASCII Framing Lines (,---. | ... | +---+ `---') */
 .ascii-rule {
   display: flex;
   align-items: baseline;
@@ -107,7 +119,7 @@ button {
   align-items: flex-start;
   justify-content: space-between;
   gap: 0.6ch;
-  line-height: 1.45;
+  line-height: 1.48;
 }
 
 .ascii-pipe {
@@ -140,9 +152,9 @@ button {
   user-select: none;
 }
 
-/* Typography & Colors (SoGamed Yellow + Orange-Red + Silver-Grey) */
+/* Typography & Colors (Orange Headings + Bold Bright Red Links) */
 .sg-label {
-  color: var(--sg-yellow);
+  color: var(--sg-orange);
   font-weight: 700;
 }
 
@@ -150,8 +162,9 @@ button {
   color: var(--sg-text);
 }
 
-.sg-orange {
-  color: var(--sg-orange);
+.sg-accent {
+  color: var(--sg-red);
+  font-weight: 700;
 }
 
 .sg-count {
@@ -164,20 +177,16 @@ button {
 }
 
 .sg-link {
-  color: var(--sg-orange);
+  color: var(--sg-red);
+  font-weight: 700;
   text-decoration: none;
 }
 
 .sg-link:hover,
 .sg-link:focus-visible {
-  color: var(--sg-orange-hover);
+  color: var(--sg-red-hover);
   text-decoration: underline;
   outline: none;
-}
-
-.sg-nav-btn.is-active {
-  color: var(--sg-yellow);
-  font-weight: 700;
 }
 
 .sg-inline-btn {
@@ -185,17 +194,19 @@ button {
   line-height: inherit;
 }
 
-/* Filter notice */
-.sg-filter-notice {
-  margin-bottom: 12px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.7ch;
+.sg-city {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--sg-text);
 }
 
-.sg-filter-notice[hidden] {
-  display: none;
+.sg-flag {
+  display: inline-block;
+  width: 18px;
+  height: 11px;
+  vertical-align: middle;
+  image-rendering: pixelated;
 }
 
 /* Classic 2-Column Layout */
@@ -207,14 +218,6 @@ button {
   align-items: start;
 }
 
-.sg-columns.is-single {
-  grid-template-columns: 1fr;
-}
-
-.sg-columns.is-single .ascii-divider {
-  display: none;
-}
-
 .sg-col {
   min-width: 0;
   display: flex;
@@ -222,20 +225,15 @@ button {
   gap: 14px;
 }
 
-.sg-section[hidden],
-.sg-featured[hidden] {
-  display: none;
-}
-
 .sg-heading {
-  color: var(--sg-yellow);
+  color: var(--sg-orange);
   font-size: 13px;
   font-weight: 700;
   margin-bottom: 5px;
 }
 
 .sg-subheading {
-  color: var(--sg-yellow);
+  color: var(--sg-orange);
   font-size: 13px;
   font-weight: 700;
   margin-top: 10px;
@@ -272,12 +270,12 @@ button {
 .sg-note {
   color: var(--sg-muted);
   font-size: 12px;
-  line-height: 1.35;
+  line-height: 1.38;
   margin-top: 1px;
 }
 
 .sg-featured {
-  line-height: 1.4;
+  line-height: 1.42;
 }
 
 .sg-contacts-list li > div {
@@ -305,10 +303,6 @@ button {
 
 .sg-footer-text {
   margin-top: 6px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 4px 8px;
   color: var(--sg-muted);
   font-size: 12px;
 }
@@ -316,7 +310,7 @@ button {
 @media (min-width: 560px) {
   .sg-logo-desktop {
     display: block;
-    font-size: 9px;
+    font-size: 10px;
   }
 
   .sg-logo-mobile {
@@ -330,15 +324,11 @@ button {
   }
 
   .sg-logo-desktop {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .sg-columns {
     grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  }
-
-  .sg-columns.is-single {
-    grid-template-columns: 1fr;
   }
 }
 
