@@ -1,0 +1,740 @@
+{
+  "siteUrl": "https://wasd377.github.io/antonkuchumov",
+  "assetVersion": "27",
+  "defaultLang": "ru",
+  "xDefaultLang": "en",
+  "languages": ["ru", "en", "zh"],
+  "langMeta": {
+    "ru": {
+      "htmlLang": "ru",
+      "hreflang": "ru",
+      "ogLocale": "ru_RU",
+      "prefix": "",
+      "label": "RU",
+      "nativeName": "Русский"
+    },
+    "en": {
+      "htmlLang": "en",
+      "hreflang": "en",
+      "ogLocale": "en_US",
+      "prefix": "en",
+      "label": "EN",
+      "nativeName": "English"
+    },
+    "zh": {
+      "htmlLang": "zh-Hans",
+      "hreflang": "zh-Hans",
+      "ogLocale": "zh_CN",
+      "prefix": "zh",
+      "label": "中文",
+      "nativeName": "简体中文"
+    }
+  },
+  "author": {
+    "email": "anton@workout.su",
+    "orcid": "",
+    "googleScholar": "",
+    "elibrary": "",
+    "researchGate": "",
+    "apaName": "Kuchumov, A. D.",
+    "bibtexName": "Kuchumov, Anton D.",
+    "names": {
+      "ru": "Антон Кучумов",
+      "en": "Anton Kuchumov",
+      "zh": "安东·库丘莫夫"
+    },
+    "citationNames": {
+      "ru": "Кучумов А.Д.",
+      "en": "Kuchumov, Anton D.",
+      "zh": "Kuchumov, Anton D."
+    },
+    "affiliations": {
+      "ru": "Российский университет спорта «ГЦОЛИФК», Москва, Россия",
+      "en": "Russian University of Sport (GTSOLIFK), Moscow, Russia",
+      "zh": "俄罗斯国立体育大学（GTSOLIFK），莫斯科，俄罗斯"
+    },
+    "sameAs": [
+      "https://naukaturnika.ru/anton-kuchumov",
+      "https://100.workout.su/",
+      "https://kuchumov.shop/",
+      "https://workout.su/",
+      "https://www.youtube.com/@streetworkout",
+      "https://www.youtube.com/@workoutshop",
+      "https://www.youtube.com/@whitehood",
+      "https://www.youtube.com/@antonkuchumov"
+    ]
+  },
+  "locales": {
+    "ru": {
+      "siteTitle": "Антон Кучумов (WasD) :: Homepage",
+      "metaDescription": "Личная страница Антона Кучумова (WasD): профиль, проекты (НаукаТурника, SOTKA, Street Workout, Kuchumov.shop), научные публикации о подтягиваниях с переводами на английский и китайский, награды, образование и контакты.",
+      "metaKeywords": [
+        "Антон Кучумов",
+        "WasD",
+        "НаукаТурника",
+        "SOTKA",
+        "Street Workout",
+        "научные публикации",
+        "подтягивания на перекладине",
+        "резиновые петли",
+        "подводящие упражнения",
+        "ГЦОЛИФК"
+      ],
+      "navLabel": "Разделы:",
+      "navAria": "Навигация по разделам",
+      "langLabel": "Язык:",
+      "langAria": "Выбор языка",
+      "nav": {
+        "profile": "Профиль",
+        "projects": "Проекты",
+        "youtube": "YouTube",
+        "awards": "Награды",
+        "education": "Образование",
+        "publications": "Публикации",
+        "contacts": "Контакты"
+      },
+      "profile": {
+        "heading": "Профиль",
+        "name": "Антон Кучумов",
+        "city": "Москва",
+        "flagAlt": "Россия",
+        "avatarAlt": "Антон Кучумов (WasD)",
+        "paragraphs": [
+          "Социальный предприниматель, продакт-менеджер, один из основателей движения Street Workout, автор бесплатной образовательной программы SOTKA и создатель сервиса НаукаТурника.",
+          "Более 15 лет создаю физические и цифровые продукты на стыке образования, спорта и технологий. Верю в системный подход, открытые знания и измеримый результат."
+        ]
+      },
+      "projects": {
+        "heading": "Проекты",
+        "items": [
+          {
+            "name": "НаукаТурника",
+            "url": "https://naukaturnika.ru/",
+            "years": "2024–...",
+            "note": "Персональные тренировочные роуты по калистенике на основе научного подхода."
+          },
+          {
+            "name": "SOTKA: 100-дневный воркаут",
+            "url": "https://100.workout.su/",
+            "years": "2013–...",
+            "note": "Бесплатная образовательная система, направленная на трансформацию жизни через обучение базовым вещам в области физической активности и здорового образа жизни."
+          },
+          {
+            "name": "Kuchumov.shop",
+            "url": "https://kuchumov.shop/",
+            "years": "2011–...",
+            "note": "Спортивный инвентарь для тренировок на улице и дома (ex-WorkOut)."
+          },
+          {
+            "name": "Street Workout",
+            "url": "https://workout.su/",
+            "years": "2009–...",
+            "note": "Уличная субкультура, объединяющая уникальный подход к тренировкам, стремление к разностороннему развитию личности и социальную активность."
+          }
+        ]
+      },
+      "youtube": {
+        "heading": "YouTube",
+        "items": [
+          {
+            "name": "@StreetWorkout",
+            "url": "https://www.youtube.com/@streetworkout",
+            "note": "Официальный канал движения Street Workout с обучающими видео, программами и культурой уличных тренировок."
+          },
+          {
+            "name": "@WorkOutShop",
+            "url": "https://www.youtube.com/@workoutshop",
+            "note": "Канал магазина Kuchumov (ex-WorkOut) с обзорами товаров и обучающими видео по тренировкам."
+          },
+          {
+            "name": "@WhiteHood",
+            "url": "https://www.youtube.com/@whitehood",
+            "note": "Канал Белого Капюшона про тренировки с собственным весом на стройке и на улице."
+          },
+          {
+            "name": "@AntonKuchumov",
+            "url": "https://www.youtube.com/@antonkuchumov",
+            "note": "Персональный видеоблог."
+          }
+        ]
+      },
+      "awards": {
+        "heading": "Награды",
+        "items": [
+          {
+            "prefix": "лауреат просветительской премии ",
+            "accent": "Знание",
+            "suffix": " в номинации «За вклад в просвещение в сфере „Спорт и ЗОЖ“»",
+            "year": "2021"
+          },
+          {
+            "prefix": "лауреат премии выдающихся выпускников ",
+            "accent": "HSE Alumni Awards",
+            "suffix": " в номинации «Железный человек»",
+            "year": "2020"
+          },
+          {
+            "prefix": "полуфиналист всероссийского конкурса ",
+            "accent": "Лидеры России",
+            "suffix": "",
+            "year": "2019"
+          },
+          {
+            "prefix": "лауреат национальной премии ",
+            "accent": "Гражданская инициатива",
+            "suffix": " в номинации «Здоровье нации»",
+            "year": "2018"
+          },
+          {
+            "prefix": "победитель проекта ",
+            "accent": "Фабрика Здоровья",
+            "suffix": " от Министерства Здравоохранения",
+            "year": "2015"
+          },
+          {
+            "prefix": "победитель всероссийского конкурса ",
+            "accent": "Моя страна - моя Россия",
+            "suffix": " в номинации «Реализованные проекты»",
+            "year": "2014"
+          },
+          {
+            "prefix": "победитель федерального конкурса на ",
+            "accent": "лучший проект по уличным видам спорта",
+            "suffix": " от Министерства Спорта",
+            "year": "2013"
+          }
+        ]
+      },
+      "education": {
+        "heading": "Образование",
+        "items": [
+          {
+            "institution": "Государственный Университет Высшая Школа Экономики",
+            "years": "2005–2009",
+            "note": "Факультет Менеджмента, Бакалавриат."
+          },
+          {
+            "institution": "Национальный Исследовательский Институт Высшая Школа Экономики",
+            "years": "2009–2011",
+            "note": "Кафедра Управления проектами, факультет Менеджмента, Магистратура."
+          },
+          {
+            "institution": "Российский Университет Спорта «ГЦОЛИФК»",
+            "years": "2026–2029",
+            "note": "Аспирантура. Научная специальность: 5.8.4 «Физическая культура и профессиональная физическая подготовка»."
+          }
+        ]
+      },
+      "publications": {
+        "heading": "Научные публикации",
+        "archiveLink": "Все публикации и переводы",
+        "readLabel": "страница статьи",
+        "archiveTitle": "Научные публикации :: Антон Кучумов",
+        "archiveHeading": "Научные публикации и переводы",
+        "archiveDescription": "Каталог научных публикаций Антона Кучумова (РУС «ГЦОЛИФК») о методиках обучения и увеличения количества подтягиваний на перекладине с английскими и китайскими версиями, метаданными для цитирования (APA, BibTeX, RIS, ГОСТ) и ссылками на журналы.",
+        "archiveIntro": "Рецензируемые научные статьи по методике силовой подготовки, обучению подтягиваниям на высокой перекладине и применению резиновых эспандеров. Для каждой работы доступны страницы на русском, английском и китайском языках с готовыми форматами цитирования."
+      },
+      "contacts": {
+        "heading": "Контакты",
+        "emailLabel": "E-mail:",
+        "copy": "copy",
+        "copied": "copied",
+        "profilesLabel": "Профили:"
+      },
+      "footer": {
+        "copyright": "(c) Kuchumov 2026",
+        "quote": "«Кто не сворачивает, тот дойдёт.»"
+      },
+      "paperUi": {
+        "backToHome": "На главную",
+        "allPapers": "Все публикации",
+        "originalTitle": "Оригинальное название",
+        "author": "Автор",
+        "affiliation": "Организация",
+        "journal": "Журнал",
+        "issue": "Выпуск",
+        "pages": "Страницы",
+        "year": "Год",
+        "issn": "ISSN",
+        "doi": "DOI",
+        "openAccess": "Ссылки и файлы",
+        "publisherLink": "Страница номера в журнале",
+        "pdfOriginal": "PDF (оригинал RU)",
+        "pdfTranslated": "PDF (версия RU)",
+        "otherLanguages": "Языковые версии",
+        "abstractHeading": "Структурированная аннотация",
+        "structuredLabels": {
+          "background": "Актуальность",
+          "objective": "Цель исследования",
+          "methods": "Методы и протокол",
+          "results": "Основные результаты",
+          "conclusions": "Выводы"
+        },
+        "keywordsHeading": "Ключевые слова",
+        "contentHeadingOverview": "Подробное содержание и методика исследования",
+        "contentHeadingFull": "Полный текст статьи",
+        "overviewNotice": "Расширенное авторское изложение материалов рецензируемой публикации с ключевыми данными, протоколами и таблицами. Ссылка на официальный выпуск журнала и форматы цитирования приведены ниже.",
+        "fullTextNotice": "Полная авторская версия публикации. При цитировании указывайте библиографические данные оригинального журнального выпуска.",
+        "referencesHeading": "Ключевые источники",
+        "citeHeading": "Как цитировать (Cite this paper)",
+        "citeFormats": {
+          "gost": "ГОСТ",
+          "apa": "APA",
+          "bibtex": "BibTeX",
+          "ris": "RIS"
+        },
+        "downloadRis": "скачать .ris",
+        "copy": "copy",
+        "copied": "copied"
+      }
+    },
+    "en": {
+      "siteTitle": "Anton Kuchumov (WasD) :: Homepage & Publications",
+      "metaDescription": "Personal homepage and scientific publications of Anton Kuchumov (Russian University of Sport GTSOLIFK): pull-up training methodology, loop resistance bands, school physical education, calisthenics projects (NaukaTurnika, SOTKA, Street Workout), and multilingual papers (EN / ZH / RU).",
+      "metaKeywords": [
+        "Anton Kuchumov",
+        "WasD",
+        "pull-up training",
+        "loop resistance bands",
+        "calisthenics research",
+        "school physical education",
+        "lead-up exercises",
+        "anaerobic glycolysis",
+        "GTSOLIFK",
+        "Street Workout",
+        "NaukaTurnika"
+      ],
+      "navLabel": "Sections:",
+      "navAria": "Section navigation",
+      "langLabel": "Lang:",
+      "langAria": "Language switcher",
+      "nav": {
+        "profile": "Profile",
+        "projects": "Projects",
+        "youtube": "YouTube",
+        "awards": "Awards",
+        "education": "Education",
+        "publications": "Publications",
+        "contacts": "Contacts"
+      },
+      "profile": {
+        "heading": "Profile",
+        "name": "Anton Kuchumov",
+        "city": "Moscow",
+        "flagAlt": "Russia",
+        "avatarAlt": "Anton Kuchumov (WasD)",
+        "paragraphs": [
+          "Social entrepreneur, product manager, co-founder of the Street Workout movement, author of the free educational fitness program SOTKA, and founder of NaukaTurnika.",
+          "For over 15 years I have been building physical and digital products at the intersection of education, sports science, and technology. PhD researcher at the Russian University of Sport (GTSOLIFK) focusing on evidence-based calisthenics and pull-up training methodologies."
+        ]
+      },
+      "projects": {
+        "heading": "Projects",
+        "items": [
+          {
+            "name": "NaukaTurnika",
+            "url": "https://naukaturnika.ru/",
+            "years": "2024–...",
+            "note": "Evidence-based personalized calisthenics training routes for pull-ups, dips, and bodyweight skills."
+          },
+          {
+            "name": "SOTKA: 100-Day WorkOut",
+            "url": "https://100.workout.su/",
+            "years": "2013–...",
+            "note": "Free global educational program focused on life transformation through fundamentals of physical activity and healthy habits."
+          },
+          {
+            "name": "Kuchumov.shop",
+            "url": "https://kuchumov.shop/",
+            "years": "2011–...",
+            "note": "Outdoor and home calisthenics training equipment store (formerly WorkOut)."
+          },
+          {
+            "name": "Street Workout",
+            "url": "https://workout.su/",
+            "years": "2009–...",
+            "note": "Urban bodyweight training movement combining accessible strength training, personal growth, and community outreach."
+          }
+        ]
+      },
+      "youtube": {
+        "heading": "YouTube",
+        "items": [
+          {
+            "name": "@StreetWorkout",
+            "url": "https://www.youtube.com/@streetworkout",
+            "note": "Official channel of the Street Workout movement featuring tutorials, training programs, and calisthenics culture."
+          },
+          {
+            "name": "@WorkOutShop",
+            "url": "https://www.youtube.com/@workoutshop",
+            "note": "Kuchumov (formerly WorkOut) store channel with equipment reviews and bodyweight training tutorials."
+          },
+          {
+            "name": "@WhiteHood",
+            "url": "https://www.youtube.com/@whitehood",
+            "note": "White Hood channel featuring outdoor and construction-site bodyweight workouts."
+          },
+          {
+            "name": "@AntonKuchumov",
+            "url": "https://www.youtube.com/@antonkuchumov",
+            "note": "Personal video blog."
+          }
+        ]
+      },
+      "awards": {
+        "heading": "Awards",
+        "items": [
+          {
+            "prefix": "Laureate of the ",
+            "accent": "Znanie (Knowledge)",
+            "suffix": " National Enlightenment Award — \"Contribution to Sports & Healthy Lifestyle Education\"",
+            "year": "2021"
+          },
+          {
+            "prefix": "Laureate of the ",
+            "accent": "HSE Alumni Awards",
+            "suffix": " — \"Iron Man\" category",
+            "year": "2020"
+          },
+          {
+            "prefix": "Semifinalist of the ",
+            "accent": "Leaders of Russia",
+            "suffix": " national management competition",
+            "year": "2019"
+          },
+          {
+            "prefix": "Laureate of the ",
+            "accent": "Civic Initiative",
+            "suffix": " National Award — \"Health of the Nation\"",
+            "year": "2018"
+          },
+          {
+            "prefix": "Winner of the ",
+            "accent": "Health Factory",
+            "suffix": " project by the Ministry of Health of Russia",
+            "year": "2015"
+          },
+          {
+            "prefix": "Winner of the ",
+            "accent": "My Country — My Russia",
+            "suffix": " national competition — \"Implemented Projects\"",
+            "year": "2014"
+          },
+          {
+            "prefix": "Winner of the federal award for the ",
+            "accent": "Best Street Sports Project",
+            "suffix": " by the Ministry of Sport of Russia",
+            "year": "2013"
+          }
+        ]
+      },
+      "education": {
+        "heading": "Education",
+        "items": [
+          {
+            "institution": "Higher School of Economics (HSE University)",
+            "years": "2005–2009",
+            "note": "Bachelor of Management."
+          },
+          {
+            "institution": "National Research University Higher School of Economics (HSE University)",
+            "years": "2009–2011",
+            "note": "Master of Management, Department of Project Management."
+          },
+          {
+            "institution": "Russian University of Sport (GTSOLIFK)",
+            "years": "2026–2029",
+            "note": "PhD program. Research specialty: 5.8.4 Physical Culture and Professional Physical Training."
+          }
+        ]
+      },
+      "publications": {
+        "heading": "Scientific Publications",
+        "archiveLink": "All publications & citations",
+        "readLabel": "read paper",
+        "archiveTitle": "Scientific Publications :: Anton Kuchumov",
+        "archiveHeading": "Scientific Publications (English Editions)",
+        "archiveDescription": "Peer-reviewed scientific publications by Anton Kuchumov (Russian University of Sport, GTSOLIFK) on pull-up training methodology, loop resistance bands, and school physical education, with English and Chinese editions, Google Scholar metadata, and APA/BibTeX/RIS citation export.",
+        "archiveIntro": "Peer-reviewed Russian sports science publications translated and structured for international researchers. Each article page includes English, Chinese, and Russian versions, Highwire/Schema.org academic metadata, journal links, and one-click APA, BibTeX, and RIS citations."
+      },
+      "contacts": {
+        "heading": "Contacts",
+        "emailLabel": "E-mail:",
+        "copy": "copy",
+        "copied": "copied",
+        "profilesLabel": "Profiles:"
+      },
+      "footer": {
+        "copyright": "(c) Kuchumov 2026",
+        "quote": "\"He who does not turn back will reach the goal.\""
+      },
+      "paperUi": {
+        "backToHome": "Homepage",
+        "allPapers": "All publications",
+        "originalTitle": "Original Russian title",
+        "author": "Author",
+        "affiliation": "Affiliation",
+        "journal": "Journal",
+        "issue": "Issue",
+        "pages": "Pages",
+        "year": "Year",
+        "issn": "ISSN",
+        "doi": "DOI",
+        "openAccess": "Links & files",
+        "publisherLink": "Journal issue page",
+        "pdfOriginal": "PDF (Original RU)",
+        "pdfTranslated": "PDF (English)",
+        "otherLanguages": "Languages",
+        "abstractHeading": "Structured Abstract",
+        "structuredLabels": {
+          "background": "Background",
+          "objective": "Objective",
+          "methods": "Methods & Protocol",
+          "results": "Key Results",
+          "conclusions": "Conclusions"
+        },
+        "keywordsHeading": "Keywords",
+        "contentHeadingOverview": "Extended Research Overview & Methodology",
+        "contentHeadingFull": "Full Text (Author's English Translation)",
+        "overviewNotice": "Author's English overview of the peer-reviewed Russian publication, including key methodology, physiological rationale, protocols, and comparative tables. Please cite the original journal publication using the formats below.",
+        "fullTextNotice": "Author's English translation of the peer-reviewed Russian publication. Please cite the original journal publication using the citation formats below.",
+        "referencesHeading": "Key References",
+        "citeHeading": "Cite This Paper",
+        "citeFormats": {
+          "apa": "APA",
+          "bibtex": "BibTeX",
+          "ris": "RIS",
+          "gost": "GOST (RU)"
+        },
+        "downloadRis": "download .ris",
+        "copy": "copy",
+        "copied": "copied"
+      }
+    },
+    "zh": {
+      "siteTitle": "安东·库丘莫夫 (Anton Kuchumov / WasD) :: 个人主页与学术论文",
+      "metaDescription": "安东·库丘莫夫（俄罗斯国立体育大学 GTSOLIFK 博士研究生）个人主页与学术论文库：引体向上训练方法、环形弹力带辅助训练、学校体育教学辅助练习、街头健身项目及中/英/俄三语论文与引用数据。",
+      "metaKeywords": [
+        "安东·库丘莫夫",
+        "Anton Kuchumov",
+        "引体向上训练方法",
+        "弹力带引体向上",
+        "学校体育教学",
+        "单杠引体向上",
+        "辅助练习",
+        "无氧糖酵解",
+        "徒手健身",
+        "街头健身",
+        "俄罗斯国立体育大学"
+      ],
+      "navLabel": "栏目:",
+      "navAria": "页面导航",
+      "langLabel": "语言:",
+      "langAria": "语言切换",
+      "nav": {
+        "profile": "简介",
+        "projects": "项目",
+        "youtube": "YouTube",
+        "awards": "荣誉",
+        "education": "教育",
+        "publications": "学术论文",
+        "contacts": "联系"
+      },
+      "profile": {
+        "heading": "个人简介",
+        "name": "安东·库丘莫夫 (Anton Kuchumov)",
+        "city": "莫斯科",
+        "flagAlt": "俄罗斯",
+        "avatarAlt": "安东·库丘莫夫 (WasD)",
+        "paragraphs": [
+          "社会企业家、产品经理，街头健身（Street Workout）运动联合创始人，免费全民健身教育项目 SOTKA 作者，以及科学单杠训练平台 NaukaTurnika 创始人。",
+          "逾 15 年来专注于教育、运动科学与数字技术交叉领域的产品研发；现为俄罗斯国立体育大学（GTSOLIFK）博士研究生，致力于基于运动生理学与生物力学的引体向上及徒手力量训练方法研究。"
+        ]
+      },
+      "projects": {
+        "heading": "主要项目",
+        "items": [
+          {
+            "name": "NaukaTurnika（科学单杠）",
+            "url": "https://naukaturnika.ru/",
+            "years": "2024–...",
+            "note": "基于运动科学数据和完成训练路径分析的个性化徒手健身（引体向上、双杠等）训练方案平台。"
+          },
+          {
+            "name": "SOTKA：100天街头健身计划",
+            "url": "https://100.workout.su/",
+            "years": "2013–...",
+            "note": "免费公益体育教育体系，通过系统的体能训练与健康生活方式课程帮助参与者实现长期改变。"
+          },
+          {
+            "name": "Kuchumov.shop",
+            "url": "https://kuchumov.shop/",
+            "years": "2011–...",
+            "note": "户外与家庭徒手健身及弹力带训练器材品牌（原 WorkOut）。"
+          },
+          {
+            "name": "Street Workout",
+            "url": "https://workout.su/",
+            "years": "2009–...",
+            "note": "结合科学徒手训练、个人全面发展与社区公益活动的城市街头健身运动。"
+          }
+        ]
+      },
+      "youtube": {
+        "heading": "YouTube 频道",
+        "items": [
+          {
+            "name": "@StreetWorkout",
+            "url": "https://www.youtube.com/@streetworkout",
+            "note": "Street Workout 官方频道，涵盖徒手健身教学视频、训练计划与街头运动文化。"
+          },
+          {
+            "name": "@WorkOutShop",
+            "url": "https://www.youtube.com/@workoutshop",
+            "note": "Kuchumov（原 WorkOut）训练器材评测与实用单杠力量训练教程。"
+          },
+          {
+            "name": "@WhiteHood",
+            "url": "https://www.youtube.com/@whitehood",
+            "note": "White Hood（白兜帽）户外与城市街头徒手自重训练频道。"
+          },
+          {
+            "name": "@AntonKuchumov",
+            "url": "https://www.youtube.com/@antonkuchumov",
+            "note": "个人视频博客。"
+          }
+        ]
+      },
+      "awards": {
+        "heading": "荣誉与奖项",
+        "items": [
+          {
+            "prefix": "俄罗斯“",
+            "accent": "知识（Znanie）",
+            "suffix": "”国家科普教育奖获奖者（“体育与健康生活方式科普贡献”类别）",
+            "year": "2021"
+          },
+          {
+            "prefix": "高等经济大学杰出校友奖 ",
+            "accent": "HSE Alumni Awards",
+            "suffix": "（“钢铁侠”类别）",
+            "year": "2020"
+          },
+          {
+            "prefix": "全俄管理人才竞赛“",
+            "accent": "俄罗斯领袖（Leaders of Russia）",
+            "suffix": "”半决赛入围者",
+            "year": "2019"
+          },
+          {
+            "prefix": "俄罗斯国家奖“",
+            "accent": "公民倡议（Civic Initiative）",
+            "suffix": "”获奖者（“国民健康”类别）",
+            "year": "2018"
+          },
+          {
+            "prefix": "俄罗斯联邦卫生部“",
+            "accent": "健康工厂（Health Factory）",
+            "suffix": "”项目优胜者",
+            "year": "2015"
+          },
+          {
+            "prefix": "全俄竞赛“",
+            "accent": "我的国家——我的俄罗斯",
+            "suffix": "”优胜者（“已落地项目”类别）",
+            "year": "2014"
+          },
+          {
+            "prefix": "俄罗斯联邦体育部",
+            "accent": "最佳街头体育项目",
+            "suffix": "联邦竞赛优胜者",
+            "year": "2013"
+          }
+        ]
+      },
+      "education": {
+        "heading": "教育背景",
+        "items": [
+          {
+            "institution": "国立高等经济大学（HSE University）",
+            "years": "2005–2009",
+            "note": "管理学院，管理学学士。"
+          },
+          {
+            "institution": "国立研究型大学高等经济学院（HSE University）",
+            "years": "2009–2011",
+            "note": "管理学院项目管理系，管理学硕士。"
+          },
+          {
+            "institution": "俄罗斯国立体育大学（GTSOLIFK）",
+            "years": "2026–2029",
+            "note": "博士研究生。专业代码 5.8.4：体育文化与专业体能训练。"
+          }
+        ]
+      },
+      "publications": {
+        "heading": "学术论文",
+        "archiveLink": "全部论文与引用导出",
+        "readLabel": "阅读中文版",
+        "archiveTitle": "学术论文 :: 安东·库丘莫夫 (Anton Kuchumov)",
+        "archiveHeading": "学术论文（简体中文版）",
+        "archiveDescription": "安东·库丘莫夫（俄罗斯国立体育大学 GTSOLIFK）关于引体向上训练方法、环形弹力带辅助方案及学校体育教学辅助练习的同行评审学术论文中文版、摘要与 BibTeX/APA/RIS 引用格式。",
+        "archiveIntro": "以下为发表于俄罗斯国家级同行评审体育期刊（VAK 核心目录）的论文中文译介与结构化研究成果，面向体育科研人员与高校教师开放检索，并提供 APA、BibTeX、RIS 与 GOST 一键引用导出。"
+      },
+      "contacts": {
+        "heading": "联系方式",
+        "emailLabel": "电子邮箱:",
+        "copy": "copy",
+        "copied": "copied",
+        "profilesLabel": "学术主页:"
+      },
+      "footer": {
+        "copyright": "(c) Kuchumov 2026",
+        "quote": "“只要不偏离方向，终将抵达终点。”"
+      },
+      "paperUi": {
+        "backToHome": "返回主页",
+        "allPapers": "全部论文",
+        "originalTitle": "俄语原题",
+        "author": "作者",
+        "affiliation": "单位",
+        "journal": "期刊",
+        "issue": "期号",
+        "pages": "页码",
+        "year": "年份",
+        "issn": "ISSN",
+        "doi": "DOI",
+        "openAccess": "期刊链接与文件",
+        "publisherLink": "期刊当期页面",
+        "pdfOriginal": "PDF（俄语原文）",
+        "pdfTranslated": "PDF（中文版）",
+        "otherLanguages": "其他语言版本",
+        "abstractHeading": "结构化摘要",
+        "structuredLabels": {
+          "background": "研究背景",
+          "objective": "研究目的",
+          "methods": "研究方法与训练方案",
+          "results": "主要结果",
+          "conclusions": "结论"
+        },
+        "keywordsHeading": "关键词",
+        "contentHeadingOverview": "研究内容详解与训练方案",
+        "contentHeadingFull": "论文全文（作者中文译本）",
+        "overviewNotice": "本页为俄语同行评审期刊论文的作者授权中文详述版本，涵盖核心生理机制、实验方案、结果数据与对比表格。引用本文时请按下方标准格式标注原始俄语期刊出处。",
+        "fullTextNotice": "本页为俄语同行评审期刊论文的作者中文全文译本。引用时请标注原始俄语期刊出处。",
+        "referencesHeading": "主要参考文献",
+        "citeHeading": "引用本文（Cite this paper）",
+        "citeFormats": {
+          "apa": "APA",
+          "bibtex": "BibTeX",
+          "ris": "RIS",
+          "gost": "GOST (RU)"
+        },
+        "downloadRis": "下载 .ris",
+        "copy": "copy",
+        "copied": "copied"
+      }
+    }
+  }
+}

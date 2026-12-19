@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wasd377.github.io/antonkuchumov/sitemap.xml

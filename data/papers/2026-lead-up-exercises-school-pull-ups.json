@@ -1,0 +1,273 @@
+{
+  "slug": "lead-up-exercises-school-pull-ups-2026",
+  "bibtexKey": "kuchumov2026leadup",
+  "order": 2,
+  "year": 2026,
+  "publicationDate": "2026/05",
+  "issue": "3",
+  "firstPage": "2",
+  "lastPage": "6",
+  "issn": "0130-5581",
+  "doi": "",
+  "fullTextMode": "overview",
+  "journal": {
+    "ru": "Физическая культура в школе",
+    "translit": "Fizicheskaya kultura v shkole",
+    "en": "Physical Culture at School",
+    "zh": "学校体育",
+    "publisherUrl": "http://schoolpress.ru/products/magazines/index.php?MAGAZINE_ID=97187&SECTION_ID=49"
+  },
+  "pdfs": {
+    "ru": "",
+    "en": "",
+    "zh": ""
+  },
+  "relatedUrls": [
+    {
+      "url": "https://naukaturnika.ru/blog/tretya-nauchnaya-statya-kuchumova-27-05-2026",
+      "label": {
+        "ru": "Подробный разбор подводящих упражнений и 4-недельный план на НаукаТурника",
+        "en": "Detailed breakdown of lead-up exercises & 4-week progression plan on NaukaTurnika",
+        "zh": "NaukaTurnika 辅助练习详评与四周教学进度方案"
+      }
+    }
+  ],
+  "titleTranslit": "Podvodyashchie uprazhneniya dlya obucheniya shkolnikov podtyagivaniyam iz polozheniya visa na vysokoi perekladine",
+  "content": {
+    "ru": {
+      "title": "Подводящие упражнения для обучения школьников подтягиваниям из положения виса на высокой перекладине",
+      "metaDescription": "Научная статья А.Д. Кучумова (Физическая культура в школе, 2026, № 3, с. 2–6): биомеханическое сравнение 7 подводящих упражнений к подтягиваниям и обоснование частичных повторений в вертикальной траектории.",
+      "keywords": [
+        "подводящие упражнения",
+        "обучение подтягиваниям",
+        "высокая перекладина",
+        "школьная физическая культура",
+        "частичные повторения",
+        "австралийские подтягивания",
+        "негативные подтягивания",
+        "биомеханика движений"
+      ],
+      "abstract": {
+        "background": "При обучении школьников первому подтягиванию из виса на высокой перекладине методические пособия традиционно предлагают австралийские подтягивания, негативные повторения, помощь учителя или изолированные упражнения на руки. Многие из этих средств дают видимость прогресса, но обладают слабым переносом на целевой вертикальный подъём.",
+        "objective": "Провести систематический сравнительный анализ распространённых подводящих упражнений с позиций механики движения (A = F × S) и определить наиболее эффективный и доступный для школьного урока способ обучения подтягиваниям с нуля.",
+        "methods": "Выполнен биомеханический и педагогический анализ семи групп подводящих упражнений по критериям специфичности траектории, измеримости прогрессии нагрузки, травмобезопасности, масштабируемости на класс 25–30 учеников и потребности в дополнительном инвентаре.",
+        "results": "Австралийские подтягивания меняют плоскость тяги и работу лопаток; негативные повторения несут риск срыва в области угла 90° в локтевом суставе и слабо развивают концентрический подъём; помощь партнёра и опора на ноги трудно дозируются; резиновые петли эффективны, но требуют закупки инвентаря. Наилучшим сочетанием специфичности, безопасности и доступности обладают частичные повторения в полной вертикальной траектории с измеримым увеличением амплитуды (¼ → ⅓ → ½ → ⅔ → полное повторение).",
+        "conclusions": "Уменьшение механической работы A = F × S за счёт управляемого сокращения амплитуды S в вертикальной траектории сохраняет двигательный паттерн, позволяет точно дозировать нагрузку без инвентаря и рекомендуется в качестве базового средства обучения школьников первому подтягиванию."
+      },
+      "sections": [
+        {
+          "heading": "1. Механическая основа облегчения упражнения",
+          "paragraphs": [
+            "Механическая работа при подтягивании определяется формулой A = F × S, где F — сила тяжести тела (m × g), а S — вертикальная амплитуда перемещения центра масс. Чтобы адаптировать упражнение для ученика, который ещё не способен выполнить ни одного полного повторения, необходимо уменьшить либо силу F, либо амплитуду S — при сохранении вертикального двигательного паттерна."
+          ]
+        },
+        {
+          "heading": "2. Сравнительный анализ традиционных подводящих упражнений",
+          "paragraphs": [
+            "Оценка семи наиболее распространённых в школьной практике вариантов показывает существенные различия в переносе на высокую перекладину и применимости на массовом уроке:"
+          ],
+          "table": {
+            "headers": ["Упражнение", "Что тренирует", "Перенос на высокий турник", "Ограничения для школы"],
+            "rows": [
+              ["Австралийские (обратные) подтягивания", "Тяга в горизонтальной плоскости", "Слабый — иной угол плеча и траектория лопаток", "Требуются перекладины разной высоты для прогрессии"],
+              ["Негативные (эксцентрические) подтягивания", "Контролируемое опускание", "Частичный — концентрический подъём остаётся слабым звеном", "Риск срыва в точке максимального напряжения (угол в локте ~90°)"],
+              ["Помощь партнёра или учителя", "Полное вертикальное движение", "Высокий — траектория близка к целевой", "Не масштабируется на класс 25–30 учеников, помощь не измеряется"],
+              ["Изолированные упражнения на руки", "Сила сгибателей рук", "Низкий — нет координации «вис → тяга → фиксация»", "Только вспомогательная роль"],
+              ["Подтягивания с раскачкой и махом ног", "Инерция и тайминг", "Отрицательный — закрепляет ошибку техники", "Не засчитывается на нормативах и ГТО"],
+              ["Подтягивания с опорой на ноги", "Вертикальный паттерн с разгрузкой", "Средний — сложно количественно оценить помощь ног", "Прогрессия строится «на глаз»"],
+              ["Подтягивания с резиновыми петлями", "Полная вертикальная амплитуда с измеримой разгрузкой", "Высокий — максимально близко к целевому движению", "Требуется закупка набора петель для класса"]
+            ]
+          }
+        },
+        {
+          "heading": "3. Ключевой вывод: частичные повторения с измеримой амплитудой",
+          "paragraphs": [
+            "Редко используемым, но оптимальным решением для школьного урока выступают частичные повторения из виса в строгой вертикальной траектории. Нагрузка регулируется за счёт измеримого параметра S (подъём на ¼, ⅓, ½ и ⅔ высоты от виса до перекладины), который легко фиксировать визуальной меткой на стойке турника или стене."
+          ],
+          "list": [
+            "Не требуют финансовых затрат и закупки дополнительного инвентаря (в отличие от резиновых петель).",
+            "Сохраняют естественную вертикальную биомеханику подтягивания (в отличие от австралийских подтягиваний) и не требуют нескольких низких перекладин.",
+            "Обеспечивают объективно измеримую прогрессию нагрузки по расстоянию (в отличие от опоры на ноги или помощи партнёра).",
+            "Исключают опасный срыв в свободное падение в точке 90° сгибания локтей (в отличие от негативных подтягиваний): к критическому углу ученик подходит уже подготовленным."
+          ]
+        },
+        {
+          "heading": "4. Практическая 4-недельная схема прогрессии (2–3 раза в неделю)",
+          "paragraphs": [
+            "Предложенная логика измеримой амплитудной прогрессии реализуется в виде поэтапного 4-недельного цикла для обучающихся без исходного умения подтягиваться:"
+          ],
+          "table": {
+            "headers": ["Неделя", "Целевая амплитуда", "Объём и отдых", "Критерий перехода"],
+            "rows": [
+              ["1", "¼ амплитуды (~15–20 см от виса)", "4 × 6–8 повторений, отдых 90 с", "Все подходы без рывков, 2 занятия подряд"],
+              ["2", "⅓ амплитуды", "4 × 5–7 повторений, отдых 90–120 с", "Контролируемый подъём и спуск без дискомфорта в плечах"],
+              ["3", "½ амплитуды", "3–4 × 4–6 повторений, отдых 2 мин", "Уверенная работа в середине диапазона, стабильный хват"],
+              ["4", "⅔ амплитуды + попытки полного подъёма", "3 × 3–5 частичных + 2–3 полные попытки", "Первое чистое подтягивание или стабильный подъём до подбородка"]
+            ]
+          }
+        }
+      ],
+      "references": [
+        "Кучумов А.Д. Методика увеличения количества подтягиваний на перекладине у обучающихся с использованием резиновых эспандеров в виде петель // Физическая культура в школе. 2024. № 6. С. 19–22. DOI: 10.47639/0130-5581_2024_6_19-22.",
+        "Кучумов А.Д. Использование резиновых эспандеров в виде петель для улучшения результативности подтягиваний на перекладине // Физическая культура: воспитание, образование, тренировка. 2026. № 3. С. 64–66."
+      ]
+    },
+    "en": {
+      "title": "Lead-Up Exercises for Teaching School Students Pull-Ups from a Dead Hang on the High Bar",
+      "metaDescription": "Peer-reviewed article by Anton D. Kuchumov (Physical Culture at School, 2026, No. 3, pp. 2–6): biomechanical comparison of 7 pull-up regression exercises and why measurable vertical partial repetitions outperform standard school drills.",
+      "keywords": [
+        "lead-up exercises",
+        "pull-up regressions",
+        "school physical education",
+        "high bar pull-ups",
+        "partial range repetitions",
+        "Australian pull-ups",
+        "eccentric pull-ups",
+        "biomechanics",
+        "calisthenics pedagogy"
+      ],
+      "abstract": {
+        "background": "When teaching beginners their first dead-hang pull-up, physical education manuals typically prescribe inverted (Australian) rows, eccentric negatives, partner assistance, or isolated arm work. In practice, several of these drills create an illusion of progress while transferring poorly to the strict vertical pull-up.",
+        "objective": "To systematically evaluate common pull-up lead-up exercises through basic movement mechanics (A = F × S) and identify the most effective, measurable, and equipment-free regression for school physical education classes.",
+        "methods": "Seven widely used lead-up exercise categories were compared across movement specificity, transfer to the high bar, load quantifiability, joint safety, classroom scalability (25–30 students), and equipment requirements.",
+        "results": "Inverted rows alter shoulder angle and scapular plane; eccentric negatives carry injury risk when students lose control around 90° elbow flexion and under-train concentric pull strength; partner and foot-assisted reps cannot be objectively quantified; and loop resistance bands transfer well but require purchasing class sets. Vertical partial-range repetitions with measurable amplitude progression (¼ → ⅓ → ½ → ⅔ → full ROM) offer the strongest combination of biomechanical specificity, safety, and zero-cost scalability.",
+        "conclusions": "Reducing mechanical work (A = F × S) via controlled, measurable reductions in vertical amplitude S preserves exact pull-up coordination without external equipment and is recommended as the primary regression for teaching beginners their first strict pull-up."
+      },
+      "sections": [
+        {
+          "heading": "1. Mechanical Framework: Work = Force × Amplitude",
+          "paragraphs": [
+            "Mechanical work during a vertical pull-up is governed by A = F × S, where F is gravitational force (body mass × g) and S is vertical displacement. To scale the movement for a student who cannot yet perform a full repetition, a teacher must reduce either effective force F or amplitude S while preserving the vertical pulling trajectory."
+          ]
+        },
+        {
+          "heading": "2. Comparative Analysis of Seven Common Lead-Up Exercises",
+          "paragraphs": [
+            "Evaluating the regressions most commonly found in school curricula reveals major gaps in biomechanical transfer and classroom feasibility:"
+          ],
+          "table": {
+            "headers": ["Lead-Up Exercise", "Primary Adaptation", "Transfer to High Bar", "School Classroom Constraints"],
+            "rows": [
+              ["Australian (inverted) rows", "Horizontal pulling strength", "Low — altered shoulder angle and scapular trajectory", "Requires multiple bar heights for structured progression"],
+              ["Negative (eccentric) pull-ups", "Controlled lowering phase", "Partial — concentric initiation remains underdeveloped", "Injury risk near ~90° elbow angle if control breaks into free fall"],
+              ["Partner or teacher assistance", "Full vertical pull pattern", "High — closely matches target trajectory", "Cannot scale to 25–30 students; assistance cannot be measured"],
+              ["Isolated arm exercises (dumbbells/bars)", "Elbow flexor strength", "Low — lacks hang → pull → top-hold coordination", "Supplementary only, not a replacement for bar work"],
+              ["Kipping / leg-swing pull-ups", "Momentum and timing", "Negative — reinforces non-strict compensatory habits", "Disqualified in standardized school and fitness tests"],
+              ["Foot-assisted pull-ups (bench/floor)", "Vertical pull with leg unloading", "Moderate — vertical plane, but leg help is unmeasurable", "Progression relies on guesswork"],
+              ["Loop resistance band pull-ups", "Full vertical ROM with quantifiable unloading", "High — very close to target movement", "Requires purchasing multi-band sets for school classes"]
+            ]
+          }
+        },
+        {
+          "heading": "3. Core Finding: Measurable Vertical Partial Repetitions",
+          "paragraphs": [
+            "The key pedagogical recommendation of the study is vertical partial-range repetitions from a dead hang: reducing mechanical work strictly through amplitude S (pulling to ¼, ⅓, ½, and ⅔ of full height) while keeping the exact vertical plane. Target height is marked visibly on a bar upright or adjacent wall so progression remains objective."
+          ],
+          "list": [
+            "Zero extra equipment cost compared with loop resistance bands, making classroom adoption immediate.",
+            "Preserves the true vertical pull-up motor pattern (unlike inverted rows) and requires only a standard high bar.",
+            "Provides objectively measurable load progression by distance (unlike foot or partner assistance).",
+            "Avoids the shoulder-shock hazard of uncontrolled eccentric drops past 90° elbow flexion in negative pull-ups, because students only enter that range once concentric strength is built."
+          ]
+        },
+        {
+          "heading": "4. Practical 4-Week School Progression Protocol (2–3×/week)",
+          "paragraphs": [
+            "For beginners starting at zero unassisted pull-ups, measurable amplitude progression can be structured over four introductory weeks:"
+          ],
+          "table": {
+            "headers": ["Week", "Target Vertical Amplitude", "Volume & Rest", "Advancement Criterion"],
+            "rows": [
+              ["1", "¼ ROM (~15–20 cm from dead hang)", "4 × 6–8 reps, 90 s rest", "All sets strict with no kipping for 2 consecutive sessions"],
+              ["2", "⅓ ROM", "4 × 5–7 reps, 90–120 s rest", "Controlled ascent and descent, pain-free shoulders"],
+              ["3", "½ ROM", "3–4 × 4–6 reps, 2 min rest", "Solid mid-range control and full-set grip stability"],
+              ["4", "⅔ ROM + full-range attempts", "3 × 3–5 partials + 2–3 full attempts", "First strict pull-up or consistent chin-level ascent"]
+            ]
+          }
+        }
+      ],
+      "references": [
+        "Kuchumov, A. D. (2024). Metodika uvelicheniya kolichestva podtyagivanii na perekladine u obuchayushchikhsya s ispolzovaniem rezinovykh espanderov v vide petel [Methodology for increasing pull-up repetitions among students using loop resistance bands]. Fizicheskaya kultura v shkole, (6), 19–22. https://doi.org/10.47639/0130-5581_2024_6_19-22",
+        "Kuchumov, A. D. (2026). Ispolzovanie rezinovykh espanderov v vide petel dlya uluchsheniya rezultativnosti podtyagivanii na perekladine [Using loop resistance bands to improve pull-up performance on the high bar]. Fizicheskaya kultura: vospitanie, obrazovanie, trenirovka, (3), 64–66."
+      ]
+    },
+    "zh": {
+      "title": "教授学生高杠悬垂引体向上的辅助练习比较研究",
+      "metaDescription": "安东·库丘莫夫（Anton D. Kuchumov, 2026）同行评审论文中文版：基于力学公式 A=F×S 对比 7 种常见引体向上辅助练习，提出可量化垂直半程重复法与 4 周零基础教学进度方案。",
+      "keywords": [
+        "引体向上辅助练习",
+        "零基础引体向上",
+        "学校体育教学",
+        "高杠悬垂",
+        "垂直半程重复",
+        "澳式引体向上",
+        "离心引体向上",
+        "运动生物力学"
+      ],
+      "abstract": {
+        "background": "在学校体育教授学生完成首个高杠悬垂引体向上时，传统教材多采用澳式引体（斜身引体）、离心下放（负向引体）、同伴托举或孤立手臂训练。实践表明，其中不少方法虽能制造“进步感”，但向标准高杠引体向上的迁移效果较差。",
+        "objective": "从基础力学公式（功 A = F × S）出发，系统比较常见引体向上辅助练习的生物力学迁移率与课堂可行性，确定最适合学校体育课推广的零基础教学方案。",
+        "methods": "从动作轨迹特异性、向高杠迁移率、负荷可量化程度、关节安全性、25–30 人大班适配性及器材成本六个维度，对七类主流辅助练习进行了综合评估。",
+        "results": "斜身引体改变了肩关节发力角度与肩胛骨轨迹；离心引体在肘关节约 90° 最大张力点易失控下坠引发肩关节损伤，且向心拉起力量提升有限；同伴托举与脚部借力难以量化且不便大班组织；弹力带辅助迁移率高但需学校统一采购器材。相比之下，在严格垂直轨迹内按可量化幅度递进的半程重复（¼ → ⅓ → ½ → ⅔ → 全程）兼具高特异性、安全性与零器材成本优势。",
+        "conclusions": "通过在垂直轨迹中精准缩短位移 S 来降低机械功（A = F × S），既完整保留目标动作模式，又可借助标记实现可测量进阶，建议作为中小学及高校零基础引体向上教学的核心辅助手段。"
+      },
+      "sections": [
+        {
+          "heading": "1. 力学原理：功 = 力 × 位移（A = F × S）",
+          "paragraphs": [
+            "引体向上所做的机械功由公式 A = F × S 决定，其中 F 为体重产生的重力（m × g），S 为身体重心垂直上升的位移幅度。对于尚无法完成 1 次标准引体向上的初学者，降低难度的本质只有两条路径：减小负荷 F 或缩短幅度 S，且前提是尽量不破坏垂直拉引的生物力学模式。"
+          ]
+        },
+        {
+          "heading": "2. 七类常见引体向上辅助练习的横向对比",
+          "paragraphs": [
+            "对学校体育教材中最常见的七种辅助练习进行迁移效果与教学条件对比："
+          ],
+          "table": {
+            "headers": ["辅助练习", "主要训练部位/能力", "向高杠引体向上的迁移率", "学校课堂应用局限"],
+            "rows": [
+              ["澳式引体向上（斜身引体）", "水平拉引肌群", "较弱——肩角与肩胛运动平面不同", "进阶需要多种不同高度的低杠"],
+              ["离心（负向）引体向上", "离心控制下放", "部分——向心拉起仍是短板", "肘关节 90° 处易失控骤降，存在肩部冲击伤风险"],
+              ["同伴或教师托举辅助", "完整垂直动作轨迹", "高——接近目标轨迹", "难以在 25–30 人班级同时开展，助力无法量化"],
+              ["手臂孤立力量练习（哑铃等）", "屈肘肌群力量", "低——缺乏“悬垂→启动→顶峰”协同", "仅可作为补充，不能替代单杠练习"],
+              ["摆浪/借力引体向上", "惯性与节奏配合", "负迁移——固化借力坏习惯", "体测与竞赛均不计成绩"],
+              ["脚部支撑辅助（凳/地面）", "垂直轨迹配脚部减重", "中等——脚部借力比例难以控制", "进阶全凭主观感觉"],
+              ["环形弹力带辅助引体向上", "完整垂直幅度配可量化减重", "高——高度贴近标准动作", "需要为班级成套采购多档阻力弹力带"]
+            ]
+          }
+        },
+        {
+          "heading": "3. 核心结论：可量化幅度的垂直半程重复",
+          "paragraphs": [
+            "论文提出的优选方案是从完全悬垂出发的垂直半程重复：不改变运动平面，而是通过可测量的上升高度 S（¼、⅓、½、⅔ 全程幅度）逐级降低负荷。在单杠立柱或墙面做好高度标记后，每次训练的进步都能精确量化。"
+          ],
+          "list": [
+            "相比弹力带：无需额外采购器材，普通学校单杠即可直接开展。",
+            "相比澳式引体：完整保留垂直拉引神经肌肉模式，无需多高度器械。",
+            "相比脚部或同伴辅助：通过上升距离客观衡量相对负荷，进阶路径清晰可控。",
+            "相比离心引体：避免初学者在肘角 90° 临界点失控坠落伤及肩关节，受试者只在力量达标后才进入更高幅度。"
+          ]
+        },
+        {
+          "heading": "4. 零基础四周教学进阶方案（每周 2–3 次）",
+          "paragraphs": [
+            "针对目前 0 次引体向上的学生，可按如下四周方案实施可量化幅度递进："
+          ],
+          "table": {
+            "headers": ["周次", "目标垂直幅度", "训练量与间歇", "进阶判定标准"],
+            "rows": [
+              ["第 1 周", "¼ 幅度（悬垂起拉约 15–20 cm）", "4 组 × 6–8 次，休 90 秒", "连续 2 次课全部无摆浪标准完成"],
+              ["第 2 周", "⅓ 幅度", "4 组 × 5–7 次，休 90–120 秒", "拉起与下放全程受控，肩部无痛感"],
+              ["第 3 周", "½ 幅度", "3–4 组 × 4–6 次，休 2 分钟", "中程发力稳定，握力可撑满全组"],
+              ["第 4 周", "⅔ 幅度 + 全程尝试", "3 组 × 3–5 次半程 + 2–3 次全程尝试", "完成首个标准引体向上或稳定拉至下颌高度"]
+            ]
+          }
+        }
+      ],
+      "references": [
+        "Kuchumov, A. D. (2024). Metodika uvelicheniya kolichestva podtyagivanii na perekladine u obuchayushchikhsya s ispolzovaniem rezinovykh espanderov v vide petel [使用环形弹力带增加学生单杠引体向上次数的方法]. Fizicheskaya kultura v shkole, (6), 19–22. https://doi.org/10.47639/0130-5581_2024_6_19-22",
+        "Kuchumov, A. D. (2026). Ispolzovanie rezinovykh espanderov v vide petel dlya uluchsheniya rezultativnosti podtyagivanii na perekladine [使用环形弹力带提高单杠引体向上成绩的实验研究]. Fizicheskaya kultura: vospitanie, obrazovanie, trenirovka, (3), 64–66."
+      ]
+    }
+  }
+}

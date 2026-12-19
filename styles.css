@@ -1,4 +1,4 @@
-/* Authentic SoGamed ASCII Aesthetic — Fixedsys 8x16 Logo/Frames + IBM Plex Mono Body */
+/* Authentic SoGamed ASCII Aesthetic — Fixedsys 8x16 Logo + Zero-Latency Monospace/CJK Body */
 
 @font-face {
   font-family: "Fixedsys Excelsior";
@@ -10,6 +10,8 @@
 
 :root {
   --sg-bg: #000000;
+  --sg-surface: #0a0a0a;
+  --sg-border: #3a3a3a;
   --sg-ascii: #6e6e6e;
   --sg-logo: #9a9a9a;
   --sg-orange: #ff9900;
@@ -37,11 +39,17 @@ body {
   min-height: 100%;
   background: var(--sg-bg);
   color: var(--sg-text);
-  font-family: "IBM Plex Mono", "Consolas", "Courier New", monospace;
+  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   font-size: 13px;
   font-weight: 400;
-  line-height: 1.42;
+  line-height: 1.44;
   -webkit-font-smoothing: antialiased;
+}
+
+html[lang="zh-Hans"],
+html[lang="zh-Hans"] body {
+  font-family: "IBM Plex Mono", "Noto Sans Mono CJK SC", "Sarasa Mono SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", Consolas, monospace;
+  line-height: 1.62;
 }
 
 ::selection {
@@ -49,10 +57,15 @@ body {
   color: #ffffff;
 }
 
+h1,
 h2,
 h3,
 p,
 ul,
+ol,
+dl,
+dt,
+dd,
 blockquote,
 pre {
   margin: 0;
@@ -80,6 +93,12 @@ button {
 /* Classic Flat Doom ASCII Logo — Authentic SoGamed Fixedsys 8x16 Font */
 .sg-header {
   margin-bottom: 14px;
+}
+
+.sg-logo-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
 }
 
 .sg-logo {
@@ -110,7 +129,7 @@ button {
 .ascii-pipe,
 .ascii-sep,
 .ascii-divider {
-  font-family: "Courier New", "IBM Plex Mono", monospace;
+  font-family: "Courier New", "Liberation Mono", monospace;
   font-size: 13px;
   font-weight: 400;
   color: var(--sg-ascii);
@@ -158,8 +177,31 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
+  justify-content: space-between;
+  column-gap: 1.2ch;
+  row-gap: 2px;
+}
+
+.sg-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
   column-gap: 0.7ch;
   row-gap: 2px;
+}
+
+.sg-lang-switch {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4ch;
+  color: var(--sg-ascii);
+  white-space: nowrap;
+}
+
+.sg-lang-current {
+  color: var(--sg-orange);
+  font-weight: 700;
 }
 
 .ascii-divider {
@@ -230,7 +272,7 @@ button {
   image-rendering: pixelated;
 }
 
-/* Classic 2-Column Layout */
+/* Classic 2-Column Homepage Layout */
 .sg-columns {
   display: grid;
   grid-template-columns: 1fr;
@@ -317,11 +359,249 @@ button {
   margin-top: 1px;
 }
 
+.sg-paper-mini-links {
+  margin-top: 3px;
+  color: var(--sg-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4ch 0.7ch;
+}
+
+.sg-archive-more {
+  margin-top: 8px;
+}
+
 .sg-contacts-row {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   column-gap: 0.6ch;
+  row-gap: 2px;
+}
+
+.sg-profiles-row {
+  margin-top: 5px;
+}
+
+/* Scientific Papers Archive & Article Pages */
+.sg-article {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sg-page-title {
+  color: var(--sg-orange);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.sg-paper-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sg-meta-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 10px;
+  background: var(--sg-surface);
+  border: 1px solid var(--sg-border);
+}
+
+.sg-meta-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1px 12px;
+}
+
+.sg-meta-key {
+  color: var(--sg-muted);
+  font-weight: 600;
+}
+
+.sg-meta-val {
+  color: var(--sg-text);
+  overflow-wrap: anywhere;
+}
+
+.sg-notice {
+  color: var(--sg-muted);
+  border-left: 2px solid var(--sg-orange);
+  padding: 4px 0 4px 10px;
+}
+
+.sg-paper-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.sg-paper-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sg-section-kicker {
+  color: var(--sg-yellow);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.sg-paper-bullets {
+  margin-top: 2px;
+}
+
+.sg-keywords-row {
+  margin-top: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 6px;
+}
+
+.sg-kw {
+  display: inline-block;
+  padding: 1px 6px;
+  border: 1px solid var(--sg-border);
+  background: var(--sg-surface);
+  color: var(--sg-text);
+  font-size: 12px;
+}
+
+.sg-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-color: var(--sg-ascii) var(--sg-surface);
+  scrollbar-width: thin;
+  margin-top: 4px;
+}
+
+.sg-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  background: var(--sg-surface);
+}
+
+.sg-table th,
+.sg-table td {
+  border: 1px solid var(--sg-border);
+  padding: 6px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.sg-table th {
+  color: var(--sg-orange);
+  font-weight: 700;
+  background: #111111;
+}
+
+.sg-ref-list {
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: var(--sg-muted);
+}
+
+.sg-ref-list li {
+  overflow-wrap: anywhere;
+}
+
+/* Archive Cards */
+.sg-paper-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sg-paper-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sg-paper-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.38;
+}
+
+.sg-paper-card-abstract {
+  margin-top: 2px;
+}
+
+.sg-paper-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  color: var(--sg-muted);
+}
+
+/* Citation Widget */
+.sg-cite-box {
+  margin-top: 4px;
+}
+
+.sg-cite-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+}
+
+.sg-cite-tab {
+  color: var(--sg-muted);
+  font-weight: 700;
+  padding: 2px 4px;
+}
+
+.sg-cite-tab:hover,
+.sg-cite-tab:focus-visible {
+  color: var(--sg-red-hover);
+  outline: none;
+}
+
+.sg-cite-tab.is-active {
+  color: var(--sg-orange);
+  text-decoration: underline;
+}
+
+.sg-cite-panel {
+  border: 1px solid var(--sg-border);
+  background: var(--sg-surface);
+  padding: 8px 10px;
+}
+
+.sg-cite-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 10px;
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px dashed var(--sg-border);
+}
+
+.sg-cite-code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.48;
+  color: var(--sg-text);
 }
 
 /* Footer */
@@ -350,6 +630,10 @@ button {
 
   .sg-logo-mobile {
     display: none;
+  }
+
+  .sg-meta-row {
+    grid-template-columns: 165px minmax(0, 1fr);
   }
 }
 
