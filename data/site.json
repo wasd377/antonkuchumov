@@ -228,11 +228,11 @@
       "publications": {
         "heading": "Научные публикации",
         "archiveLink": "Все публикации и переводы",
-        "readLabel": "страница статьи",
+        "readLabel": "аннотация и цитирование",
         "archiveTitle": "Научные публикации :: Антон Кучумов",
-        "archiveHeading": "Научные публикации и переводы",
-        "archiveDescription": "Каталог научных публикаций Антона Кучумова (РУС «ГЦОЛИФК») о методиках обучения и увеличения количества подтягиваний на перекладине с английскими и китайскими версиями, метаданными для цитирования (APA, BibTeX, RIS, ГОСТ) и ссылками на журналы.",
-        "archiveIntro": "Рецензируемые научные статьи по методике силовой подготовки, обучению подтягиваниям на высокой перекладине и применению резиновых эспандеров. Для каждой работы доступны страницы на русском, английском и китайском языках с готовыми форматами цитирования."
+        "archiveHeading": "Научные публикации (аннотации RU / EN / 中文)",
+        "archiveDescription": "Каталог научных публикаций Антона Кучумова (РУС «ГЦОЛИФК») о методиках обучения и увеличения количества подтягиваний: расширенные аннотации на русском, английском и китайском языках, ключевые слова, ссылки на журналы и форматы цитирования.",
+        "archiveIntro": "Рецензируемые научные статьи по методике силовой подготовки и обучению подтягиваниям на высокой перекладине. На сайте размещены расширенные структурированные аннотации, ключевые слова, основные выводы и ссылки на официальные выпуски журналов на русском, английском и китайском языках."
       },
       "contacts": {
         "heading": "Контакты",
@@ -257,24 +257,22 @@
         "year": "Год",
         "issn": "ISSN",
         "doi": "DOI",
-        "openAccess": "Ссылки и файлы",
-        "publisherLink": "Страница номера в журнале",
-        "pdfOriginal": "PDF (оригинал RU)",
-        "pdfTranslated": "PDF (версия RU)",
+        "journalLinksLabel": "Полный текст в журнале",
+        "publisherLink": "Открыть страницу журнала",
+        "doiLink": "Перейти по DOI",
+        "relatedLabel": "Дополнительные материалы",
         "otherLanguages": "Языковые версии",
-        "abstractHeading": "Структурированная аннотация",
+        "abstractHeading": "Расширенная структурированная аннотация",
         "structuredLabels": {
           "background": "Актуальность",
           "objective": "Цель исследования",
           "methods": "Методы и протокол",
           "results": "Основные результаты",
-          "conclusions": "Выводы"
+          "conclusions": "Выводы и практическая значимость"
         },
         "keywordsHeading": "Ключевые слова",
-        "contentHeadingOverview": "Подробное содержание и методика исследования",
-        "contentHeadingFull": "Полный текст статьи",
-        "overviewNotice": "Расширенное авторское изложение материалов рецензируемой публикации с ключевыми данными, протоколами и таблицами. Ссылка на официальный выпуск журнала и форматы цитирования приведены ниже.",
-        "fullTextNotice": "Полная авторская версия публикации. При цитировании указывайте библиографические данные оригинального журнального выпуска.",
+        "highlightsHeading": "Основные положения и ключевые параметры",
+        "abstractOnlyNotice": "На этой странице размещены расширенная структурированная аннотация, ключевые слова и краткие выводы публикации. Полный текст статьи находится на официальном сайте журнала по ссылке выше.",
         "referencesHeading": "Ключевые источники",
         "citeHeading": "Как цитировать (Cite this paper)",
         "citeFormats": {
@@ -452,11 +450,11 @@
       "publications": {
         "heading": "Scientific Publications",
         "archiveLink": "All publications & citations",
-        "readLabel": "read paper",
+        "readLabel": "extended abstract & cite",
         "archiveTitle": "Scientific Publications :: Anton Kuchumov",
-        "archiveHeading": "Scientific Publications (English Editions)",
-        "archiveDescription": "Peer-reviewed scientific publications by Anton Kuchumov (Russian University of Sport, GTSOLIFK) on pull-up training methodology, loop resistance bands, and school physical education, with English and Chinese editions, Google Scholar metadata, and APA/BibTeX/RIS citation export.",
-        "archiveIntro": "Peer-reviewed Russian sports science publications translated and structured for international researchers. Each article page includes English, Chinese, and Russian versions, Highwire/Schema.org academic metadata, journal links, and one-click APA, BibTeX, and RIS citations."
+        "archiveHeading": "Scientific Publications (Extended Abstracts in EN / ZH / RU)",
+        "archiveDescription": "Peer-reviewed scientific publications by Anton Kuchumov (Russian University of Sport, GTSOLIFK) on pull-up training methodology, loop resistance bands, and school physical education: extended English and Chinese abstracts, keywords, journal links, and APA/BibTeX/RIS citations.",
+        "archiveIntro": "Peer-reviewed Russian sports science publications indexed for international researchers. Each entry provides an extended structured abstract, keywords, key findings, direct links to the official journal page/DOI, and one-click APA, BibTeX, and RIS citations."
       },
       "contacts": {
         "heading": "Contacts",
@@ -481,24 +479,22 @@
         "year": "Year",
         "issn": "ISSN",
         "doi": "DOI",
-        "openAccess": "Links & files",
-        "publisherLink": "Journal issue page",
-        "pdfOriginal": "PDF (Original RU)",
-        "pdfTranslated": "PDF (English)",
+        "journalLinksLabel": "Full article at journal",
+        "publisherLink": "Open journal issue page",
+        "doiLink": "Open DOI record",
+        "relatedLabel": "Related materials",
         "otherLanguages": "Languages",
-        "abstractHeading": "Structured Abstract",
+        "abstractHeading": "Extended Structured Abstract",
         "structuredLabels": {
           "background": "Background",
           "objective": "Objective",
           "methods": "Methods & Protocol",
           "results": "Key Results",
-          "conclusions": "Conclusions"
+          "conclusions": "Conclusions & Practical Significance"
         },
         "keywordsHeading": "Keywords",
-        "contentHeadingOverview": "Extended Research Overview & Methodology",
-        "contentHeadingFull": "Full Text (Author's English Translation)",
-        "overviewNotice": "Author's English overview of the peer-reviewed Russian publication, including key methodology, physiological rationale, protocols, and comparative tables. Please cite the original journal publication using the formats below.",
-        "fullTextNotice": "Author's English translation of the peer-reviewed Russian publication. Please cite the original journal publication using the citation formats below.",
+        "highlightsHeading": "Key Takeaways & Core Parameters",
+        "abstractOnlyNotice": "This page hosts an extended English structured abstract, keywords, and key research takeaways. The official full-text article is published by the journal and linked above.",
         "referencesHeading": "Key References",
         "citeHeading": "Cite This Paper",
         "citeFormats": {
@@ -676,11 +672,11 @@
       "publications": {
         "heading": "学术论文",
         "archiveLink": "全部论文与引用导出",
-        "readLabel": "阅读中文版",
+        "readLabel": "扩展摘要与引用",
         "archiveTitle": "学术论文 :: 安东·库丘莫夫 (Anton Kuchumov)",
-        "archiveHeading": "学术论文（简体中文版）",
-        "archiveDescription": "安东·库丘莫夫（俄罗斯国立体育大学 GTSOLIFK）关于引体向上训练方法、环形弹力带辅助方案及学校体育教学辅助练习的同行评审学术论文中文版、摘要与 BibTeX/APA/RIS 引用格式。",
-        "archiveIntro": "以下为发表于俄罗斯国家级同行评审体育期刊（VAK 核心目录）的论文中文译介与结构化研究成果，面向体育科研人员与高校教师开放检索，并提供 APA、BibTeX、RIS 与 GOST 一键引用导出。"
+        "archiveHeading": "学术论文（中文扩展摘要与期刊索引）",
+        "archiveDescription": "安东·库丘莫夫（俄罗斯国立体育大学 GTSOLIFK）关于引体向上训练方法、环形弹力带辅助方案及学校体育教学辅助练习的同行评审论文中文扩展摘要、关键词、官方期刊链接与 BibTeX/APA/RIS 引用格式。",
+        "archiveIntro": "以下为发表于俄罗斯国家级同行评审体育期刊（VAK 核心目录）的论文中文扩展结构化摘要、关键词与核心要点索引，并提供官方期刊直达链接以及 APA、BibTeX、RIS 与 GOST 一键引用导出。"
       },
       "contacts": {
         "heading": "联系方式",
@@ -705,24 +701,22 @@
         "year": "年份",
         "issn": "ISSN",
         "doi": "DOI",
-        "openAccess": "期刊链接与文件",
-        "publisherLink": "期刊当期页面",
-        "pdfOriginal": "PDF（俄语原文）",
-        "pdfTranslated": "PDF（中文版）",
+        "journalLinksLabel": "期刊官方全文链接",
+        "publisherLink": "访问期刊当期页面",
+        "doiLink": "查看 DOI 记录",
+        "relatedLabel": "延伸资料",
         "otherLanguages": "其他语言版本",
-        "abstractHeading": "结构化摘要",
+        "abstractHeading": "扩展结构化摘要",
         "structuredLabels": {
           "background": "研究背景",
           "objective": "研究目的",
           "methods": "研究方法与训练方案",
           "results": "主要结果",
-          "conclusions": "结论"
+          "conclusions": "结论与实践意义"
         },
         "keywordsHeading": "关键词",
-        "contentHeadingOverview": "研究内容详解与训练方案",
-        "contentHeadingFull": "论文全文（作者中文译本）",
-        "overviewNotice": "本页为俄语同行评审期刊论文的作者授权中文详述版本，涵盖核心生理机制、实验方案、结果数据与对比表格。引用本文时请按下方标准格式标注原始俄语期刊出处。",
-        "fullTextNotice": "本页为俄语同行评审期刊论文的作者中文全文译本。引用时请标注原始俄语期刊出处。",
+        "highlightsHeading": "核心要点与关键参数",
+        "abstractOnlyNotice": "本页提供俄语同行评审期刊论文的中文扩展结构化摘要、关键词与核心要点。论文正式全文发布于原期刊官网，请通过上方官方链接查阅。",
         "referencesHeading": "主要参考文献",
         "citeHeading": "引用本文（Cite this paper）",
         "citeFormats": {

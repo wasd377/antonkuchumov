@@ -73,43 +73,6 @@ function hrefTo(fromRelDir, targetRelPath) {
   return `${rootPrefix}${targetRelPath}`;
 }
 
-function resolveExistingPdf(paper, lang) {
-  const candidates = [];
-  if (paper.pdfs && paper.pdfs[lang]) {
-    candidates.push({ lang, file: paper.pdfs[lang] });
-  }
-  if (lang !== "ru" && paper.pdfs && paper.pdfs.ru) {
-    candidates.push({ lang: "ru", file: paper.pdfs.ru });
-  }
-  for (const item of candidates) {
-    const rel = item.file.includes("/")
-      ? item.file.replace(/^\/+/, "")
-      : `papers/${paper.slug}/${item.file}`;
-    if (fs.existsSync(path.join(ROOT, rel))) {
-      return { lang: item.lang, relPath: rel };
-    }
-  }
-  return null;
-}
-
-function listAllExistingPdfs(paper) {
-  const out = [];
-  const seen = new Set();
-  for (const lang of ["ru", "en", "zh"]) {
-    const file = paper.pdfs && paper.pdfs[lang];
-    if (!file) continue;
-    const rel = file.includes("/")
-      ? file.replace(/^\/+/, "")
-      : `papers/${paper.slug}/${file}`;
-    if (seen.has(rel)) continue;
-    if (fs.existsSync(path.join(ROOT, rel))) {
-      seen.add(rel);
-      out.push({ lang, relPath: rel });
-    }
-  }
-  return out;
-}
-
 function buildAuthorSameAs(site) {
   const urls = [...(site.author.sameAs || [])];
   if (site.author.orcid) {
@@ -446,12 +409,11 @@ function renderHomepage(site, papers, lang) {
           return `[<a class="sg-link" href="${escHtml(href)}" hreflang="${site.langMeta[l].hreflang}">${escHtml(site.langMeta[l].label)}</a>]`;
         })
         .join(" ");
-      const pdfInfo = resolveExistingPdf(paper, lang);
-      const pdfBadge = pdfInfo
-        ? ` [<a class="sg-link" href="${escHtml(hrefTo(relDir, pdfInfo.relPath))}">PDF</a>]`
-        : "";
       const doiBadge = paper.doi
         ? ` [<a class="sg-link" href="https://doi.org/${escHtml(paper.doi)}" target="_blank" rel="noopener noreferrer">DOI</a>]`
+        : "";
+      const journalBadge = paper.journal.publisherUrl
+        ? ` [<a class="sg-link" href="${escHtml(paper.journal.publisherUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(t.paperUi.journal)}</a>]`
         : "";
 
       return `            <li>
@@ -459,7 +421,7 @@ function renderHomepage(site, papers, lang) {
               <div>
                 <a class="sg-link" href="${escHtml(paperHref)}">${escHtml(pContent.title)}</a> <span class="sg-count">(${paper.year})</span>
                 <div class="sg-note">${escHtml(renderPaperCitationLine(site, paper, lang))}</div>
-                <div class="sg-paper-mini-links">${langLinks}${doiBadge}${pdfBadge}</div>
+                <div class="sg-paper-mini-links">${langLinks}${doiBadge}${journalBadge}</div>
               </div>
             </li>`;
     })
@@ -622,12 +584,11 @@ function renderPapersArchive(site, papers, lang) {
           return `[<a class="sg-link" href="${escHtml(href)}" hreflang="${site.langMeta[l].hreflang}">${escHtml(site.langMeta[l].label)}</a>]`;
         })
         .join(" ");
-      const pdfInfo = resolveExistingPdf(paper, lang);
-      const pdfLink = pdfInfo
-        ? ` [<a class="sg-link" href="${escHtml(hrefTo(relDir, pdfInfo.relPath))}">PDF</a>]`
-        : "";
       const doiLink = paper.doi
         ? ` [<a class="sg-link" href="https://doi.org/${escHtml(paper.doi)}" target="_blank" rel="noopener noreferrer">DOI: ${escHtml(paper.doi)}</a>]`
+        : "";
+      const journalLink = paper.journal.publisherUrl
+        ? ` [<a class="sg-link" href="${escHtml(paper.journal.publisherUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(ui.publisherLink)}</a>]`
         : "";
       const originalLine =
         lang !== "ru"
@@ -643,7 +604,7 @@ function renderPapersArchive(site, papers, lang) {
           <p class="sg-para sg-paper-card-abstract">${escHtml(pContent.abstract.objective)} ${escHtml(pContent.abstract.results)}</p>
           <div class="sg-paper-card-actions">
             <span class="sg-bracket">[<a class="sg-link" href="${escHtml(paperHref)}">${escHtml(t.publications.readLabel)}</a>]</span>
-            ${langLinks}${doiLink}${pdfLink}
+            ${langLinks}${doiLink}${journalLink}
           </div>
           <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
         </article>`;
@@ -725,8 +686,6 @@ function renderPaperPage(site, paper, lang) {
   const enUrl = absUrl(site, pageRelDir(site, "en", subPath));
   const zhUrl = absUrl(site, pageRelDir(site, "zh", subPath));
 
-  const primaryPdf = resolveExistingPdf(paper, lang);
-  const allPdfs = listAllExistingPdfs(paper);
   const citations = buildCitations(site, paper, lang);
   const risRelPath = `papers/${paper.slug}/citation.ris`;
   const risHref = hrefTo(relDir, risRelPath);
@@ -748,9 +707,8 @@ function renderPaperPage(site, paper, lang) {
     `  <meta name="citation_language" content="${site.langMeta[lang].htmlLang}">`,
     `  <meta name="citation_keywords" content="${escHtml(p.keywords.join("; "))}">`,
     `  <meta name="citation_abstract_html_url" content="${escHtml(canonicalUrl)}">`,
-    `  <meta name="citation_fulltext_html_url" content="${escHtml(canonicalUrl)}">`,
-    primaryPdf
-      ? `  <meta name="citation_pdf_url" content="${escHtml(absUrl(site, primaryPdf.relPath))}">`
+    paper.journal.publisherUrl
+      ? `  <meta name="citation_public_url" content="${escHtml(paper.journal.publisherUrl)}">`
       : null,
     `  <meta name="DC.title" content="${escHtml(p.title)}">`,
     `  <meta name="DC.creator" content="${escHtml(site.author.citationNames[lang])}">`,
@@ -832,15 +790,6 @@ function renderPaperPage(site, paper, lang) {
             { "@type": "ScholarlyArticle", "@id": zhUrl, url: zhUrl, inLanguage: "zh-Hans" },
           ],
         }),
-    ...(primaryPdf
-      ? {
-          encoding: {
-            "@type": "MediaObject",
-            encodingFormat: "application/pdf",
-            contentUrl: absUrl(site, primaryPdf.relPath),
-          },
-        }
-      : {}),
   };
 
   const head = renderHead({
@@ -899,27 +848,27 @@ function renderPaperPage(site, paper, lang) {
     });
   }
 
-  const linkBadges = [];
+  const officialLinks = [];
   if (paper.journal.publisherUrl) {
-    linkBadges.push(
+    officialLinks.push(
       `[<a class="sg-link" href="${escHtml(paper.journal.publisherUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(ui.publisherLink)}</a>]`
     );
   }
-  for (const pdf of allPdfs) {
-    const label = pdf.lang === "ru" ? ui.pdfOriginal : `PDF (${site.langMeta[pdf.lang].label})`;
-    linkBadges.push(
-      `[<a class="sg-link" href="${escHtml(hrefTo(relDir, pdf.relPath))}">${escHtml(label)}</a>]`
+  if (paper.doi) {
+    officialLinks.push(
+      `[<a class="sg-link" href="https://doi.org/${escHtml(paper.doi)}" target="_blank" rel="noopener noreferrer">${escHtml(ui.doiLink)}</a>]`
     );
   }
-  if (Array.isArray(paper.relatedUrls)) {
-    for (const relLink of paper.relatedUrls) {
-      linkBadges.push(
-        `[<a class="sg-link" href="${escHtml(relLink.url)}" target="_blank" rel="noopener noreferrer">${escHtml(relLink.label[lang] || relLink.label.en)}</a>]`
-      );
-    }
+  if (officialLinks.length) {
+    metaRows.push({ label: ui.journalLinksLabel, valueHtml: officialLinks.join(" ") });
   }
-  if (linkBadges.length) {
-    metaRows.push({ label: ui.openAccess, valueHtml: linkBadges.join(" ") });
+
+  if (Array.isArray(paper.relatedUrls) && paper.relatedUrls.length) {
+    const relBadges = paper.relatedUrls.map(
+      (relLink) =>
+        `[<a class="sg-link" href="${escHtml(relLink.url)}" target="_blank" rel="noopener noreferrer">${escHtml(relLink.label[lang] || relLink.label.en)}</a>]`
+    );
+    metaRows.push({ label: ui.relatedLabel, valueHtml: relBadges.join(" ") });
   }
 
   const langRowHtml = site.languages
@@ -955,9 +904,8 @@ function renderPaperPage(site, paper, lang) {
     .map((kw) => `<span class="sg-kw">${escHtml(kw)}</span>`)
     .join(" ");
 
-  const isFullText = paper.fullTextMode === "full";
-  const noticeText = isFullText ? ui.fullTextNotice : ui.overviewNotice;
-  const contentHeading = isFullText ? ui.contentHeadingFull : ui.contentHeadingOverview;
+  const noticeText = ui.abstractOnlyNotice;
+  const contentHeading = ui.highlightsHeading;
 
   const sectionsHtml = (p.sections || []).map(renderPaperSection).join("\n\n");
 
@@ -1079,17 +1027,6 @@ function buildSitemap(site, papers) {
     <lastmod>${today}</lastmod>
     <priority>${group.priority}</priority>
 ${altXml}
-  </url>`);
-    }
-  }
-
-  for (const paper of papers) {
-    for (const pdf of listAllExistingPdfs(paper)) {
-      const loc = absUrl(site, pdf.relPath);
-      urlEntries.push(`  <url>
-    <loc>${escHtml(loc)}</loc>
-    <lastmod>${today}</lastmod>
-    <priority>0.8</priority>
   </url>`);
     }
   }
