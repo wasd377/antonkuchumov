@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://wasd377.github.io/antonkuchumov",
-  "assetVersion": "29",
+  "assetVersion": "30",
   "defaultLang": "ru",
   "xDefaultLang": "en",
   "languages": ["ru", "en", "zh"],
@@ -21,7 +21,7 @@
       "prefix": "en",
       "label": "EN",
       "nativeName": "English",
-      "flag": "gb.gif"
+      "flag": "us.gif"
     },
     "zh": {
       "htmlLang": "zh-Hans",
