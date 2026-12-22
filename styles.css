@@ -505,10 +505,6 @@ button {
   color: var(--sg-text);
 }
 
-.ascii-divider-underscores {
-  letter-spacing: 0;
-}
-
 .sg-ref-list li {
   overflow-wrap: anywhere;
 }

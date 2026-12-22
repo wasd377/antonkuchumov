@@ -9,7 +9,6 @@ const DATA_DIR = path.join(ROOT, "data");
 const PAPERS_DIR = path.join(DATA_DIR, "papers");
 
 const ASCII_DASHES = "-".repeat(120);
-const ASCII_UNDERSCORES = "_".repeat(120);
 const ASCII_PIPE_RAIL = Array.from({ length: 64 }, () => "|").join("\n");
 
 function asciiRuleTop() {
@@ -869,7 +868,7 @@ function renderPaperPage(site, paper, lang) {
   const referencesHtml =
     Array.isArray(p.references) && p.references.length
       ? `\n        <section class="sg-paper-section">
-          <div class="ascii-divider ascii-divider-underscores" aria-hidden="true">${ASCII_UNDERSCORES}</div>
+          <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
           <h2 class="sg-heading">${escHtml(ui.referencesHeading)}</h2>
           <ol class="sg-ref-list">
 ${p.references.map((ref) => `            <li>${escHtml(ref)}</li>`).join("\n")}
