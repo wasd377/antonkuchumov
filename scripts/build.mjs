@@ -905,6 +905,16 @@ function renderPaperPage(site, paper, lang) {
     metaRows.push({ label: ui.journalLinksLabel, valueHtml: officialLinks.join(" ") });
   }
 
+  const keywordsHtml = p.keywords
+    .map((kw) => `<span class="sg-kw">[${escHtml(kw)}]</span>`)
+    .join(" ");
+  if (keywordsHtml) {
+    metaRows.push({
+      label: ui.keywordsHeading,
+      valueHtml: `<span class="sg-keywords-row">${keywordsHtml}</span>`,
+    });
+  }
+
   const metaListHtml = metaRows
     .map(
       (row) => `          <div class="sg-meta-row">
@@ -921,10 +931,6 @@ function renderPaperPage(site, paper, lang) {
       (k) => `          <p class="sg-para"><span class="sg-label">${escHtml(ui.structuredLabels[k])}:</span> ${escHtml(p.abstract[k])}</p>`
     )
     .join("\n");
-
-  const keywordsHtml = p.keywords
-    .map((kw) => `<span class="sg-kw">[${escHtml(kw)}]</span>`)
-    .join(" ");
 
   const noticeText = ui.abstractOnlyNotice;
   const contentHeading = ui.highlightsHeading;
@@ -984,9 +990,6 @@ ${metaListHtml}
 
         <section class="sg-paper-section" id="abstract">
 ${abstractHtml}
-          <div class="sg-keywords-row">
-            <span class="sg-label">${escHtml(ui.keywordsHeading)}:</span> ${keywordsHtml}
-          </div>
           <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
         </section>
 
