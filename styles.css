@@ -424,10 +424,6 @@ button {
   white-space: nowrap;
 }
 
-.sg-archive-more {
-  margin-top: 8px;
-}
-
 .sg-contacts-row {
   display: flex;
   flex-wrap: wrap;

@@ -473,7 +473,6 @@ function renderHomepage(site, papers, lang) {
     })
     .join("\n");
 
-  const archiveHref = hrefTo(relDir, pageRelDir(site, lang, "papers"));
   const profiles = buildAuthorProfilesList(site);
   const profilesRow = profiles.length
     ? `\n          <div class="sg-contacts-row sg-profiles-row">
@@ -552,9 +551,6 @@ ${educationHtml}
           <ul class="sg-list">
 ${papersHtml}
           </ul>
-          <div class="sg-archive-more">
-            ${asciiBracketSpan(`<a class="sg-link" href="${escHtml(archiveHref)}">${escHtml(t.publications.archiveLink)}</a>`)}
-          </div>
           <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
         </section>
 

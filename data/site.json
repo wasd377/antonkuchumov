@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://wasd377.github.io/antonkuchumov",
-  "assetVersion": "40",
+  "assetVersion": "41",
   "defaultLang": "ru",
   "xDefaultLang": "en",
   "languages": ["ru", "en", "zh"],
@@ -230,7 +230,6 @@
       },
       "publications": {
         "heading": "Научные публикации",
-        "archiveLink": "Все публикации и переводы",
         "readLabel": "аннотация и цитирование",
         "archiveTitle": "Научные публикации :: Антон Кучумов",
         "archiveHeading": "Научные публикации (аннотации RU / EN / 中文)",
@@ -447,7 +446,6 @@
       },
       "publications": {
         "heading": "Scientific Publications",
-        "archiveLink": "All publications & citations",
         "readLabel": "extended abstract & cite",
         "archiveTitle": "Scientific Publications :: Anton Kuchumov",
         "archiveHeading": "Scientific Publications (Extended Abstracts in EN / ZH / RU)",
@@ -664,7 +662,6 @@
       },
       "publications": {
         "heading": "学术论文",
-        "archiveLink": "全部论文与引用导出",
         "readLabel": "扩展摘要与引用",
         "archiveTitle": "学术论文 :: 安东·库丘莫夫 (Anton Kuchumov)",
         "archiveHeading": "学术论文（中文扩展摘要与期刊索引）",
