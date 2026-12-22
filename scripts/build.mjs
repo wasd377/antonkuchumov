@@ -632,7 +632,7 @@ function renderPapersArchive(site, papers, lang) {
         ? ` [<a class="sg-link" href="https://doi.org/${escHtml(paper.doi)}" target="_blank" rel="noopener noreferrer">DOI: ${escHtml(paper.doi)}</a>]`
         : "";
       const journalLink = paper.journal.publisherUrl
-        ? ` [<a class="sg-link" href="${escHtml(paper.journal.publisherUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(ui.publisherLink)}</a>]`
+        ? ` <span class="sg-bracket">[<a class="sg-link" href="${escHtml(paper.journal.publisherUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(ui.publisherLink)}</a>]</span>`
         : "";
       const originalLine =
         lang !== "ru"
@@ -893,29 +893,17 @@ function renderPaperPage(site, paper, lang) {
   const officialLinks = [];
   if (paper.journal.publisherUrl) {
     officialLinks.push(
-      `[<a class="sg-link" href="${escHtml(paper.journal.publisherUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(ui.publisherLink)}</a>]`
+      `<span class="sg-bracket">[<a class="sg-link" href="${escHtml(paper.journal.publisherUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(ui.publisherLink)}</a>]</span>`
     );
   }
   if (paper.doi) {
     officialLinks.push(
-      `[<a class="sg-link" href="https://doi.org/${escHtml(paper.doi)}" target="_blank" rel="noopener noreferrer">${escHtml(ui.doiLink)}</a>]`
+      `<span class="sg-bracket">[<a class="sg-link" href="https://doi.org/${escHtml(paper.doi)}" target="_blank" rel="noopener noreferrer">${escHtml(ui.doiLink)}</a>]</span>`
     );
   }
   if (officialLinks.length) {
     metaRows.push({ label: ui.journalLinksLabel, valueHtml: officialLinks.join(" ") });
   }
-
-  const langRowHtml = site.languages
-    .map((l) => {
-      const label = `${site.langMeta[l].label} (${site.langMeta[l].nativeName})`;
-      if (l === lang) {
-        return `<span class="sg-accent">${escHtml(label)}</span>`;
-      }
-      const href = hrefTo(relDir, pageRelDir(site, l, subPath));
-      return `<a class="sg-link" href="${escHtml(href)}" hreflang="${site.langMeta[l].hreflang}">${escHtml(label)}</a>`;
-    })
-    .join(' <span class="ascii-sep" aria-hidden="true">|</span> ');
-  metaRows.push({ label: ui.otherLanguages, valueHtml: langRowHtml });
 
   const metaListHtml = metaRows
     .map(
@@ -992,11 +980,9 @@ ${renderHeader({ site, lang, relDir, subPath, navHtml, homeHref })}
 ${metaListHtml}
             </dl>`)}
           ${asciiBox(`            <p class="sg-notice">${escHtml(noticeText)}</p>`, "sg-notice-box")}
-          <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
         </header>
 
         <section class="sg-paper-section" id="abstract">
-          <h2 class="sg-heading">${escHtml(ui.abstractHeading)}</h2>
 ${abstractHtml}
           <div class="sg-keywords-row">
             <span class="sg-label">${escHtml(ui.keywordsHeading)}:</span> ${keywordsHtml}

@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://wasd377.github.io/antonkuchumov",
-  "assetVersion": "33",
+  "assetVersion": "34",
   "defaultLang": "ru",
   "xDefaultLang": "en",
   "languages": ["ru", "en", "zh"],
@@ -259,11 +259,9 @@
         "issn": "ISSN",
         "doi": "DOI",
         "journalLinksLabel": "Полный текст в журнале",
-        "publisherLink": "Открыть страницу журнала",
+        "publisherLink": "Открыть",
         "doiLink": "Перейти по DOI",
         "relatedLabel": "Дополнительные материалы",
-        "otherLanguages": "Языковые версии",
-        "abstractHeading": "Расширенная структурированная аннотация",
         "structuredLabels": {
           "background": "Актуальность",
           "objective": "Цель исследования",
@@ -274,7 +272,7 @@
         "keywordsHeading": "Ключевые слова",
         "highlightsHeading": "Основные положения и ключевые параметры",
         "abstractOnlyNotice": "На этой странице размещены расширенная структурированная аннотация, ключевые слова и краткие выводы публикации. Полный текст статьи находится на официальном сайте журнала по ссылке выше.",
-        "referencesHeading": "Ключевые источники",
+        "referencesHeading": "Литература",
         "citeHeading": "Как цитировать (Cite this paper)",
         "citeFormats": {
           "gost": "ГОСТ",
@@ -479,11 +477,9 @@
         "issn": "ISSN",
         "doi": "DOI",
         "journalLinksLabel": "Full article at journal",
-        "publisherLink": "Open journal issue page",
+        "publisherLink": "Open",
         "doiLink": "Open DOI record",
         "relatedLabel": "Related materials",
-        "otherLanguages": "Languages",
-        "abstractHeading": "Extended Structured Abstract",
         "structuredLabels": {
           "background": "Background",
           "objective": "Objective",
@@ -494,7 +490,7 @@
         "keywordsHeading": "Keywords",
         "highlightsHeading": "Key Takeaways & Core Parameters",
         "abstractOnlyNotice": "This page hosts an extended English structured abstract, keywords, and key research takeaways. The official full-text article is published by the journal and linked above.",
-        "referencesHeading": "Key References",
+        "referencesHeading": "References",
         "citeHeading": "Cite This Paper",
         "citeFormats": {
           "apa": "APA",
@@ -699,11 +695,9 @@
         "issn": "ISSN",
         "doi": "DOI",
         "journalLinksLabel": "期刊官方全文链接",
-        "publisherLink": "访问期刊当期页面",
+        "publisherLink": "打开",
         "doiLink": "查看 DOI 记录",
         "relatedLabel": "延伸资料",
-        "otherLanguages": "其他语言版本",
-        "abstractHeading": "扩展结构化摘要",
         "structuredLabels": {
           "background": "研究背景",
           "objective": "研究目的",
@@ -714,7 +708,7 @@
         "keywordsHeading": "关键词",
         "highlightsHeading": "核心要点与关键参数",
         "abstractOnlyNotice": "本页提供俄语同行评审期刊论文的中文扩展结构化摘要、关键词与核心要点。论文正式全文发布于原期刊官网，请通过上方官方链接查阅。",
-        "referencesHeading": "主要参考文献",
+        "referencesHeading": "参考文献",
         "citeHeading": "引用本文（Cite this paper）",
         "citeFormats": {
           "apa": "APA",

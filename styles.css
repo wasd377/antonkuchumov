@@ -216,8 +216,8 @@ button {
 }
 
 .sg-lang-current {
-  color: var(--sg-orange);
-  font-weight: 700;
+  color: var(--sg-text);
+  font-weight: 400;
 }
 
 .sg-lang-flag {
