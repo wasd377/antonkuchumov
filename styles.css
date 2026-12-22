@@ -212,7 +212,6 @@ button {
 .sg-lang-item {
   display: inline-flex;
   align-items: center;
-  gap: 0.35ch;
 }
 
 .sg-lang-current {
