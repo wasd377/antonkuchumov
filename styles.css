@@ -101,6 +101,10 @@ button {
   color: inherit;
 }
 
+.sg-logo-row {
+  position: relative;
+}
+
 .sg-logo {
   font-family: "Fixedsys Excelsior", "Fixedsys", "Terminal", monospace;
   color: var(--sg-logo);
@@ -191,13 +195,18 @@ button {
 }
 
 .sg-lang-switch {
-  flex: 0 0 auto;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
   display: inline-flex;
   align-items: center;
   gap: 0.4ch;
-  margin-left: auto;
+  padding-left: 0.8ch;
+  background: var(--sg-bg);
   color: var(--sg-ascii);
   white-space: nowrap;
+  line-height: 1;
 }
 
 .sg-lang-item {

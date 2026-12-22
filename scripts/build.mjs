@@ -257,7 +257,10 @@ function renderHeader({ site, lang, relDir, subPath, navHtml, homeHref }) {
 
   return `    <!-- HEADER: CLASSIC FLAT DOOM ASCII LOGO SITTING DIRECTLY ON MENU LINE -->
     <header class="sg-header">
+      <div class="sg-logo-row">
       ${logoDesktopHtml}
+      ${renderLangSwitcher(site, lang, relDir, subPath)}
+      </div>
 
       <div class="ascii-rule ascii-rule-top" aria-hidden="true"><span>,</span><span class="ascii-dashes">${ASCII_DASHES}</span><span>.</span></div>
 
@@ -265,7 +268,6 @@ function renderHeader({ site, lang, relDir, subPath, navHtml, homeHref }) {
         <span class="ascii-pipe" aria-hidden="true">|</span>
         <div class="ascii-row-body">
           <div class="sg-nav-links">${navHtml}</div>
-          ${renderLangSwitcher(site, lang, relDir, subPath)}
         </div>
         <span class="ascii-pipe" aria-hidden="true">|</span>
       </nav>
