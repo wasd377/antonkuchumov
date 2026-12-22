@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://wasd377.github.io/antonkuchumov",
-  "assetVersion": "28",
+  "assetVersion": "29",
   "defaultLang": "ru",
   "xDefaultLang": "en",
   "languages": ["ru", "en", "zh"],
@@ -457,7 +457,7 @@
         "archiveTitle": "Scientific Publications :: Anton Kuchumov",
         "archiveHeading": "Scientific Publications (Extended Abstracts in EN / ZH / RU)",
         "archiveDescription": "Peer-reviewed scientific publications by Anton Kuchumov (Russian University of Sport, GTSOLIFK) on pull-up training methodology, loop resistance bands, and school physical education: extended English and Chinese abstracts, keywords, journal links, and APA/BibTeX/RIS citations.",
-        "archiveIntro": "Peer-reviewed Russian sports science publications indexed for international researchers. Each entry provides an extended structured abstract, keywords, key findings, direct links to the official journal page/DOI, and one-click APA, BibTeX, and RIS citations."
+        "archiveIntro": "Peer-reviewed Russian sports science publications indexed for international researchers. Each entry provides an extended structured abstract, keywords, key findings, a direct link to the official journal page, and one-click APA, BibTeX, and RIS citations."
       },
       "contacts": {
         "heading": "Contacts",

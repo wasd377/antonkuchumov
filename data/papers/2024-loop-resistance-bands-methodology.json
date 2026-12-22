@@ -8,7 +8,7 @@
   "firstPage": "19",
   "lastPage": "22",
   "issn": "0130-5581",
-  "doi": "10.47639/0130-5581_2024_6_19-22",
+  "doi": "",
   "journal": {
     "ru": "Физическая культура в школе",
     "translit": "Fizicheskaya kultura v shkole",
@@ -24,157 +24,186 @@
         "en": "Journal issue record in Znanium Electronic Library",
         "zh": "Znanium 电子图书馆期刊收录记录"
       }
-    },
-    {
-      "url": "https://workout.su/articles/1039-podtjagivanija-iz-10-v-30-vtoraja-redakcija",
-      "label": {
-        "ru": "Открытый разбор теоретической модели энергообеспечения (WorkOut.su)",
-        "en": "Open author commentary on the bioenergetic training model (WorkOut.su)",
-        "zh": "作者关于供能系统训练模型的公开解读（WorkOut.su）"
-      }
     }
   ],
   "titleTranslit": "Metodika uvelicheniya kolichestva podtyagivanii na perekladine u obuchayushchikhsya s ispolzovaniem rezinovykh espanderov v vide petel",
   "content": {
     "ru": {
       "title": "Методика увеличения количества подтягиваний на перекладине у обучающихся с использованием резиновых эспандеров в виде петель",
-      "metaDescription": "Первая научная статья А.Д. Кучумова (Физическая культура в школе, 2024, № 6, с. 19–22, DOI: 10.47639/0130-5581_2024_6_19-22): биоэнергетическая методика увеличения числа подтягиваний с резиновыми петлями.",
+      "metaDescription": "Статья А.Д. Кучумова (Физическая культура в школе, 2024, № 6, с. 19–22): методика увеличения числа подтягиваний у школьников за счёт 5 подходов по 15 повторений с резиновой петлёй в зоне анаэробного гликолиза.",
       "keywords": [
-        "подтягивания на перекладине",
-        "методика тренировок",
+        "ГТО",
+        "обучение",
+        "подтягивания",
         "резиновые эспандеры",
-        "резиновые петли",
-        "энергообеспечение мышц",
+        "школа",
+        "учащийся",
         "анаэробный гликолиз",
-        "обучающиеся",
-        "физическая культура в школе"
+        "силовая выносливость"
       ],
       "abstract": {
-        "background": "Традиционные схемы увеличения числа подтягиваний («лесенки», подходы до отказа с собственным весом) часто удерживают время под нагрузкой в коротком креатинфосфатном диапазоне (до 10 секунд), не обеспечивая целевого развития локальной мышечной выносливости, необходимой для многоповторного выполнения норматива.",
-        "objective": "Разработать научно обоснованную методику организации тренировочного процесса для увеличения количества подтягиваний на высокой перекладине у обучающихся на основе данных о временной динамике механизмов энергообеспечения мышц.",
-        "methods": "Теоретическое проектирование тренировочного протокола с опорой на кривые вклада систем энергообеспечения (АТФ, АТФ–КрФ, анаэробный гликолиз, аэробное окисление) и подбор компенсирующего сопротивления резиновых петель, позволяющего удержать продолжительность рабочего подхода в гликолитическом диапазоне.",
-        "results": "Сформулирована модель тренировки на основе управляемой разгрузки веса тела резиновыми петлями при полном сохранении техники подтягивания: 5 рабочих подходов заданной длительности в зоне анаэробного гликолиза (от 15 повторений при контролируемом темпе ~2 с на повторение), достаточные паузы восстановления (3–4 минуты) и периодичность 2–3 раза в неделю с пошаговым уменьшением жёсткости петли.",
-        "conclusions": "Целенаправленное удержание рабочих подходов внутри временного окна анаэробного гликолиза за счёт резиновых петель устраняет главный недостаток классических схем и формирует методическую базу для последующей экспериментальной проверки (реализованной в публикации 2026 г.)."
+        "background": "Подтягивания входят в нормативы ГТО, однако универсальной методики увеличения их количества, подходящей любому школьнику, до сих пор не было. По данным, на которые опирается статья, норматив не выполняют 40% юношей на высокой перекладине и 70% девушек на низкой. На уроках учителя часто опираются на собственные приёмы без опоры на физиологию силовой выносливости.",
+        "objective": "Предложить учителям физкультуры методику увеличения количества подтягиваний, основанную на механизмах энергообеспечения мышц и на использовании резиновых эспандеров в виде петель.",
+        "methods": "Теоретическое обоснование строится на смене вклада АТФ–КрФ, анаэробного и аэробного гликолиза по ходу работы. При темпе 1-0-1-0 первые 2–3 повторения обеспечиваются запасами АТФ и КрФ, примерно с 4-го по 10-е повторение ведущим становится анаэробный гликолиз, после 15 повторений его доля снижается. Для стимула нужен подход длительностью 10–30 секунд, то есть 5–15 повторений. Петля снижает интенсивность и позволяет выполнить целевые 15 повторений, сохраняя работу хвата, широчайших мышц и сгибателей рук.",
+        "results": "Основная часть занятия: 5 подходов по 15 повторений, отдых 3 минуты. Число подходов выбрано так, чтобы не допускать выраженной эмоциональной усталости и потери концентрации. На первом уроке петлю подбирают так, чтобы ученик выполнил не менее 4 из 5 подходов. Если выполнены все 5, на следующем занятии переходят на петлю с меньшим натяжением. Занятия рекомендуются 2–3 раза в неделю до целевого результата; для поддержания достаточно 1–2 раз в неделю.",
+        "conclusions": "Методика рассчитана на школьника, который уже может самостоятельно выполнить хотя бы одно полноценное подтягивание. Автор отдельно отмечает, что подход может быть полезен и для роста результата примерно до 20–25 повторений при том же темпе, а работа в зоне, где основную роль играет аэробный гликолиз, требует отдельного исследования."
       },
       "sections": [
         {
-          "heading": "1. Постановка проблемы и роль систем энергообеспечения",
+          "heading": "1. Зачем нужна отдельная методика",
           "paragraphs": [
-            "Если обучающийся уже способен выполнить хотя бы одно чистое подтягивание, лимитирующим фактором роста количества повторений в одном подходе становится не столько максимальная разовая сила, сколько способность мышц поддерживать энергообеспечение в заданном временном окне.",
-            "На первых ~2 секундах работа обеспечивается преимущественно запасами свободного АТФ, до ~10 секунд — креатинфосфатным механизмом (АТФ–КрФ), далее ведущую роль до конца первой минуты берёт анаэробный гликолиз, после чего возрастает доля аэробного окисления. Следовательно, короткие подходы по 3–5 повторений почти не нагружают гликолитический механизм, от которого зависит выполнение школьных и вузовских нормативов на 10–15+ подтягиваний."
+            "Если ученик уже выполняет одно полноценное подтягивание, дальнейший рост числа повторений автор связывает прежде всего со специфической выносливостью: повторение выполняется, пока доступной энергии хватает на требуемый импульс силы.",
+            "Короткие подходы в основном расходуют запасы АТФ и КрФ и почти не нагружают анаэробный гликолиз. Для школьного норматива ГТО верхняя планка на высокой перекладине составляет 15 повторений, поэтому именно этот диапазон выбран как целевой."
           ]
         },
         {
-          "heading": "2. Принцип разгрузки резиновой петлёй",
+          "heading": "2. Параметры занятия",
           "paragraphs": [
-            "Чтобы вывести обучающегося с невысоким исходным максимумом в гликолитический диапазон времени под нагрузкой без искажения биомеханики, используется резиновый эспандер в виде замкнутой петли. Петля компенсирует часть массы тела, позволяя выполнить полный рабочий подход на высокой перекладине с вовлечением тех же мышечных групп и того же хвата, что и в контрольном упражнении."
-          ]
+            "Секундомер на уроке неудобен, поэтому длительность 10–30 секунд переведена в повторения при темпе 1-0-1-0. Наиболее полезным для роста результата автор считает подход максимальной целевой длительности — 15 повторений."
+          ],
+          "table": {
+            "headers": ["Параметр", "Значение в методике 2024 года"],
+            "rows": [
+              ["Темп", "1-0-1-0, около 2 секунд на повторение"],
+              ["Рабочий подход", "5 подходов по 15 повторений"],
+              ["Отдых между подходами", "3 минуты"],
+              ["Частота до целевого результата", "2–3 раза в неделю"],
+              ["Поддержание результата", "1–2 раза в неделю"],
+              ["Подбор петли на первом занятии", "Не менее 4 из 5 подходов выполнены"],
+              ["Прогрессия", "Все 5 подходов выполнены — более слабая петля"]
+            ]
+          }
         },
         {
-          "heading": "3. Базовые параметры методики и развитие в исследовании 2026 г.",
+          "heading": "3. Роль резиновой петли",
           "paragraphs": [
-            "В публикации 2024 года предложена базовая архитектура протокола: 5 подходов в целевой гликолитической длительности, отдых 3–4 минуты между подходами, 2–3 занятия в неделю и постепенный переход к более тонким петлям по мере адаптации.",
-            "В дальнейшей экспериментальной работе 2026 года («Физическая культура: воспитание, образование, тренировка», № 3, с. 64–66) параметры были уточнены на эмпирической выборке (67 участников, 138 маршрутов): оптимальной конфигурацией подтверждены 5 подходов × 15 повторений (30 с при темпе 1-0-1-0), отдых 4 минуты и частота 2 тренировки в неделю."
+            "Петля уменьшает интенсивность и позволяет набрать объём, который для развития выносливости важнее предельной интенсивности. При этом в одном движении сохраняется работа основных мышечных групп подтягивания, без перекоса, когда руки уже не держат перекладину или, наоборот, вис ещё возможен, а подтянуться сил не хватает."
           ]
         }
       ],
       "references": [
-        "Gastin P. B. Energy system interaction and relative contribution during maximal exercise // Sports Medicine. 2001. Vol. 31(10). P. 725–741.",
-        "Кучумов А.Д. Использование резиновых эспандеров в виде петель для улучшения результативности подтягиваний на перекладине // Физическая культура: воспитание, образование, тренировка. 2026. № 3. С. 64–66."
+        "Устинов Е.Ю. Сравнение результатов юношей и девушек относительно норм комплекса ГТО // Мир педагогики и психологии. 2017. № 4(9).",
+        "Schnabel G., Harre D., Borde A. Trainingswissenschaft. Berlin: Sportverlag, 1994.",
+        "Gastin P.B., Lawson D.L. Influence of training status on maximal accumulated oxygen deficit during all-out exercise // European Journal of Applied Physiology. 1994. Vol. 69. P. 321–330.",
+        "Bishop D.J. Can we optimise the exercise training prescription to maximise improvements in mitochondria function and content? // Biochimica et Biophysica Acta. 2014. Vol. 1840. P. 1266–1275."
       ]
     },
     "en": {
       "title": "Methodology for Increasing Pull-Up Repetitions Among Students Using Loop Resistance Bands",
-      "metaDescription": "Peer-reviewed methodology paper by Anton D. Kuchumov (Physical Culture at School, 2024, No. 6, pp. 19–22, DOI: 10.47639/0130-5581_2024_6_19-22) introducing a bioenergetic loop-band training framework for pull-up endurance.",
+      "metaDescription": "Anton D. Kuchumov (Physical Culture at School, 2024, No. 6, pp. 19–22): a school pull-up method using 5 sets of 15 band-assisted repetitions in the anaerobic glycolytic range.",
       "keywords": [
-        "pull-up methodology",
+        "pull-ups",
         "loop resistance bands",
-        "muscle bioenergetics",
+        "GTO",
+        "physical education",
+        "school",
         "anaerobic glycolysis",
-        "ATP-PCr system",
-        "high bar pull-ups",
-        "school physical education",
         "strength endurance"
       ],
       "abstract": {
-        "background": "Conventional bodyweight pull-up schemes (ladders, short max-effort sets) keep time under tension within the brief ATP–PCr window (<10 s) for most students, failing to provide an adequate training stimulus for the anaerobic glycolytic capacity required for higher-repetition pull-up tests.",
-        "objective": "To design a physiology-grounded training methodology for increasing pull-up repetition capacity among school and university students using elastic loop resistance bands.",
-        "methods": "Theoretical protocol formulation grounded in time-dependent energy system contribution curves (ATP, ATP–PCr, anaerobic glycolysis, oxidative phosphorylation), pairing controlled repetition tempo with calibrated elastic band unloading.",
-        "results": "The proposed methodology prescribes 5 high-bar working sets held inside the anaerobic glycolytic duration window (≥15 controlled repetitions at ~2 s/rep), extended inter-set recovery (3–4 minutes), and 2–3 weekly sessions with progressive reduction in band tension as set targets are met.",
-        "conclusions": "Deliberately targeting the anaerobic glycolytic window through loop-band load calibration overcomes the primary limitation of unassisted low-rep failure sets and establishes the theoretical framework subsequently validated empirically in Kuchumov (2026)."
+        "background": "Pull-ups are part of the Russian GTO fitness tests, yet the paper argues that schools still lacked a universal method for increasing repetition count. It cites a 40% failure rate among boys on the high bar and a 70% failure rate among girls on the low bar, and links weak results to teaching that is not grounded in the physiology of strength endurance.",
+        "objective": "To give physical education teachers a method for increasing pull-up repetitions, based on muscle energy systems and loop resistance bands.",
+        "methods": "The rationale follows the changing contribution of ATP–PCr, anaerobic glycolysis, and aerobic glycolysis. At a 1-0-1-0 tempo, the first 2–3 repetitions rely on ATP and creatine phosphate, anaerobic glycolysis leads from about repetition 4 to 10, and its share declines after 15 repetitions. A useful set lasts 10–30 seconds, or 5–15 repetitions. A loop band lowers intensity so the student can complete the target of 15 repetitions while still using grip, latissimus dorsi, and elbow flexors.",
+        "results": "The core session is 5 sets of 15 repetitions with 3 minutes of rest. Set count is limited to avoid marked emotional fatigue and loss of concentration. On the first lesson the band is chosen so the student completes at least 4 of 5 sets. If all 5 sets are completed, the next lesson uses a lighter band. Training is recommended 2–3 times per week until the target is reached; 1–2 sessions per week are treated as enough to maintain the result.",
+        "conclusions": "The method is intended for a student who can already perform at least one full unassisted pull-up. The author notes that the same approach may also help raise the result to about 20–25 repetitions at the same tempo, while work dominated by aerobic glycolysis needs separate study."
       },
       "sections": [
         {
-          "heading": "1. Bioenergetic Foundations of Multi-Repetition Pull-Ups",
+          "heading": "1. Why a separate method is needed",
           "paragraphs": [
-            "Once a student can complete at least one strict pull-up, further growth in single-set repetition count depends largely on local muscular energy supply within the relevant time domain rather than one-repetition maximal strength alone.",
-            "Free ATP dominates the first ~2 seconds of maximal effort, ATP–PCr supplies primary energy up to ~10 seconds, anaerobic glycolysis carries the primary load through roughly 30–60 seconds, and oxidative phosphorylation dominates beyond the first minute. Short unassisted sets of 3–5 repetitions therefore terminate before delivering a meaningful glycolytic stimulus."
+            "Once a student can perform one full pull-up, further gains in repetition count are treated mainly as a question of specific endurance: a repetition is completed while available energy still covers the required force impulse.",
+            "Short sets mainly draw on ATP and creatine phosphate and barely load anaerobic glycolysis. For the school GTO high-bar standard the ceiling used in the paper is 15 repetitions, so that range is the training target."
           ]
         },
         {
-          "heading": "2. Role of Elastic Loop Band Unloading",
+          "heading": "2. Session parameters",
           "paragraphs": [
-            "A closed elastic resistance loop unloads a controllable fraction of body weight while keeping the athlete on the high bar in the exact pull-up motor pattern. This enables students with modest starting baselines to accumulate complete sets in the glycolytic time window without sacrificing grip, scapular mechanics, or vertical pulling coordination."
-          ]
+            "A stopwatch is impractical in a class, so the 10–30 second window is converted into repetitions at a 1-0-1-0 tempo. The author treats a set of the maximum target length, 15 repetitions, as the most useful for raising the score."
+          ],
+          "table": {
+            "headers": ["Parameter", "Value in the 2024 method"],
+            "rows": [
+              ["Tempo", "1-0-1-0, about 2 seconds per repetition"],
+              ["Working sets", "5 sets of 15 repetitions"],
+              ["Rest between sets", "3 minutes"],
+              ["Frequency until the target", "2–3 sessions per week"],
+              ["Maintenance", "1–2 sessions per week"],
+              ["First-lesson band choice", "At least 4 of 5 sets completed"],
+              ["Progression", "All 5 sets completed: move to a lighter band"]
+            ]
+          }
         },
         {
-          "heading": "3. Core Methodology & Subsequent Empirical Validation (2026)",
+          "heading": "3. Role of the loop band",
           "paragraphs": [
-            "The 2024 article established the foundational protocol structure: 5 working sets in the glycolytic duration zone, 3–4 minutes of inter-set rest, 2–3 sessions per week, and progressive reduction in band assistance.",
-            "Subsequent empirical testing reported in Kuchumov (2026; 67 participants, 138 completed routes) refined and confirmed the optimal parameters as 5 sets × 15 repetitions (30 s at 1-0-1-0 tempo), 4 minutes of rest, and 2 sessions per week."
+            "The band lowers intensity so the student can accumulate volume, which the paper treats as more important for endurance than maximal intensity. The same movement still trains the main pull-up muscle groups, avoiding a mismatch in which the hands fail first or a long hang is possible but the pull itself is not."
           ]
         }
       ],
       "references": [
-        "Gastin, P. B. (2001). Energy system interaction and relative contribution during maximal exercise. Sports Medicine, 31(10), 725–741.",
-        "Kuchumov, A. D. (2026). Ispolzovanie rezinovykh espanderov v vide petel dlya uluchsheniya rezultativnosti podtyagivanii na perekladine [Using loop resistance bands to improve pull-up performance on the high bar]. Fizicheskaya kultura: vospitanie, obrazovanie, trenirovka, (3), 64–66."
+        "Ustinov, E. Yu. (2017). Comparison of boys' and girls' results relative to GTO standards. Mir pedagogiki i psikhologii, 4(9).",
+        "Schnabel, G., Harre, D., & Borde, A. (1994). Trainingswissenschaft. Berlin: Sportverlag.",
+        "Gastin, P. B., & Lawson, D. L. (1994). Influence of training status on maximal accumulated oxygen deficit during all-out exercise. European Journal of Applied Physiology, 69, 321–330.",
+        "Bishop, D. J. (2014). Can we optimise the exercise training prescription to maximise improvements in mitochondria function and content? Biochimica et Biophysica Acta, 1840, 1266–1275."
       ]
     },
     "zh": {
       "title": "使用环形弹力带增加学生单杠引体向上次数的方法研究",
-      "metaDescription": "安东·库丘莫夫（Anton D. Kuchumov, 2024）同行评审论文中文版（DOI: 10.47639/0130-5581_2024_6_19-22）：基于肌肉供能系统时间规律的环形弹力带引体向上训练方法理论框架。",
+      "metaDescription": "安东·库丘莫夫（学校体育，2024年第6期，第19–22页）：面向中学生的引体向上训练方法，核心为无氧糖酵解区间内借助环形弹力带完成5组×15次。",
       "keywords": [
-        "引体向上训练方法",
+        "引体向上",
         "环形弹力带",
-        "肌肉供能系统",
-        "无氧糖酵解",
-        "磷酸原系统",
-        "单杠引体向上",
+        "GTO",
         "学校体育",
-        "力量耐力"
+        "无氧糖酵解",
+        "力量耐力",
+        "中学生"
       ],
       "abstract": {
-        "background": "传统的自重引体向上训练（如金字塔、阶梯法或力竭组）对大多数学生而言持续时间往往不足 10 秒，主要停留在磷酸原供能区间，难以有效发展完成高次数体测标准所需的无氧糖酵解局部肌耐力。",
-        "objective": "依据不同运动供能系统的时间占比规律，构建一套使用环形弹力带提高大中学生高杠引体向上重复次数的科学训练方法。",
-        "methods": "结合 ATP、ATP–PCr、无氧糖酵解与有氧氧化供能曲线进行理论建模，通过受控动作节奏与多档环形弹力带减重配比，将每组有效负荷时间精准锚定在无氧糖酵解窗口内。",
-        "results": "提出了完整保留高杠生物力学轨迹的弹力带减重训练框架：每次训练完成 5 组处于无氧糖酵解时长的有效组（约 2 秒/次节奏下不少于 15 次），组间充分恢复 3–4 分钟，每周训练 2–3 次，并随能力提升逐步换用更低阻力的弹力带。",
-        "conclusions": "通过环形弹力带将训练组稳定保持在无氧糖酵解时间窗口，解决了传统低次数力竭训练刺激不足的核心瓶颈，并为 2026 年的实证研究奠定了方法论基础。"
+        "background": "引体向上属于俄罗斯 GTO 体能测试项目，但论文指出学校仍缺少一套适用于各类学生的通用增量方法。文中引用的数据为：男生高杠未达标约 40%，女生低杠未达标约 70%，并把薄弱成绩与缺少力量耐力生理学依据的教学联系起来。",
+        "objective": "为体育教师提供一套依据肌肉供能机制、并使用环形弹力带提高引体向上次数的方法。",
+        "methods": "论证依据 ATP–磷酸肌酸、无氧糖酵解与有氧糖酵解贡献随运动进程的变化。在 1-0-1-0 节奏下，前 2–3 次主要依靠 ATP 与磷酸肌酸，约第 4 至第 10 次以无氧糖酵解为主，超过 15 次后其比重下降。有效组时长为 10–30 秒，即 5–15 次。弹力带降低强度，使学生能够完成目标 15 次，同时仍动员握力、背阔肌与屈肘肌群。",
+        "results": "核心课次为 5 组 × 15 次，组间休息 3 分钟。组数设定是为了避免明显的情绪疲劳和注意力下降。第一节课选择弹力带的标准是学生至少完成 5 组中的 4 组；若 5 组全部完成，下次课改用拉力更小的弹力带。达到目标前建议每周训练 2–3 次；维持成绩每周 1–2 次即可。",
+        "conclusions": "该方法面向已经能够独立完成至少 1 次完整引体向上的学生。作者同时指出，在相同节奏下该方法也可能有助于把成绩提高到约 20–25 次；而以有氧糖酵解为主的训练区间仍需另行研究。"
       },
       "sections": [
         {
-          "heading": "1. 多重复次数引体向上的生物能量学基础",
+          "heading": "1. 为什么需要单独的方法",
           "paragraphs": [
-            "当学生已经能够完成至少 1 次标准引体向上时，限制单组次数提升的关键往往不再是单次最大力量，而是目标肌群在相应时间窗口内的持续供能能力。",
-            "在全力运动中，游离 ATP 主要供能约 2 秒，ATP–PCr（磷酸原系统）主导前 10 秒，无氧糖酵解在随后直至约 60 秒内占据主导地位，而有氧氧化则在 1 分钟之后成为主要来源。因此，仅完成 3–5 次的自重短组在进入无氧糖酵解有效刺激区间前便已终止。"
+            "学生一旦能够完成 1 次完整引体向上，继续增加次数主要被看作专项耐力问题：只要可用能量仍能支撑所需力量冲量，该次动作就能完成。",
+            "短组主要消耗 ATP 与磷酸肌酸，对无氧糖酵解刺激不足。论文采用的中学 GTO 高杠上限为 15 次，因此将该区间作为训练目标。"
           ]
         },
         {
-          "heading": "2. 环形弹力带减重辅助的核心作用",
+          "heading": "2. 课次参数",
           "paragraphs": [
-            "闭合环形弹力带可按比例抵消部分体重，同时让训练者始终在高杠上以标准握法与完整垂直轨迹完成动作。这使得基础次数较低的学生也能在不破坏动作模式的前提下完成足量的糖酵解训练组。"
-          ]
+            "课堂上使用秒表并不方便，因此把 10–30 秒换算为 1-0-1-0 节奏下的次数。作者认为，对提高成绩最有用的是目标上限长度的一组，即 15 次。"
+          ],
+          "table": {
+            "headers": ["参数", "2024 年方法中的取值"],
+            "rows": [
+              ["节奏", "1-0-1-0，每次约 2 秒"],
+              ["正式组", "5 组 × 15 次"],
+              ["组间休息", "3 分钟"],
+              ["达标前频率", "每周 2–3 次"],
+              ["维持成绩", "每周 1–2 次"],
+              ["第一节课选带", "5 组中至少完成 4 组"],
+              ["进阶", "5 组全部完成则改用更轻的弹力带"]
+            ]
+          }
         },
         {
-          "heading": "3. 方法核心参数与 2026 年实证优化",
+          "heading": "3. 环形弹力带的作用",
           "paragraphs": [
-            "2024 年论文确立了基础训练结构：5 组糖酵解时长有效组、组间休息 3–4 分钟、每周 2–3 次，并通过递减弹力带阻力实现渐进超负荷。",
-            "在 2026 年的后续实验论文（67 名参与者、138 个训练周期）中，该框架的参数得到进一步实证优化：确认 5 组 × 15 次（1-0-1-0 节奏约 30 秒）、组间休息 4 分钟、每周训练 2 次为最优组合。"
+            "弹力带降低强度，使学生能够积累训练量；论文认为发展耐力时训练量比极限强度更重要。同一动作仍训练引体向上的主要肌群，避免出现手已经握不住、或还能悬垂却拉不上去的失衡。"
           ]
         }
       ],
       "references": [
-        "Gastin, P. B. (2001). Energy system interaction and relative contribution during maximal exercise. Sports Medicine, 31(10), 725–741.",
-        "Kuchumov, A. D. (2026). Ispolzovanie rezinovykh espanderov v vide petel dlya uluchsheniya rezultativnosti podtyagivanii na perekladine [使用环形弹力带提高单杠引体向上成绩的实验研究]. Fizicheskaya kultura: vospitanie, obrazovanie, trenirovka, (3), 64–66."
+        "Ustinov, E. Yu. (2017). 男女学生 GTO 标准成绩比较. Mir pedagogiki i psikhologii, 4(9).",
+        "Schnabel, G., Harre, D., & Borde, A. (1994). Trainingswissenschaft. Berlin: Sportverlag.",
+        "Gastin, P. B., & Lawson, D. L. (1994). Influence of training status on maximal accumulated oxygen deficit during all-out exercise. European Journal of Applied Physiology, 69, 321–330.",
+        "Bishop, D. J. (2014). Can we optimise the exercise training prescription to maximise improvements in mitochondria function and content? Biochimica et Biophysica Acta, 1840, 1266–1275."
       ]
     }
   }

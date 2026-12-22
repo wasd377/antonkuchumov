@@ -16,239 +16,170 @@
     "zh": "体育文化：培养、教育与训练",
     "publisherUrl": "http://teoriya.ru/ru/node/21601"
   },
-  "relatedUrls": [
-    {
-      "url": "https://kuchumov.shop/info/articles/doklad-kuchumova-ii-forum-kitay-belarus-17-10-2026/",
-      "label": {
-        "ru": "Материалы доклада на II Международном китайско-белорусском форуме (Минск, 2026)",
-        "en": "Presentation summary at the II International China–Belarus Sports Forum (Minsk, 2026)",
-        "zh": "第二届中白国际体育文化论坛报告解读（明斯克，2026）"
-      }
-    },
-    {
-      "url": "https://naukaturnika.ru/anton-kuchumov",
-      "label": {
-        "ru": "Профиль автора и данные завершённых маршрутов на НаукаТурника",
-        "en": "Author profile and training route statistics on NaukaTurnika",
-        "zh": "作者主页与 NaukaTurnika 训练路径统计数据"
-      }
-    }
-  ],
+  "relatedUrls": [],
   "titleTranslit": "Ispolzovanie rezinovykh espanderov v vide petel dlya uluchsheniya rezultativnosti podtyagivanii na perekladine",
   "content": {
     "ru": {
       "title": "Использование резиновых эспандеров в виде петель для улучшения результативности подтягиваний на перекладине",
-      "metaDescription": "Научная статья А.Д. Кучумова (ФК: ВОТ, 2026, № 3, с. 64–66) об экспериментальной проверке методики увеличения количества подтягиваний с резиновыми петлями (5×15, отдых 4 мин, 2 раза в неделю).",
+      "metaDescription": "Статья А.Д. Кучумова (ФК: ВОТ, 2026, № 3, с. 64–66): практическая проверка методики подтягиваний с резиновой петлёй. В 5-недельном цикле 17 участников в среднем прибавили 3 повторения.",
       "keywords": [
-        "подтягивания на перекладине",
-        "резиновые петли",
-        "эспандеры",
-        "анаэробный гликолиз",
-        "силовая выносливость",
-        "нормативы ГТО",
-        "школьная физическая культура",
-        "калистеника"
+        "резиновые эспандеры",
+        "подтягивания",
+        "турник",
+        "обучение",
+        "ГТО",
+        "практическая проверка",
+        "силовая выносливость"
       ],
       "abstract": {
-        "background": "Значительная доля школьников и студентов не выполняет базовые нормативы по подтягиванию на высокой перекладине (в РФ около 40% юношей не сдают высокую перекладину ГТО, а в китайских колледжах более половины студентов не набирают проходных баллов в тесте подтягиваний). Обычные подходы до отказа на 1–4 повторениях не создают достаточного стимула для развития гликолитической выносливости.",
-        "objective": "Экспериментально проверить эффективность тренировочной методики с использованием резиновых эспандеров в виде петель для увеличения максимального числа чистых подтягиваний на перекладине без помощи.",
-        "methods": "Протокол построен вокруг рабочей зоны анаэробного гликолиза (10–30 секунд под нагрузкой; темп 1-0-1-0, 2 секунды на повторение → 5–15 повторений). Базовая тренировка: 5 подходов по 15 повторений с резиновой петлёй, отдых 4 минуты между подходами, 2 занятия в неделю. Сопротивление петли подбирается по массе тела и исходному максимуму и корректируется автоматически по критерию закрытия 4-го и 5-го подходов.",
-        "results": "В массиве завершённых тренировочных маршрутов (67 участников, 138 завершённых маршрутов, суммарный прирост +311 подтягиваний) средний прирост составил +2,3 повторения за маршрут у мужчин (+31,8% к исходному максимуму) и +2,0 повторения у женщин (+77,1%). Положительный прирост сохранялся во всём диапазоне исходной подготовки от 1 до 14 подтягиваний. Проверка альтернативных параметров показала более слабые результаты при отдыхе 3 минуты и при частоте 3 раза в неделю.",
-        "conclusions": "Применение резиновых петель позволяет удерживать полную вертикальную биомеханику подтягивания (хват, широчайшие мышцы, сгибатели рук) и систематически нагружать анаэробный гликолиз. Протокол прост для внедрения в школах и вузах без секундомеров и субъективной оценки нагрузки."
+        "background": "Подтягивания входят в нормативы ГТО и в тесты физической готовности МВД, МЧС и Министерства обороны. Универсальной методики увеличения их количества статья по-прежнему не находит. По используемым данным, норматив ГТО не выполняют 40% юношей на высокой перекладине и 70% девушек на низкой, а описанные в литературе схемы подготовки дают скромный прирост.",
+        "objective": "Практически проверить теоретическое обоснование использования резиновой петли как средства увеличения количества подтягиваний и представить результаты применения методики.",
+        "methods": "В исследовании участвовали 17 человек в возрасте от 14 до 51 года. Стартовый максимум составлял от 2 до 9 повторений, среднее 5,8. Занятия шли дистанционно 5 недель: 10 тренировок, 2 раза в неделю, с тремя полными днями отдыха между ними. До начала и после десятой тренировки максимум и техника фиксировались на видео; контрольный замер проводили после трёх дней отдыха. Техника должна была оставаться той же, чтобы прирост нельзя было объяснить махами или иным облегчением. Занятие: 5 подходов с петлёй, отдых 3 минуты. На первой тренировке участник брал самую широкую петлю, делал 4 подхода по 7 повторений и в пятом работал на максимум. Дальше число повторений росло по результату пятого подхода; после 30 повторений во всех пяти подходах переходили на более слабую петлю. Стартовую нагрузку ограничили из-за риска перегрузки сгибателей.",
+        "results": "Все 17 участников выполнили задания и прошли финальный тест. Средняя прибавка составила 3 повторения, или +84%: минимум +1 (+11% к старту), максимум +7 (+300% к старту). Для сравнения автор приводит более длительные схемы из литературы: около +2 повторений за 8 месяцев, +1…+2 за 2 месяца и сопоставимый прирост за 8 недель при заметно большем числе занятий и подходов.",
+        "conclusions": "Практическая проверка подтвердила, что резиновая петля может использоваться для увеличения числа подтягиваний, а прирост за один 5-недельный цикл оказался выше, чем в приведённых для сравнения методиках. Автор считает подход перспективным для подготовки школьников и студентов к ГТО и для подготовки к профессиональным тестам. Отдельно отмечено, что измерен только один цикл, и нужно проверить, сохраняется ли эффект в следующих циклах."
       },
       "sections": [
         {
-          "heading": "1. Физиологическое обоснование тренировочной зоны",
+          "heading": "1. Выборка и контроль техники",
           "paragraphs": [
-            "В первые секунды работы доминирует креатинфосфатный механизм энергообеспечения (АТФ–КрФ), после чего ведущую роль до ~30 секунд занимает анаэробный гликолиз, а на более длительных отрезках постепенно возрастает вклад окислительного фосфорилирования.",
-            "При регламентированном темпе 1-0-1-0 (1 с подъём, без паузы, 1 с опускание, без паузы) одно повторение занимает около 2 секунд. Таким образом, целевая зона 10–30 секунд соответствует 5–15 повторениям. Большинство занимающихся не способны выполнить 15 чистых подтягиваний с весом собственного тела; резиновая петля снижает интенсивность ровно настолько, чтобы удержать подход в целевой гликолитической зоне без искажения траектории движения."
+            "Возраст участников — от 14 до 51 года, медиана 36 лет; рост от 165 до 192 см, медиана 178 см; вес от 50 до 95 кг, медиана 82 кг. Подтягивания выполнялись хватом сверху в удобной для участника технике, но эта техника должна была сохраняться от стартового замера до финального."
           ]
         },
         {
-          "heading": "2. Тренировочный протокол и обоснование параметров",
-          "paragraphs": [
-            "Рабочий протокол включает четыре фиксированных параметра: 5 подходов × 15 повторений, 4 минуты отдыха между подходами, 2 тренировки в неделю."
-          ],
-          "list": [
-            "5 подходов — удерживают объём внутри психофизиологического порога утомления (7 ± 2 подхода), сохраняя качество техники.",
-            "15 повторений — верхняя граница целевого гликолитического окна (30 секунд при темпе 1-0-1-0), одновременно совпадающая с ориентиром золотого знака ГТО.",
-            "4 минуты отдыха — эмпирическая проверка более короткого отдыха (3 минуты) стабильно давала меньший прирост.",
-            "2 тренировки в неделю — сравнение с частотой 3 раза в неделю также показало преимущество двухразового режима для восстановления и прогрессии."
-          ]
-        },
-        {
-          "heading": "3. Алгоритм авторегуляции нагрузки и выбор петли",
-          "paragraphs": [
-            "На первом занятии петля выбирается по таблице соответствия массы тела (40–90 кг) и текущего максимума чистых подтягиваний из стандартного набора из четырёх уровней разгрузки: жёлтая (3–15 кг), красная (9–29 кг), фиолетовая (13–37 кг), зелёная (17–54 кг). Далее прогрессия управляется объективно без дополнительных измерений:"
-          ],
+          "heading": "2. Как менялась нагрузка",
           "table": {
-            "headers": ["Итог текущей тренировки (5×15)", "Решение на следующее занятие"],
+            "headers": ["Результат текущей тренировки", "Решение на следующую тренировку"],
             "rows": [
-              ["Выполнены все 5 подходов по 15 повторений", "Уменьшить помощь: перейти на более тонкую петлю"],
-              ["Выполнены 4 подхода, 5-й подход не закрыт", "Сохранить текущую петлю и повторить нагрузку"],
-              ["Не закрыт уже 4-й подход", "Увеличить помощь: взять более толстую петлю или добавить вторую"]
+              ["4 подхода по 7 и в пятом больше 7", "Увеличить число повторений в подходе"],
+              ["4 подхода по 7 и в пятом тоже 7", "Сохранить текущее число повторений"],
+              ["В каком-либо подходе меньше 7", "Добавить петлю и повторить попытку"],
+              ["30 повторений во всех 5 подходах", "Перейти на более слабую петлю и начать цикл заново"]
             ]
           }
         },
         {
-          "heading": "4. Результаты и границы применимости",
+          "heading": "3. Результат одного цикла",
           "paragraphs": [
-            "Анализ данных участников проекта «НаукаТурника» (67 человек, 138 завершённых маршрутов, общий прирост +311 подтягиваний) подтвердил стабильную эффективность методики: мужчины в среднем прибавляли 2,3 повторения за маршрут (+31,8%), женщины — 2,0 повторения (+77,1%). Прирост наблюдался как у новичков (1–3 подтягивания), так и у подготовленных занимающихся (до ~14 повторений).",
-            "Ограничения метода: для старта требуется умение выполнить минимум 1 чистое подтягивание без помощи; необходим набор петель разной жёсткости, а не одна универсальная лента; методика проверялась в пределах анаэробно-гликолитической зоны (10–30 с) и не распространялась на сверхмногоповторные аэробные серии."
+            "За 5 недель и 10 тренировок средний максимум вырос на 3 повторения. Разброс составил от +1 до +7 повторений. Автор сравнивает этот результат с более длинными программами и подчёркивает меньший объём: 10 тренировок и 50 подходов."
           ]
         }
       ],
       "references": [
-        "Кучумов А.Д. Методика увеличения количества подтягиваний на перекладине у обучающихся с использованием резиновых эспандеров в виде петель // Физическая культура в школе. 2024. № 6. С. 19–22. DOI: 10.47639/0130-5581_2024_6_19-22.",
-        "Bishop D. J., Granata C., Eynon N. Can we optimise the exercise training prescription to maximise improvements in mitochondria function and content? // Biochimica et Biophysica Acta. 2014. Vol. 1840(4). P. 1266–1275.",
-        "Gastin P. B., Lawson D. L. Influence of training status on maximal accumulated oxygen deficit during all-out cycle exercise // European Journal of Applied Physiology. 1994. Vol. 69. P. 321–330.",
-        "He J., Shi L. Analysis of influencing factors and improvement strategies for college students' pull-up test performance // Sports Science Research. 2019.",
-        "Schnabel G., Harre D., Borde A. Trainingswissenschaft: Leistung, Training, Wettkampf. Berlin: Sportverlag, 1994.",
-        "Устинов И.Е. Выполнение нормативов комплекса ГТО по подтягиваниям обучающимися // Научные труды по физической культуре. 2017."
+        "Приказ Министерства спорта РФ от 22 февраля 2023 г. № 117 об утверждении государственных требований комплекса ГТО.",
+        "Устинов Е.Ю. Сравнение результатов юношей и девушек относительно норм комплекса ГТО // Мир педагогики и психологии. 2017. № 4(9).",
+        "Глубокий В.А. Методика тренировки сотрудников органов внутренних дел к выполнению нормативов по общей физической подготовке // Вестник Сибирского юридического института МВД России. 2017. № 2(27).",
+        "Щербинина Н.П., Алдарова С.А., Устюгова Е.В. Использование различных методик тренировки силовых способностей для подготовки к сдаче норматива «Подтягивание» // Наука и социум. 2017. № 2.",
+        "Васина О.А., Кузнецов С.В., Волков А.Н., Ионов И.Г., Новосёлов М.Н. Программа развития силы у кандидатов на обучение в образовательные организации МВД России // Физическая культура, спорт — наука и практика. 2025.",
+        "Кучумов А.Д. Методика увеличения количества подтягиваний на перекладине у обучающихся с использованием резиновых эспандеров в виде петель // Физическая культура в школе. 2024. № 6. С. 19–22.",
+        "Schnabel G., Harre D., Borde A. Trainingswissenschaft. Berlin: Sportverlag, 1994."
       ]
     },
     "en": {
       "title": "Using Loop Resistance Bands to Improve Pull-Up Performance on the High Bar",
-      "metaDescription": "Peer-reviewed study by Anton D. Kuchumov (2026) validating a loop resistance band pull-up training protocol (5×15 reps, 4 min rest, 2×/week) targeting the 10–30 s anaerobic glycolytic zone.",
+      "metaDescription": "Anton D. Kuchumov (Physical Culture: Upbringing, Education, Training, 2026, No. 3, pp. 64–66): a practical check of a loop-band pull-up method. Over 5 weeks, 17 participants gained 3 repetitions on average.",
       "keywords": [
         "pull-ups",
         "loop resistance bands",
-        "band-assisted pull-ups",
-        "anaerobic glycolysis",
+        "GTO",
+        "practical trial",
         "strength endurance",
-        "calisthenics",
-        "physical education",
-        "GTO fitness standards",
-        "training protocol"
+        "physical fitness tests"
       ],
       "abstract": {
-        "background": "A large proportion of school and university students fail standardized pull-up tests (in Russia, ~40% of boys fail the high-bar GTO standard; in China, over half of college students score zero on pull-up assessments). Conventional bodyweight sets terminating at 1–4 repetitions fail to keep the athlete inside the anaerobic glycolytic adaptation window.",
-        "objective": "To experimentally evaluate a standardized loop resistance band training protocol designed to increase unassisted strict pull-up repetitions on the high bar.",
-        "methods": "Sets are calibrated to the anaerobic glycolytic window (10–30 s time under tension; 1-0-1-0 tempo, 2 s per repetition → 5–15 repetitions). The standard session consists of 5 sets × 15 repetitions with elastic loop assistance, 4 minutes of rest between sets, performed twice per week. Initial band tension is matched to body weight and baseline unassisted maximum, followed by objective rule-based progression.",
-        "results": "Across 67 participants completing 138 training routes (+311 total pull-ups gained), mean improvement per route was +2.3 repetitions for men (+31.8% over baseline) and +2.0 repetitions for women (+77.1%). Gains persisted across starting baselines from 1 to ~14 unassisted pull-ups. Comparative trials with 3-minute rest intervals or 3 sessions/week yielded consistently lower gains.",
-        "conclusions": "Loop resistance bands preserve exact vertical pull-up biomechanics (grip, latissimus dorsi, elbow flexors) while enabling full-volume glycolytic sets. The protocol requires minimal equipment, no stopwatches, and scales directly to school and university physical education classes."
+        "background": "Pull-ups appear in the GTO standards and in physical fitness tests used by the Ministry of Internal Affairs, the Ministry of Emergency Situations, and the Ministry of Defence. The paper still finds no universal method for increasing repetition count. Using the figures it cites, 40% of boys fail the high-bar GTO pull-up and 70% of girls fail the low-bar test, while published training schemes show modest gains.",
+        "objective": "To test in practice the theoretical case for using a loop band to increase pull-up repetitions, and to report the results of applying the method.",
+        "methods": "Seventeen people aged 14 to 51 took part. Starting maxima ranged from 2 to 9 repetitions, with a mean of 5.8. Training was remote and lasted 5 weeks: 10 sessions, twice a week, with three full rest days between sessions. Maximum performance and technique were video-recorded before the start and after the tenth session; the final test followed three rest days. Technique had to stay the same so that a gain could not be explained by kipping or another easier variant. Each session used 5 band-assisted sets with 3 minutes of rest. In the first session the participant used the widest band, completed 4 sets of 7, and performed as many repetitions as possible in the fifth set. Repetitions then changed according to the fifth-set result; after 30 repetitions in all five sets, the participant moved to a lighter band. The starting load was limited because of the risk of overloading the elbow flexors.",
+        "results": "All 17 participants completed the sessions and the final test. The mean gain was 3 repetitions, or +84%: the smallest gain was +1 (+11% over baseline) and the largest was +7 (+300% over baseline). For comparison, the author cites longer schemes from the literature: about +2 repetitions over 8 months, +1 to +2 over 2 months, and a similar gain over 8 weeks with a much larger number of sessions and sets.",
+        "conclusions": "The practical check supported using a loop band to increase pull-up count, and the gain over one 5-week cycle was higher than in the comparison methods cited. The author treats the approach as promising for preparing school and university students for GTO and for professional fitness tests. The paper notes that only one cycle was measured, and that later cycles still need to be checked."
       },
       "sections": [
         {
-          "heading": "1. Bioenergetic Rationale: The 10–30 Second Glycolytic Window",
+          "heading": "1. Sample and technique control",
           "paragraphs": [
-            "During maximal upper-body work, ATP–PCr dominates the initial seconds before declining rapidly, anaerobic glycolysis peaks and supplies the primary energy contribution through roughly 30 seconds, and oxidative phosphorylation rises gradually for longer durations.",
-            "Using a controlled 1-0-1-0 tempo (1 s concentric, 0 s pause, 1 s eccentric, 0 s pause = 2 s per repetition), the 10–30 s training zone maps directly to 5–15 repetitions. Because most students cannot sustain 15 strict unassisted pull-ups, elastic loop assistance reduces effective load just enough to complete the full set within the glycolytic zone without abandoning the vertical pull-up movement pattern."
+            "Participants were aged 14 to 51 (median 36), 165 to 192 cm tall (median 178 cm), and weighed 50 to 95 kg (median 82 kg). Pull-ups were performed with an overhand grip in the technique each person found comfortable, but that technique had to remain the same from the baseline test to the final test."
           ]
         },
         {
-          "heading": "2. Training Protocol & Parameter Selection",
-          "paragraphs": [
-            "The standardized workout is defined by four fixed parameters: 5 sets of 15 repetitions, 4 minutes of inter-set rest, and 2 sessions per week."
-          ],
-          "list": [
-            "5 sets: stays comfortably inside the 7 ± 2 set threshold associated with central/mental fatigue, preserving repetition quality.",
-            "15 repetitions: targets the upper bound of the 10–30 s glycolytic window (30 s at 2 s/rep) and aligns with top school fitness benchmarks.",
-            "4 minutes rest: empirical testing of 3-minute rest periods consistently produced inferior outcomes.",
-            "2 sessions per week: testing 3 sessions per week likewise resulted in lower progression compared with twice-weekly training."
-          ]
-        },
-        {
-          "heading": "3. Band Selection & Self-Regulating Progression Rules",
-          "paragraphs": [
-            "Starting band tension is selected from a 4-band resistance progression (yellow 3–15 kg, red 9–29 kg, purple 13–37 kg, green 17–54 kg) based on body mass (40–90 kg) and baseline unassisted pull-ups. Subsequent progression requires no subjective RPE scoring:"
-          ],
+          "heading": "2. How the load changed",
           "table": {
-            "headers": ["Current Session Outcome (5×15)", "Next Session Adjustment"],
+            "headers": ["Result of the current session", "Decision for the next session"],
             "rows": [
-              ["All 5 sets × 15 reps completed cleanly", "Decrease assistance (switch to a thinner band)"],
-              ["Sets 1–4 completed, 5th set incomplete", "Repeat the exact same band and load"],
-              ["4th set already incomplete", "Increase assistance (thicker band or add a second band)"]
+              ["4 sets of 7, and more than 7 in the fifth set", "Increase repetitions per set"],
+              ["4 sets of 7, and 7 again in the fifth set", "Keep the current repetition count"],
+              ["Fewer than 7 in any set", "Add a band and try again"],
+              ["30 repetitions in all 5 sets", "Move to a lighter band and restart the cycle"]
             ]
           }
         },
         {
-          "heading": "4. Empirical Findings, Practical Value & Limitations",
+          "heading": "3. Result of one cycle",
           "paragraphs": [
-            "Data collected across 67 NaukaTurnika participants (138 completed training routes; +311 pull-ups total) demonstrated consistent gains: men averaged +2.3 pull-ups per route (+31.8% relative to starting max) and women averaged +2.0 pull-ups (+77.1%). Improvements were observed across nearly the entire spectrum from 1 to ~14 baseline unassisted repetitions.",
-            "Practical boundaries: participants must already be able to perform at least 1 strict unassisted pull-up before starting; a multi-tension set of loop bands is required rather than a single band; and the protocol has not been validated for ultra-high-repetition aerobic pull-up endurance beyond the 10–30 s anaerobic zone."
+            "Over 5 weeks and 10 sessions the mean maximum rose by 3 repetitions. Individual gains ranged from +1 to +7. The author compares this with longer programmes and stresses the smaller volume: 10 sessions and 50 sets."
           ]
         }
       ],
       "references": [
-        "Kuchumov, A. D. (2024). Metodika uvelicheniya kolichestva podtyagivanii na perekladine u obuchayushchikhsya s ispolzovaniem rezinovykh espanderov v vide petel [Methodology for increasing pull-up repetitions among students using loop resistance bands]. Fizicheskaya kultura v shkole, (6), 19–22. https://doi.org/10.47639/0130-5581_2024_6_19-22",
-        "Bishop, D. J., Granata, C., & Eynon, N. (2014). Can we optimise the exercise training prescription to maximise improvements in mitochondria function and content? Biochimica et Biophysica Acta, 1840(4), 1266–1275.",
-        "Gastin, P. B., & Lawson, D. L. (1994). Influence of training status on maximal accumulated oxygen deficit during all-out cycle exercise. European Journal of Applied Physiology, 69, 321–330.",
-        "He, J., & Shi, L. (2019). Analysis of influencing factors and improvement strategies for college students' pull-up test performance. Sports Science Research.",
-        "Schnabel, G., Harre, D., & Borde, A. (1994). Trainingswissenschaft: Leistung, Training, Wettkampf. Berlin: Sportverlag.",
-        "Ustinov, I. E. (2017). Performance of GTO pull-up fitness norms among students."
+        "Ministry of Sport of the Russian Federation. (2023). Order No. 117 of 22 February 2023 approving the state requirements of the GTO complex.",
+        "Ustinov, E. Yu. (2017). Comparison of boys' and girls' results relative to GTO standards. Mir pedagogiki i psikhologii, 4(9).",
+        "Glubokii, V. A. (2017). A training method for interior ministry staff preparing for general physical fitness standards. Vestnik Sibirskogo yuridicheskogo instituta MVD Rossii, 2(27).",
+        "Shcherbinina, N. P., Aldarova, S. A., & Ustyugova, E. V. (2017). Using different strength-training methods to prepare for the pull-up test. Nauka i sotsium, 2.",
+        "Vasina, O. A., Kuznetsov, S. V., Volkov, A. N., Ionov, I. G., & Novoselov, M. N. (2025). A strength-development programme for candidates to educational institutions of the Ministry of Internal Affairs of Russia. Fizicheskaya kultura, sport — nauka i praktika.",
+        "Kuchumov, A. D. (2024). Metodika uvelicheniya kolichestva podtyagivanii na perekladine u obuchayushchikhsya s ispolzovaniem rezinovykh espanderov v vide petel. Fizicheskaya kultura v shkole, (6), 19–22.",
+        "Schnabel, G., Harre, D., & Borde, A. (1994). Trainingswissenschaft. Berlin: Sportverlag."
       ]
     },
     "zh": {
       "title": "使用环形弹力带提高单杠引体向上成绩的实验研究",
-      "metaDescription": "安东·库丘莫夫（Anton D. Kuchumov, 2026）同行评审研究中文版：基于无氧糖酵解供能区间（10–30秒）的环形弹力带引体向上训练方案（5组×15次、组间休息4分钟、每周2次）实验验证。",
+      "metaDescription": "安东·库丘莫夫（体育文化：培养、教育与训练，2026年第3期，第64–66页）：对环形弹力带引体向上方法的实践检验。17名参与者在5周内平均提高3次。",
       "keywords": [
         "引体向上",
         "环形弹力带",
-        "弹力带辅助引体向上",
-        "无氧糖酵解",
+        "GTO",
+        "实践检验",
         "力量耐力",
-        "学校体育",
-        "大学生体测",
-        "徒手健身",
-        "训练方案"
+        "体能测试"
       ],
       "abstract": {
-        "background": "中俄两国大中学生引体向上体质测试不及格率普遍偏高（俄罗斯约 40% 男生未达到高杠 GTO 标准；中国高校超过半数男生在引体向上体测中难以得分，甚至无法完成 1 次标准动作）。传统自重训练在 1–4 次即力竭，无法使肌群在无氧糖酵解有效区间内获得充分刺激。",
-        "objective": "通过实证数据检验基于环形弹力带减重辅助的标准化训练方案对提高无辅助标准引体向上最大次数的效果。",
-        "methods": "训练围绕无氧糖酵解优势供能区间（10–30 秒持续负荷）设计；采用 1-0-1-0 节奏（每次 2 秒，对应 5–15 次）。标准课次为：5 组 × 15 次弹力带辅助引体向上，组间休息 4 分钟，每周训练 2 次。初始阻力依据体重与无辅助最大次数选定，并按客观完成标准自动进阶。",
-        "results": "在 67 名参与者完成的 138 个训练周期（累计提升 +311 次引体向上）中，男性单周期平均提升 +2.3 次（较基线增长 +31.8%），女性平均提升 +2.0 次（较基线增长 +77.1%），且在 1 至 14 次不同初始水平上均保持稳定增长。对比试验显示，组间休息缩短至 3 分钟或每周训练 3 次的效果均弱于本方案。",
-        "conclusions": "环形弹力带在降低相对负荷的同时完整保留了高杠垂直拉引的生物力学轨迹（握力、背阔肌与屈肘肌协同发力），使受试者能够稳定完成糖酵解区间内的训练容量。该方案成本低、无需秒表与主观评估，非常适合在中学与高校体育课中规模化推广。"
+        "background": "引体向上列入 GTO 标准，也用于内务部、紧急情况部和国防部的体能测试。论文仍认为缺少提高次数的通用方法。按文中引用的数据，男生高杠 GTO 引体向上未达标约 40%，女生低杠未达标约 70%，而文献中的训练方案增幅有限。",
+        "objective": "在实践中检验“用环形弹力带提高引体向上次数”的理论依据，并报告该方法的应用结果。",
+        "methods": "共 17 人参加，年龄 14 至 51 岁。起始最大次数为 2 至 9 次，平均 5.8 次。训练以远程方式进行，持续 5 周：共 10 次课，每周 2 次，两次课之间休息 3 个整天。开始前和第十次课后用视频记录最大次数与技术；最终测试安排在休息三天之后。技术必须保持不变，以免把进步解释为摆浪或其他更省力的做法。每次课为借助弹力带完成 5 组，组间休息 3 分钟。第一次课使用最宽的弹力带，先完成 4 组 × 7 次，第五组做到力竭。之后按第五组结果调整次数；五组都达到 30 次后改用更轻的弹力带。起始负荷受到限制，是为了降低屈肘肌过度负荷的风险。",
+        "results": "17 人全部完成训练任务和最终测试。平均提高 3 次，即 +84%：最少 +1 次（相对起点 +11%），最多 +7 次（相对起点 +300%）。作为对照，作者引用了文献中更长的方案：8 个月约提高 2 次，2 个月提高 1 至 2 次，以及在课次和组数明显更多的情况下，8 周取得相近增幅。",
+        "conclusions": "实践检验支持用环形弹力带提高引体向上次数；一个 5 周周期的增幅高于文中用于对照的方法。作者认为该方法可用于中学生和大学生准备 GTO，以及准备职业体能测试。论文同时指出，目前只测量了一个周期，后续周期是否仍保持效果还需要检验。"
       },
       "sections": [
         {
-          "heading": "1. 运动生理学依据：10–30 秒无氧糖酵解区间",
+          "heading": "1. 样本与技术控制",
           "paragraphs": [
-            "在高强度上肢拉力运动中，磷酸原系统（ATP–PCr）仅在最初数秒占主导，随后无氧糖酵解系统迅速成为主要供能来源并持续至约 30 秒，而有氧氧化系统则在更长时间负荷中逐步上升。",
-            "在 1-0-1-0 节奏下（向心拉起 1 秒、无停顿、离心下放 1 秒、无停顿），单次引体向上耗时约 2 秒，因此 10–30 秒区间正好对应 5–15 次重复。大多数学生无法连续完成 15 次标准自重引体向上，而环形弹力带的作用不是“单纯省力”，而是将负荷精准降至能够在标准垂直轨迹内完成完整糖酵解训练组的水平。"
+            "参与者年龄 14 至 51 岁（中位数 36 岁），身高 165 至 192 厘米（中位数 178 厘米），体重 50 至 95 公斤（中位数 82 公斤）。引体向上采用正握，技术以个人舒适为准，但从起始测试到最终测试必须保持同一种技术。"
           ]
         },
         {
-          "heading": "2. 标准化训练方案与参数验证",
-          "paragraphs": [
-            "单次训练由四个明确参数构成：5 组 × 15 次，组间休息 4 分钟，每周 2 次。"
-          ],
-          "list": [
-            "5 组：处于神经与心理疲劳阈值（7 ± 2 组）安全范围内，避免后程动作变形。",
-            "15 次：对应 10–30 秒无氧糖酵解区间的上限（30 秒），同时契合俄罗斯 GTO 金质标准及高校高分目标。",
-            "组间休息 4 分钟：对照验证表明，休息 3 分钟时的成绩提升稳定低于 4 分钟。",
-            "每周 2 次：对照验证表明，每周 3 次训练的进步幅度同样弱于每周 2 次。"
-          ]
-        },
-        {
-          "heading": "3. 弹力带选型与自适应进阶规则",
-          "paragraphs": [
-            "首次训练按体重（40–90 kg）与无辅助最大次数，从四档标准环形弹力带中选择初始辅助阻力：黄色（3–15 kg）、红色（9–29 kg）、紫色（13–37 kg）、绿色（17–54 kg）。后续训练无需复杂测算，直接依据完成度调整："
-          ],
+          "heading": "2. 负荷如何调整",
           "table": {
-            "headers": ["本次训练完成情况（5×15）", "下次训练调整策略"],
+            "headers": ["本次课结果", "下次课安排"],
             "rows": [
-              ["全部 5 组 × 15 次均标准完成", "减少辅助：更换更细一档的弹力带"],
-              ["前 4 组完成，第 5 组未完成 15 次", "维持当前弹力带阻力，重复该负荷"],
-              ["第 4 组即未能完成 15 次", "增加辅助：更换更粗一档弹力带或叠加第二条"]
+              ["前 4 组各 7 次，第 5 组超过 7 次", "增加每组次数"],
+              ["前 4 组各 7 次，第 5 组也是 7 次", "保持当前次数"],
+              ["任一组少于 7 次", "增加一条弹力带后重试"],
+              ["5 组全部达到 30 次", "改用更轻的弹力带并重新开始该周期"]
             ]
           }
         },
         {
-          "heading": "4. 实证结果、教学价值与适用边界",
+          "heading": "3. 一个周期的结果",
           "paragraphs": [
-            "基于 NaukaTurnika 平台 67 名受试者、138 个完整周期的实测数据（累计增长 +311 次），男性平均每周期增加 2.3 次（+31.8%），女性平均增加 2.0 次（+77.1%）；从 1 次起步到 14 次左右的受试者均取得持续增长。",
-            "适用边界：开始前需至少具备完成 1 次无辅助标准引体向上的基础能力（零基础者应先采用垂直半程辅助练习）；需配备多档阻力组合而非单一条弹力带；本方案针对 10–30 秒无氧区间，尚未针对超多次数有氧耐力组进行验证。"
+            "经过 5 周、10 次训练，平均最大次数提高 3 次，个人增幅为 +1 至 +7 次。作者将其与更长的方案比较，并强调训练量更小：10 次课、50 组。"
           ]
         }
       ],
       "references": [
-        "Kuchumov, A. D. (2024). Metodika uvelicheniya kolichestva podtyagivanii na perekladine u obuchayushchikhsya s ispolzovaniem rezinovykh espanderov v vide petel [使用环形弹力带增加学生单杠引体向上次数的方法]. Fizicheskaya kultura v shkole, (6), 19–22. https://doi.org/10.47639/0130-5581_2024_6_19-22",
-        "Bishop, D. J., Granata, C., & Eynon, N. (2014). Can we optimise the exercise training prescription to maximise improvements in mitochondria function and content? Biochimica et Biophysica Acta, 1840(4), 1266–1275.",
-        "Gastin, P. B., & Lawson, D. L. (1994). Influence of training status on maximal accumulated oxygen deficit during all-out cycle exercise. European Journal of Applied Physiology, 69, 321–330.",
-        "He, J., & Shi, L. (2019). 高校学生引体向上测试成绩影响因素与提升策略分析. Sports Science Research.",
-        "Schnabel, G., Harre, D., & Borde, A. (1994). Trainingswissenschaft: Leistung, Training, Wettkampf. Berlin: Sportverlag.",
-        "Ustinov, I. E. (2017). 学生 GTO 引体向上体能标准达标情况研究."
+        "俄罗斯联邦体育部. (2023). 2023年2月22日第117号命令：批准 GTO 综合标准的国家要求.",
+        "Ustinov, E. Yu. (2017). 男女学生 GTO 标准成绩比较. Mir pedagogiki i psikhologii, 4(9).",
+        "Glubokii, V. A. (2017). 内务机关工作人员一般体能标准训练方法. Vestnik Sibirskogo yuridicheskogo instituta MVD Rossii, 2(27).",
+        "Shcherbinina, N. P., Aldarova, S. A., & Ustyugova, E. V. (2017). 用不同力量训练方法准备引体向上达标测试. Nauka i sotsium, 2.",
+        "Vasina, O. A., Kuznetsov, S. V., Volkov, A. N., Ionov, I. G., & Novoselov, M. N. (2025). 俄罗斯内务部教育机构报考者力量发展方案. Fizicheskaya kultura, sport — nauka i praktika.",
+        "Kuchumov, A. D. (2024). Metodika uvelicheniya kolichestva podtyagivanii na perekladine u obuchayushchikhsya s ispolzovaniem rezinovykh espanderov v vide petel. Fizicheskaya kultura v shkole, (6), 19–22.",
+        "Schnabel, G., Harre, D., & Borde, A. (1994). Trainingswissenschaft. Berlin: Sportverlag."
       ]
     }
   }
