@@ -620,12 +620,6 @@ function renderPapersArchive(site, papers, lang) {
     .map((paper) => {
       const pContent = paper.content[lang];
       const paperHref = hrefTo(relDir, pageRelDir(site, lang, `papers/${paper.slug}`));
-      const langLinks = site.languages
-        .map((l) => {
-          const href = hrefTo(relDir, pageRelDir(site, l, `papers/${paper.slug}`));
-          return asciiBracketSpan(`<a class="sg-link" href="${escHtml(href)}" hreflang="${site.langMeta[l].hreflang}">${escHtml(site.langMeta[l].label)}</a>`);
-        })
-        .join(" ");
       const doiLink = paper.doi
         ? ` ${asciiBracketSpan(`<a class="sg-link" href="https://doi.org/${escHtml(paper.doi)}" target="_blank" rel="noopener noreferrer">DOI: ${escHtml(paper.doi)}</a>`)}`
         : "";
@@ -645,8 +639,7 @@ function renderPapersArchive(site, papers, lang) {
           <div class="sg-note">${escHtml(renderPaperCitationLine(site, paper, lang))}</div>
           <p class="sg-para sg-paper-card-abstract">${escHtml(pContent.abstract.objective)} ${escHtml(pContent.abstract.results)}</p>
           <div class="sg-paper-card-actions">
-            ${asciiBracketSpan(`<a class="sg-link" href="${escHtml(paperHref)}">${escHtml(t.publications.readLabel)}</a>`)}
-            ${langLinks}${doiLink}${journalLink}
+            ${asciiBracketSpan(`<a class="sg-link" href="${escHtml(paperHref)}">${escHtml(t.publications.readLabel)}</a>`)}${doiLink}${journalLink}
           </div>
           <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
         </article>`;
