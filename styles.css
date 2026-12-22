@@ -592,10 +592,9 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 4px 10px;
   margin-bottom: 6px;
-  padding-bottom: 4px;
 }
 
 .sg-cite-code {
