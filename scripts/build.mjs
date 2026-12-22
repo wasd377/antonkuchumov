@@ -9,6 +9,7 @@ const DATA_DIR = path.join(ROOT, "data");
 const PAPERS_DIR = path.join(DATA_DIR, "papers");
 
 const ASCII_DASHES = "-".repeat(120);
+const ASCII_UNDERSCORES = "_".repeat(120);
 const ASCII_PIPE_RAIL = Array.from({ length: 64 }, () => "|").join("\n");
 
 function asciiRuleTop() {
@@ -17,10 +18,6 @@ function asciiRuleTop() {
 
 function asciiRuleBottom() {
   return `<div class="ascii-rule ascii-rule-bottom" aria-hidden="true"><span>\`</span><span class="ascii-dashes">${ASCII_DASHES}</span><span>'</span></div>`;
-}
-
-function asciiRuleMid() {
-  return `<div class="ascii-rule ascii-rule-mid" aria-hidden="true"><span>|</span><span class="ascii-dashes">${ASCII_DASHES}</span><span>|</span></div>`;
 }
 
 function asciiPipeRail() {
@@ -672,59 +669,6 @@ ${renderFooter(site, lang)}
 `;
 }
 
-function renderPaperSection(sec) {
-  const parts = [`        <section class="sg-paper-section">`, `          <h2 class="sg-heading">${escHtml(sec.heading)}</h2>`];
-
-  if (Array.isArray(sec.paragraphs)) {
-    for (const para of sec.paragraphs) {
-      parts.push(`          <p class="sg-para">${escHtml(para)}</p>`);
-    }
-  }
-
-  if (Array.isArray(sec.list) && sec.list.length) {
-    parts.push(`          <ul class="sg-list sg-paper-bullets">`);
-    for (const item of sec.list) {
-      parts.push(`            <li><span class="sg-bullet" aria-hidden="true">*</span><div class="sg-text">${escHtml(item)}</div></li>`);
-    }
-    parts.push(`          </ul>`);
-  }
-
-  if (sec.table && Array.isArray(sec.table.headers) && Array.isArray(sec.table.rows)) {
-    const renderTableRow = (cells, role) => {
-      const cellHtml = cells
-        .map((cell, idx) => {
-          const cellRole = role === "columnheader" ? "columnheader" : "cell";
-          const sep = idx < cells.length - 1 ? `<span class="ascii-sep" aria-hidden="true">|</span>` : "";
-          return `<div class="ascii-table-cell" role="${cellRole}">${escHtml(cell)}</div>${sep}`;
-        })
-        .join("");
-      const headClass = role === "columnheader" ? " ascii-table-head" : "";
-      return `            <div class="ascii-box-body ascii-table-row${headClass}" role="row">
-              ${asciiPipeRail()}
-              <div class="ascii-table-cells">${cellHtml}</div>
-              ${asciiPipeRail()}
-            </div>`;
-    };
-    parts.push(`          <div class="ascii-box sg-table-wrap" role="table">`);
-    parts.push(`            ${asciiRuleTop()}`);
-    parts.push(renderTableRow(sec.table.headers, "columnheader"));
-    parts.push(`            ${asciiRuleMid()}`);
-    sec.table.rows.forEach((row, idx) => {
-      parts.push(renderTableRow(row, "cell"));
-      if (idx < sec.table.rows.length - 1) parts.push(`            ${asciiRuleMid()}`);
-    });
-    parts.push(`            ${asciiRuleBottom()}`);
-    parts.push(`          </div>`);
-  }
-
-  if (sec.note) {
-    parts.push(`          <p class="sg-note">${escHtml(sec.note)}</p>`);
-  }
-
-  parts.push(`        </section>`);
-  return parts.join("\n");
-}
-
 function renderPaperPage(site, paper, lang) {
   const t = site.locales[lang];
   const ui = t.paperUi;
@@ -898,13 +842,11 @@ function renderPaperPage(site, paper, lang) {
     metaRows.push({ label: ui.journalLinksLabel, valueHtml: officialLinks.join(" ") });
   }
 
-  const keywordsHtml = p.keywords
-    .map((kw) => `<span class="sg-kw">[${escHtml(kw)}]</span>`)
-    .join(" ");
+  const keywordsHtml = p.keywords.map((kw) => escHtml(kw)).join(", ");
   if (keywordsHtml) {
     metaRows.push({
       label: ui.keywordsHeading,
-      valueHtml: `<span class="sg-keywords-row">${keywordsHtml}</span>`,
+      valueHtml: keywordsHtml,
     });
   }
 
@@ -926,13 +868,11 @@ function renderPaperPage(site, paper, lang) {
     .join("\n");
 
   const noticeText = ui.abstractOnlyNotice;
-  const contentHeading = ui.highlightsHeading;
-
-  const sectionsHtml = (p.sections || []).map(renderPaperSection).join("\n\n");
 
   const referencesHtml =
     Array.isArray(p.references) && p.references.length
       ? `\n        <section class="sg-paper-section">
+          <div class="ascii-divider ascii-divider-underscores" aria-hidden="true">${ASCII_UNDERSCORES}</div>
           <h2 class="sg-heading">${escHtml(ui.referencesHeading)}</h2>
           <ol class="sg-ref-list">
 ${p.references.map((ref) => `            <li>${escHtml(ref)}</li>`).join("\n")}
@@ -983,21 +923,17 @@ ${metaListHtml}
 
         <section class="sg-paper-section" id="abstract">
 ${abstractHtml}
-          <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
-        </section>
-
-        <section class="sg-paper-body" id="content">
-          <div class="sg-section-kicker">${escHtml(contentHeading)}</div>
-${sectionsHtml}
         </section>${referencesHtml}
 
         <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
 
         <section class="sg-paper-section sg-cite-box" id="cite" data-cite-widget>
-          <h2 class="sg-heading">${escHtml(ui.citeHeading)}</h2>
-          ${asciiBox(`            <div class="sg-cite-tabs" role="tablist" aria-label="${escHtml(ui.citeHeading)}">
+          <div class="sg-cite-head">
+            <h2 class="sg-heading">${escHtml(ui.citeHeading)}</h2>
+            <div class="sg-cite-tabs" role="tablist" aria-label="${escHtml(ui.citeHeading)}">
               ${citeTabsHtml}
-            </div>`)}
+            </div>
+          </div>
 ${citePanelsHtml}
         </section>
       </article>

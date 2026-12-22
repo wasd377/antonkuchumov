@@ -270,10 +270,9 @@
           "conclusions": "Выводы и практическая значимость"
         },
         "keywordsHeading": "Ключевые слова",
-        "highlightsHeading": "Основные положения и ключевые параметры",
         "abstractOnlyNotice": "На этой странице размещены расширенная структурированная аннотация, ключевые слова и краткие выводы публикации. Полный текст статьи находится на официальном сайте журнала по ссылке выше.",
         "referencesHeading": "Литература",
-        "citeHeading": "Как цитировать (Cite this paper)",
+        "citeHeading": "Цитирование",
         "citeFormats": {
           "gost": "ГОСТ",
           "apa": "APA",
@@ -488,10 +487,9 @@
           "conclusions": "Conclusions & Practical Significance"
         },
         "keywordsHeading": "Keywords",
-        "highlightsHeading": "Key Takeaways & Core Parameters",
-        "abstractOnlyNotice": "This page hosts an extended English structured abstract, keywords, and key research takeaways. The official full-text article is published by the journal and linked above.",
+        "abstractOnlyNotice": "This page hosts an extended English structured abstract, keywords, and conclusions. The official full-text article is published by the journal and linked above.",
         "referencesHeading": "References",
-        "citeHeading": "Cite This Paper",
+        "citeHeading": "Citation",
         "citeFormats": {
           "apa": "APA",
           "bibtex": "BibTeX",
@@ -671,7 +669,7 @@
         "archiveTitle": "学术论文 :: 安东·库丘莫夫 (Anton Kuchumov)",
         "archiveHeading": "学术论文（中文扩展摘要与期刊索引）",
         "archiveDescription": "安东·库丘莫夫（俄罗斯国立体育大学 GTSOLIFK）关于引体向上训练方法、环形弹力带辅助方案及学校体育教学辅助练习的同行评审论文中文扩展摘要、关键词、官方期刊链接与 BibTeX/APA/RIS 引用格式。",
-        "archiveIntro": "以下为发表于俄罗斯国家级同行评审体育期刊（VAK 核心目录）的论文中文扩展结构化摘要、关键词与核心要点索引，并提供官方期刊直达链接以及 APA、BibTeX、RIS 与 GOST 一键引用导出。"
+        "archiveIntro": "以下为发表于俄罗斯国家级同行评审体育期刊（VAK 核心目录）的论文中文扩展结构化摘要、关键词与结论索引，并提供官方期刊直达链接以及 APA、BibTeX、RIS 与 GOST 一键引用导出。"
       },
       "contacts": {
         "heading": "联系方式",
@@ -706,10 +704,9 @@
           "conclusions": "结论与实践意义"
         },
         "keywordsHeading": "关键词",
-        "highlightsHeading": "核心要点与关键参数",
-        "abstractOnlyNotice": "本页提供俄语同行评审期刊论文的中文扩展结构化摘要、关键词与核心要点。论文正式全文发布于原期刊官网，请通过上方官方链接查阅。",
+        "abstractOnlyNotice": "本页提供俄语同行评审期刊论文的中文扩展结构化摘要、关键词与结论。论文正式全文发布于原期刊官网，请通过上方官方链接查阅。",
         "referencesHeading": "参考文献",
-        "citeHeading": "引用本文（Cite this paper）",
+        "citeHeading": "引用",
         "citeFormats": {
           "apa": "APA",
           "bibtex": "BibTeX",

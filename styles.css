@@ -230,10 +230,6 @@ button {
   white-space: nowrap;
 }
 
-.ascii-rule-mid {
-  margin: 1px 0;
-}
-
 .ascii-box {
   width: 100%;
 }
@@ -246,8 +242,7 @@ button {
   padding: 0 1.3ch;
 }
 
-.ascii-box-content,
-.ascii-table-cells {
+.ascii-box-content {
   flex: 1 1 auto;
   min-width: 0;
   padding: 3px 0.4ch;
@@ -274,28 +269,6 @@ button {
 
 .ascii-box-body > .ascii-pipe-rail:last-child {
   right: 0;
-}
-
-.ascii-table-row + .ascii-rule-mid,
-.ascii-rule-mid + .ascii-table-row {
-  margin-top: 0;
-}
-
-.ascii-table-cells {
-  display: flex;
-  align-items: stretch;
-  gap: 0.7ch;
-}
-
-.ascii-table-cell {
-  flex: 1 1 0;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.ascii-table-head .ascii-table-cell {
-  color: var(--sg-orange);
-  font-weight: 700;
 }
 
 /* Typography & Colors (Orange Headings + Bold Bright Red Links) */
@@ -519,39 +492,12 @@ button {
   margin-bottom: 12px;
 }
 
-.sg-paper-body {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.sg-section-kicker {
-  color: var(--sg-yellow);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
+#abstract {
+  margin-top: 1.42em;
 }
 
 .sg-paper-bullets {
   margin-top: 2px;
-}
-
-.sg-keywords-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 4px 6px;
-}
-
-.sg-kw {
-  display: inline-block;
-  color: var(--sg-text);
-  font-size: 12px;
-}
-
-.sg-table-wrap {
-  width: 100%;
-  margin-top: 4px;
 }
 
 .sg-ref-list {
@@ -559,7 +505,11 @@ button {
   display: flex;
   flex-direction: column;
   gap: 5px;
-  color: var(--sg-muted);
+  color: var(--sg-text);
+}
+
+.ascii-divider-underscores {
+  letter-spacing: 0;
 }
 
 .sg-ref-list li {
@@ -602,6 +552,17 @@ button {
   margin-top: 4px;
 }
 
+.sg-cite-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+}
+
+.sg-cite-head .sg-heading {
+  margin-bottom: 0;
+}
+
 .sg-cite-tabs {
   display: flex;
   flex-wrap: wrap;
@@ -610,20 +571,24 @@ button {
 }
 
 .sg-cite-tab {
-  color: var(--sg-muted);
+  color: var(--sg-red);
   font-weight: 700;
-  padding: 2px 4px;
+  padding: 0;
+  text-decoration: none;
 }
 
 .sg-cite-tab:hover,
 .sg-cite-tab:focus-visible {
   color: var(--sg-red-hover);
+  text-decoration: none;
   outline: none;
 }
 
-.sg-cite-tab.is-active {
-  color: var(--sg-orange);
-  text-decoration: underline;
+.sg-cite-tab.is-active,
+.sg-cite-tab.is-active:hover,
+.sg-cite-tab.is-active:focus-visible {
+  color: var(--sg-muted);
+  text-decoration: none;
 }
 
 .sg-cite-panel {
