@@ -230,7 +230,7 @@ ${ogAltLocales}
 function langFlagImg(site, lang, rootPrefix) {
   const flag = site.langMeta[lang].flag;
   if (!flag) return "";
-  return `<img src="${escHtml(rootPrefix + flag)}" alt="" class="sg-flag sg-lang-flag" width="18" height="11">`;
+  return `<img src="${escHtml(rootPrefix + flag)}" alt="" class="sg-flag sg-lang-flag" width="18" height="12">`;
 }
 
 function renderLangSwitcher(site, currentLang, currentRelDir, subPath) {
@@ -469,7 +469,7 @@ ${renderHeader({ site, lang, relDir, subPath: "", navHtml, homeHref: null })}
           <div class="sg-profile-body">
             <img src="${rootPrefix}avatar.jpg" alt="${escHtml(t.profile.avatarAlt)}" class="sg-avatar" width="160" height="160">
             <p class="sg-para sg-profile-title">
-              <span class="sg-profile-name">${escHtml(t.profile.name)}</span> <span class="sg-city"><img src="${rootPrefix}ru.gif" alt="${escHtml(t.profile.flagAlt)}" class="sg-flag" width="18" height="11"> ${escHtml(t.profile.city)}</span>
+              <span class="sg-profile-name">${escHtml(t.profile.name)}</span> <span class="sg-city"><img src="${rootPrefix}ru.gif" alt="${escHtml(t.profile.flagAlt)}" class="sg-flag" width="18" height="12"> ${escHtml(t.profile.city)}</span>
             </p>
 ${profileParas}
           </div>
