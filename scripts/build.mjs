@@ -330,26 +330,32 @@ function renderPaperCitationLine(site, paper, lang) {
   return `${site.author.apaName} // ${paper.journal.en} (${paper.journal.translit}), ${paper.year}, No. ${paper.issue}, pp. ${paper.firstPage}–${paper.lastPage}.`;
 }
 
+function renderSiteNav(site, lang, relDir, current = "") {
+  const t = site.locales[lang];
+  const homeHref = hrefTo(relDir, pageRelDir(site, lang, ""));
+  const papersHref = hrefTo(relDir, pageRelDir(site, lang, "papers"));
+  const navOrder = ["profile", "projects", "youtube", "awards", "education", "publications", "contacts"];
+  const links = navOrder.map((key) => {
+    if (key === "publications") {
+      if (current === "papers") {
+        return `<span class="sg-accent">${escHtml(t.nav[key])}</span>`;
+      }
+      return `<a class="sg-link" href="${escHtml(papersHref)}">${escHtml(t.nav[key])}</a>`;
+    }
+    const homeBase = homeHref.endsWith("/") || homeHref === "./" ? homeHref : `${homeHref}/`;
+    const href = relDir === pageRelDir(site, lang, "") ? `#${key}` : `${homeBase}#${key}`;
+    return `<a class="sg-link" href="${escHtml(href)}">${escHtml(t.nav[key])}</a>`;
+  });
+  return `<span class="sg-label">${escHtml(t.navLabel)}</span> ` + links.join(' <span class="ascii-sep" aria-hidden="true">|</span> ');
+}
+
 function renderHomepage(site, papers, lang) {
   const t = site.locales[lang];
   const relDir = pageRelDir(site, lang, "");
   const rootPrefix = rootPrefixFor(relDir);
   const canonicalUrl = absUrl(site, relDir);
 
-  const navOrder = [
-    "profile",
-    "projects",
-    "youtube",
-    "awards",
-    "education",
-    "publications",
-    "contacts",
-  ];
-  const navHtml =
-    `<span class="sg-label">${escHtml(t.navLabel)}</span> ` +
-    navOrder
-      .map((key) => `<a class="sg-link" href="#${key}">${escHtml(t.nav[key])}</a>`)
-      .join(' <span class="ascii-sep" aria-hidden="true">|</span> ');
+  const navHtml = renderSiteNav(site, lang, relDir);
 
   const personJsonLd = {
     "@context": "https://schema.org",
@@ -580,11 +586,7 @@ function renderPapersArchive(site, papers, lang) {
   const homeHref = hrefTo(relDir, pageRelDir(site, lang, ""));
   const canonicalUrl = absUrl(site, relDir);
 
-  const navHtml =
-    `<span class="sg-label">${escHtml(t.navLabel)}</span> ` +
-    `<a class="sg-link" href="${escHtml(homeHref)}">${escHtml(ui.backToHome)}</a>` +
-    ` <span class="ascii-sep" aria-hidden="true">|</span> ` +
-    `<span class="sg-accent">${escHtml(ui.allPapers)}</span>`;
+  const navHtml = renderSiteNav(site, lang, relDir, "papers");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -862,11 +864,7 @@ function renderPaperPage(site, paper, lang) {
     jsonLd: scholarlyJsonLd,
   });
 
-  const navHtml =
-    `<span class="sg-label">${escHtml(t.navLabel)}</span> ` +
-    `<a class="sg-link" href="${escHtml(homeHref)}">${escHtml(ui.backToHome)}</a>` +
-    ` <span class="ascii-sep" aria-hidden="true">|</span> ` +
-    `<a class="sg-link" href="${escHtml(archiveHref)}">${escHtml(ui.allPapers)}</a>`;
+  const navHtml = renderSiteNav(site, lang, relDir);
 
   const metaRows = [];
   if (lang !== "ru") {
@@ -905,14 +903,6 @@ function renderPaperPage(site, paper, lang) {
   }
   if (officialLinks.length) {
     metaRows.push({ label: ui.journalLinksLabel, valueHtml: officialLinks.join(" ") });
-  }
-
-  if (Array.isArray(paper.relatedUrls) && paper.relatedUrls.length) {
-    const relBadges = paper.relatedUrls.map(
-      (relLink) =>
-        `[<a class="sg-link" href="${escHtml(relLink.url)}" target="_blank" rel="noopener noreferrer">${escHtml(relLink.label[lang] || relLink.label.en)}</a>]`
-    );
-    metaRows.push({ label: ui.relatedLabel, valueHtml: relBadges.join(" ") });
   }
 
   const langRowHtml = site.languages
