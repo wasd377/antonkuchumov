@@ -9,6 +9,38 @@ const DATA_DIR = path.join(ROOT, "data");
 const PAPERS_DIR = path.join(DATA_DIR, "papers");
 
 const ASCII_DASHES = "-".repeat(120);
+const ASCII_PIPE_RAIL = Array.from({ length: 64 }, () => "|").join("\n");
+
+function asciiRuleTop() {
+  return `<div class="ascii-rule ascii-rule-top" aria-hidden="true"><span>,</span><span class="ascii-dashes">${ASCII_DASHES}</span><span>.</span></div>`;
+}
+
+function asciiRuleBottom() {
+  return `<div class="ascii-rule ascii-rule-bottom" aria-hidden="true"><span>\`</span><span class="ascii-dashes">${ASCII_DASHES}</span><span>'</span></div>`;
+}
+
+function asciiRuleMid() {
+  return `<div class="ascii-rule ascii-rule-mid" aria-hidden="true"><span>|</span><span class="ascii-dashes">${ASCII_DASHES}</span><span>|</span></div>`;
+}
+
+function asciiPipeRail() {
+  return `<span class="ascii-pipe-rail" aria-hidden="true">${ASCII_PIPE_RAIL}</span>`;
+}
+
+function asciiBox(innerHtml, extraClass = "") {
+  const cls = extraClass ? `ascii-box ${extraClass}` : "ascii-box";
+  return `<div class="${cls}">
+            ${asciiRuleTop()}
+            <div class="ascii-box-body">
+              ${asciiPipeRail()}
+              <div class="ascii-box-content">
+${innerHtml}
+              </div>
+              ${asciiPipeRail()}
+            </div>
+            ${asciiRuleBottom()}
+          </div>`;
+}
 const FAVICON_HREF =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000000'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='monospace' font-size='20' font-weight='bold' fill='%23ff3b1f'%3EK%3C/text%3E%3C/svg%3E";
 
@@ -230,7 +262,7 @@ ${ogAltLocales}
 function langFlagImg(site, lang, rootPrefix) {
   const flag = site.langMeta[lang].flag;
   if (!flag) return "";
-  return `<img src="${escHtml(rootPrefix + flag)}" alt="" class="sg-flag sg-lang-flag" width="18" height="12">`;
+  return `<img src="${escHtml(rootPrefix + flag)}" alt="" class="sg-flag sg-lang-flag" width="18" height="11">`;
 }
 
 function renderLangSwitcher(site, currentLang, currentRelDir, subPath) {
@@ -469,7 +501,7 @@ ${renderHeader({ site, lang, relDir, subPath: "", navHtml, homeHref: null })}
           <div class="sg-profile-body">
             <img src="${rootPrefix}avatar.jpg" alt="${escHtml(t.profile.avatarAlt)}" class="sg-avatar" width="160" height="160">
             <p class="sg-para sg-profile-title">
-              <span class="sg-profile-name">${escHtml(t.profile.name)}</span> <span class="sg-city"><img src="${rootPrefix}ru.gif" alt="${escHtml(t.profile.flagAlt)}" class="sg-flag" width="18" height="12"> ${escHtml(t.profile.city)}</span>
+              <span class="sg-profile-name">${escHtml(t.profile.name)}</span> <span class="sg-city"><img src="${rootPrefix}ru.gif" alt="${escHtml(t.profile.flagAlt)}" class="sg-flag" width="18" height="11"> ${escHtml(t.profile.city)}</span>
             </p>
 ${profileParas}
           </div>
@@ -663,15 +695,30 @@ function renderPaperSection(sec) {
   }
 
   if (sec.table && Array.isArray(sec.table.headers) && Array.isArray(sec.table.rows)) {
-    parts.push(`          <div class="sg-table-wrap">`);
-    parts.push(`            <table class="sg-table">`);
-    parts.push(`              <thead><tr>${sec.table.headers.map((h) => `<th>${escHtml(h)}</th>`).join("")}</tr></thead>`);
-    parts.push(`              <tbody>`);
-    for (const row of sec.table.rows) {
-      parts.push(`                <tr>${row.map((cell) => `<td>${escHtml(cell)}</td>`).join("")}</tr>`);
-    }
-    parts.push(`              </tbody>`);
-    parts.push(`            </table>`);
+    const renderTableRow = (cells, role) => {
+      const cellHtml = cells
+        .map((cell, idx) => {
+          const cellRole = role === "columnheader" ? "columnheader" : "cell";
+          const sep = idx < cells.length - 1 ? `<span class="ascii-sep" aria-hidden="true">|</span>` : "";
+          return `<div class="ascii-table-cell" role="${cellRole}">${escHtml(cell)}</div>${sep}`;
+        })
+        .join("");
+      const headClass = role === "columnheader" ? " ascii-table-head" : "";
+      return `            <div class="ascii-box-body ascii-table-row${headClass}" role="row">
+              ${asciiPipeRail()}
+              <div class="ascii-table-cells">${cellHtml}</div>
+              ${asciiPipeRail()}
+            </div>`;
+    };
+    parts.push(`          <div class="ascii-box sg-table-wrap" role="table">`);
+    parts.push(`            ${asciiRuleTop()}`);
+    parts.push(renderTableRow(sec.table.headers, "columnheader"));
+    parts.push(`            ${asciiRuleMid()}`);
+    sec.table.rows.forEach((row, idx) => {
+      parts.push(renderTableRow(row, "cell"));
+      if (idx < sec.table.rows.length - 1) parts.push(`            ${asciiRuleMid()}`);
+    });
+    parts.push(`            ${asciiRuleBottom()}`);
     parts.push(`          </div>`);
   }
 
@@ -911,7 +958,7 @@ function renderPaperPage(site, paper, lang) {
     .join("\n");
 
   const keywordsHtml = p.keywords
-    .map((kw) => `<span class="sg-kw">${escHtml(kw)}</span>`)
+    .map((kw) => `<span class="sg-kw">[${escHtml(kw)}]</span>`)
     .join(" ");
 
   const noticeText = ui.abstractOnlyNotice;
@@ -940,17 +987,17 @@ ${p.references.map((ref) => `            <li>${escHtml(ref)}</li>`).join("\n")}
   const citePanelsHtml = citeOrder
     .map(
       (fmt, idx) => `          <div role="tabpanel" id="cite-panel-${fmt}" aria-labelledby="cite-tab-${fmt}" class="sg-cite-panel${idx === 0 ? " is-active" : ""}" data-cite-panel="${fmt}"${idx === 0 ? "" : " hidden"}>
-            <div class="sg-cite-bar">
-              <span class="sg-muted">${escHtml(ui.citeFormats[fmt])}</span>
-              <span>
-                <span class="sg-bracket">[<button type="button" class="sg-link sg-inline-btn" data-copy-target="cite-${fmt}" data-label="${escHtml(ui.copy)}" data-copied="${escHtml(ui.copied)}">${escHtml(ui.copy)}</button>]</span>${
-                  fmt === "ris"
-                    ? ` <span class="sg-bracket">[<a class="sg-link" href="${escHtml(risHref)}" download="${escHtml(paper.slug)}.ris">${escHtml(ui.downloadRis)}</a>]</span>`
-                    : ""
-                }
-              </span>
-            </div>
-            <pre class="sg-cite-code" id="cite-${fmt}">${escHtml(citations[fmt])}</pre>
+            ${asciiBox(`                <div class="sg-cite-bar">
+                  <span class="sg-muted">${escHtml(ui.citeFormats[fmt])}</span>
+                  <span>
+                    <span class="sg-bracket">[<button type="button" class="sg-link sg-inline-btn" data-copy-target="cite-${fmt}" data-label="${escHtml(ui.copy)}" data-copied="${escHtml(ui.copied)}">${escHtml(ui.copy)}</button>]</span>${
+                      fmt === "ris"
+                        ? ` <span class="sg-bracket">[<a class="sg-link" href="${escHtml(risHref)}" download="${escHtml(paper.slug)}.ris">${escHtml(ui.downloadRis)}</a>]</span>`
+                        : ""
+                    }
+                  </span>
+                </div>
+                <pre class="sg-cite-code" id="cite-${fmt}">${escHtml(citations[fmt])}</pre>`)}
           </div>`
     )
     .join("\n");
@@ -964,10 +1011,10 @@ ${renderHeader({ site, lang, relDir, subPath, navHtml, homeHref })}
       <article>
         <header class="sg-paper-header">
           <h1 class="sg-page-title">${escHtml(p.title)}</h1>
-          <dl class="sg-meta-grid">
+          ${asciiBox(`            <dl class="sg-meta-grid">
 ${metaListHtml}
-          </dl>
-          <p class="sg-notice">${escHtml(noticeText)}</p>
+            </dl>`)}
+          ${asciiBox(`            <p class="sg-notice">${escHtml(noticeText)}</p>`, "sg-notice-box")}
           <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
         </header>
 
@@ -989,9 +1036,9 @@ ${sectionsHtml}
 
         <section class="sg-paper-section sg-cite-box" id="cite" data-cite-widget>
           <h2 class="sg-heading">${escHtml(ui.citeHeading)}</h2>
-          <div class="sg-cite-tabs" role="tablist" aria-label="${escHtml(ui.citeHeading)}">
-            ${citeTabsHtml}
-          </div>
+          ${asciiBox(`            <div class="sg-cite-tabs" role="tablist" aria-label="${escHtml(ui.citeHeading)}">
+              ${citeTabsHtml}
+            </div>`)}
 ${citePanelsHtml}
         </section>
       </article>

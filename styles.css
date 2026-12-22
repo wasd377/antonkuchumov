@@ -231,6 +231,74 @@ button {
   white-space: nowrap;
 }
 
+.ascii-rule-mid {
+  margin: 1px 0;
+}
+
+.ascii-box {
+  width: 100%;
+}
+
+.ascii-box-body {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+  padding: 0 1.3ch;
+}
+
+.ascii-box-content,
+.ascii-table-cells {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 3px 0.4ch;
+}
+
+.ascii-pipe-rail {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1ch;
+  overflow: hidden;
+  white-space: pre;
+  line-height: 1;
+  font-size: 13px;
+  color: var(--sg-ascii);
+  font-family: "Courier New", "Liberation Mono", monospace;
+  user-select: none;
+  pointer-events: none;
+}
+
+.ascii-box-body > .ascii-pipe-rail:first-child {
+  left: 0;
+}
+
+.ascii-box-body > .ascii-pipe-rail:last-child {
+  right: 0;
+}
+
+.ascii-table-row + .ascii-rule-mid,
+.ascii-rule-mid + .ascii-table-row {
+  margin-top: 0;
+}
+
+.ascii-table-cells {
+  display: flex;
+  align-items: stretch;
+  gap: 0.7ch;
+}
+
+.ascii-table-cell {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ascii-table-head .ascii-table-cell {
+  color: var(--sg-orange);
+  font-weight: 700;
+}
+
 /* Typography & Colors (Orange Headings + Bold Bright Red Links) */
 .sg-label {
   color: var(--sg-orange);
@@ -287,8 +355,9 @@ button {
 .sg-flag {
   display: inline-block;
   width: 18px;
-  height: 12px;
+  height: 11px;
   vertical-align: middle;
+  image-rendering: pixelated;
 }
 
 /* Classic 2-Column Homepage Layout */
@@ -427,9 +496,6 @@ button {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  padding: 8px 10px;
-  background: var(--sg-surface);
-  border: 1px solid var(--sg-border);
 }
 
 .sg-meta-row {
@@ -450,8 +516,6 @@ button {
 
 .sg-notice {
   color: var(--sg-muted);
-  border-left: 2px solid var(--sg-orange);
-  padding: 4px 0 4px 10px;
 }
 
 .sg-paper-section {
@@ -488,41 +552,13 @@ button {
 
 .sg-kw {
   display: inline-block;
-  padding: 1px 6px;
-  border: 1px solid var(--sg-border);
-  background: var(--sg-surface);
   color: var(--sg-text);
   font-size: 12px;
 }
 
 .sg-table-wrap {
   width: 100%;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-color: var(--sg-ascii) var(--sg-surface);
-  scrollbar-width: thin;
   margin-top: 4px;
-}
-
-.sg-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 12.5px;
-  background: var(--sg-surface);
-}
-
-.sg-table th,
-.sg-table td {
-  border: 1px solid var(--sg-border);
-  padding: 6px 8px;
-  text-align: left;
-  vertical-align: top;
-}
-
-.sg-table th {
-  color: var(--sg-orange);
-  font-weight: 700;
-  background: #111111;
 }
 
 .sg-ref-list {
@@ -598,9 +634,7 @@ button {
 }
 
 .sg-cite-panel {
-  border: 1px solid var(--sg-border);
-  background: var(--sg-surface);
-  padding: 8px 10px;
+  margin-top: 6px;
 }
 
 .sg-cite-bar {
@@ -611,7 +645,6 @@ button {
   gap: 4px 10px;
   margin-bottom: 6px;
   padding-bottom: 4px;
-  border-bottom: 1px dashed var(--sg-border);
 }
 
 .sg-cite-code {
