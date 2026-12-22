@@ -298,6 +298,7 @@ button {
 .sg-bracket {
   color: var(--sg-text);
   font-weight: 400;
+  white-space: nowrap;
 }
 
 .sg-link {

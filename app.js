@@ -34,7 +34,7 @@
     }, 1500);
   }
 
-  /* --- Inline [copy] links (direct value) --- */
+  /* --- Inline [ copy ] links (direct value) --- */
   Array.prototype.slice
     .call(document.querySelectorAll("[data-copy]"))
     .forEach(function (btn) {
@@ -46,7 +46,7 @@
       });
     });
 
-  /* --- Target-based [copy] buttons (citation code blocks) --- */
+  /* --- Target-based [ copy ] buttons (citation code blocks) --- */
   Array.prototype.slice
     .call(document.querySelectorAll("[data-copy-target]"))
     .forEach(function (btn) {
