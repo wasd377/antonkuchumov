@@ -202,7 +202,6 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 0.4ch;
-  padding-left: 0.8ch;
   background: var(--sg-bg);
   color: var(--sg-ascii);
   white-space: nowrap;
