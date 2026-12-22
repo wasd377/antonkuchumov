@@ -292,6 +292,7 @@ button {
 
 .sg-count {
   color: var(--sg-text);
+  font-weight: 400;
 }
 
 .sg-bracket {
