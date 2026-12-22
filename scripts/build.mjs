@@ -872,19 +872,6 @@ function renderPaperPage(site, paper, lang) {
   if (lang !== "ru") {
     metaRows.push({ label: ui.originalTitle, valueHtml: escHtml(paper.content.ru.title) });
   }
-  metaRows.push({
-    label: ui.author,
-    valueHtml: `${escHtml(site.author.names[lang])}${
-      site.author.orcid
-        ? ` <span class="sg-bracket">[<a class="sg-link" href="${escHtml(
-            site.author.orcid.startsWith("http")
-              ? site.author.orcid
-              : `https://orcid.org/${site.author.orcid}`
-          )}" target="_blank" rel="noopener noreferrer">ORCID</a>]</span>`
-        : ""
-    }`,
-  });
-  metaRows.push({ label: ui.affiliation, valueHtml: escHtml(site.author.affiliations[lang]) });
   const journalLine =
     lang === "ru"
       ? `${paper.journal.ru}, ${paper.year}, № ${paper.issue}, с. ${paper.firstPage}–${paper.lastPage}`
