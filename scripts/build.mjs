@@ -227,15 +227,23 @@ ${ogAltLocales}
 </head>`;
 }
 
+function langFlagImg(site, lang, rootPrefix) {
+  const flag = site.langMeta[lang].flag;
+  if (!flag) return "";
+  return `<img src="${escHtml(rootPrefix + flag)}" alt="" class="sg-flag sg-lang-flag" width="18" height="11">`;
+}
+
 function renderLangSwitcher(site, currentLang, currentRelDir, subPath) {
+  const rootPrefix = rootPrefixFor(currentRelDir);
   const parts = site.languages.map((l) => {
     const label = site.langMeta[l].label;
+    const flag = langFlagImg(site, l, rootPrefix);
     if (l === currentLang) {
-      return `<span class="sg-lang-current" aria-current="page">${escHtml(label)}</span>`;
+      return `<span class="sg-lang-item">${flag}<span class="sg-lang-current" aria-current="page">${escHtml(label)}</span></span>`;
     }
     const targetDir = pageRelDir(site, l, subPath);
     const href = hrefTo(currentRelDir, targetDir);
-    return `<a class="sg-link" href="${escHtml(href)}" hreflang="${site.langMeta[l].hreflang}" lang="${site.langMeta[l].htmlLang}">${escHtml(label)}</a>`;
+    return `<a class="sg-link sg-lang-item" href="${escHtml(href)}" hreflang="${site.langMeta[l].hreflang}" lang="${site.langMeta[l].htmlLang}">${flag}${escHtml(label)}</a>`;
   });
   return `<div class="sg-lang-switch" aria-label="${escHtml(site.locales[currentLang].langAria)}">[${parts.join('<span class="ascii-sep" aria-hidden="true">|</span>')}]</div>`;
 }

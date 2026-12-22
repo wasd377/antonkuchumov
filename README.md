@@ -16,7 +16,7 @@
 - `data/site.json` — конфиг сайта (`siteUrl`, профили ORCID/Google Scholar/eLIBRARY, тексты главной и интерфейса на RU / EN / ZH).
 - `data/papers/*.json` — библиографические данные, ссылки на журналы и DOI, расширенные структурированные аннотации, ключевые слова и основные выводы по каждой статье.
 - `scripts/build.mjs` — генератор на стандартном Node.js (без `node_modules`), собирающий все статические HTML-страницы, `citation.ris`, `sitemap.xml` и `robots.txt`.
-- `styles.css`, `app.js`, `fixedsys.woff2`, `avatar.jpg`, `ru.gif` — оформление и статические ассеты.
+- `styles.css`, `app.js`, `fixedsys.woff2`, `avatar.jpg`, `ru.gif`, `gb.gif`, `cn.gif` — оформление и статические ассеты. Флаги взяты с `workout.su/img/flags/`.
 
 ## Как добавить новую статью
 

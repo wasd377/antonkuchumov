@@ -193,15 +193,26 @@ button {
 .sg-lang-switch {
   flex: 0 0 auto;
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.4ch;
+  margin-left: auto;
   color: var(--sg-ascii);
   white-space: nowrap;
+}
+
+.sg-lang-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35ch;
 }
 
 .sg-lang-current {
   color: var(--sg-orange);
   font-weight: 700;
+}
+
+.sg-lang-flag {
+  flex: 0 0 auto;
 }
 
 .ascii-divider {
