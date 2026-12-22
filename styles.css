@@ -355,9 +355,8 @@ button {
 .sg-flag {
   display: inline-block;
   width: 18px;
-  height: 11px;
+  height: 12px;
   vertical-align: middle;
-  image-rendering: pixelated;
 }
 
 /* Classic 2-Column Homepage Layout */
