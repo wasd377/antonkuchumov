@@ -451,25 +451,18 @@ function renderHomepage(site, papers, lang) {
     .map((paper) => {
       const pContent = paper.content[lang];
       const paperHref = hrefTo(relDir, pageRelDir(site, lang, `papers/${paper.slug}`));
-      const langLinks = site.languages
-        .map((l) => {
-          const href = hrefTo(relDir, pageRelDir(site, l, `papers/${paper.slug}`));
-          return `[<a class="sg-link" href="${escHtml(href)}" hreflang="${site.langMeta[l].hreflang}">${escHtml(site.langMeta[l].label)}</a>]`;
-        })
-        .join(" ");
       const doiBadge = paper.doi
-        ? ` [<a class="sg-link" href="https://doi.org/${escHtml(paper.doi)}" target="_blank" rel="noopener noreferrer">DOI</a>]`
+        ? ` <span class="sg-note-link">[<a class="sg-link" href="https://doi.org/${escHtml(paper.doi)}" target="_blank" rel="noopener noreferrer">DOI</a>]</span>`
         : "";
       const journalBadge = paper.journal.publisherUrl
-        ? ` [<a class="sg-link" href="${escHtml(paper.journal.publisherUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(t.paperUi.journal)}</a>]`
+        ? ` <span class="sg-note-link">[<a class="sg-link" href="${escHtml(paper.journal.publisherUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(t.paperUi.journal)}</a>]</span>`
         : "";
 
       return `            <li>
               <span class="sg-bullet" aria-hidden="true">*</span>
               <div>
                 <a class="sg-link" href="${escHtml(paperHref)}">${escHtml(pContent.title)}</a> <span class="sg-count">(${paper.year})</span>
-                <div class="sg-note">${escHtml(renderPaperCitationLine(site, paper, lang))}</div>
-                <div class="sg-paper-mini-links">${langLinks}${doiBadge}${journalBadge}</div>
+                <div class="sg-note">${escHtml(renderPaperCitationLine(site, paper, lang))}${doiBadge}${journalBadge}</div>
               </div>
             </li>`;
     })

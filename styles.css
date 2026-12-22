@@ -445,12 +445,8 @@ button {
   margin-top: 1px;
 }
 
-.sg-paper-mini-links {
-  margin-top: 3px;
-  color: var(--sg-muted);
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4ch 0.7ch;
+.sg-note-link {
+  white-space: nowrap;
 }
 
 .sg-archive-more {
