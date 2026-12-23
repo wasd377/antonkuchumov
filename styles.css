@@ -270,9 +270,9 @@ button {
   right: 0;
 }
 
-/* Typography & Colors (Orange Headings + Bold Bright Red Links) */
+/* Typography & Colors (Yellow Headings/Names + Bold Bright Red Links) */
 .sg-label {
-  color: var(--sg-orange);
+  color: var(--sg-yellow);
   font-weight: 700;
 }
 
@@ -285,7 +285,7 @@ button {
 }
 
 .sg-accent {
-  color: var(--sg-red);
+  color: var(--sg-orange);
   font-weight: 700;
 }
 
@@ -349,7 +349,7 @@ button {
 }
 
 .sg-heading {
-  color: var(--sg-orange);
+  color: var(--sg-yellow);
   font-size: 13px;
   font-weight: 700;
   margin-bottom: 5px;
@@ -369,6 +369,8 @@ button {
 }
 
 .sg-profile-name {
+  color: var(--sg-yellow);
+  font-weight: 700;
   margin-right: 0.4ch;
 }
 
@@ -443,7 +445,7 @@ button {
 }
 
 .sg-page-title {
-  color: var(--sg-orange);
+  color: var(--sg-yellow);
   font-size: 16px;
   font-weight: 700;
   line-height: 1.35;
