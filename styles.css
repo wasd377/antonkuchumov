@@ -270,7 +270,7 @@ button {
   right: 0;
 }
 
-/* Typography & Colors (Yellow Headings/Names + Bold Bright Red Links) */
+/* Typography & Colors (Yellow Headings + Bold Bright Red Links) */
 .sg-label {
   color: var(--sg-yellow);
   font-weight: 700;
@@ -369,8 +369,8 @@ button {
 }
 
 .sg-profile-name {
-  color: var(--sg-yellow);
-  font-weight: 700;
+  color: var(--sg-text);
+  font-weight: 400;
   margin-right: 0.4ch;
 }
 
