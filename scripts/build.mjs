@@ -789,7 +789,7 @@ function renderPaperPage(site, paper, lang) {
     lang,
     relDir,
     subPath,
-    title: `${p.title} :: ${site.author.names[lang]}`,
+    title: p.seoTitle || `${p.title} :: ${site.author.names[lang]}`,
     description: p.metaDescription,
     keywords: p.keywords,
     ogType: "article",

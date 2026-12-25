@@ -69,8 +69,8 @@
   },
   "locales": {
     "ru": {
-      "siteTitle": "Антон Кучумов (WasD) :: Homepage",
-      "metaDescription": "Личная страница Антона Кучумова (WasD): профиль, проекты (НаукаТурника, SOTKA, Street Workout, Kuchumov.shop), научные публикации о подтягиваниях с переводами на английский и китайский, награды, образование и контакты.",
+      "siteTitle": "Антон Кучумов (WasD): проекты и публикации",
+      "metaDescription": "Антон Кучумов (WasD): НаукаТурника, SOTKA и Street Workout. Научные статьи о подтягиваниях на русском, английском и китайском, награды и контакты.",
       "metaKeywords": [
         "Антон Кучумов",
         "WasD",
@@ -231,9 +231,9 @@
       "publications": {
         "heading": "Научные публикации",
         "readLabel": "аннотация и цитирование",
-        "archiveTitle": "Научные публикации :: Антон Кучумов",
+        "archiveTitle": "Научные статьи о подтягиваниях :: Антон Кучумов",
         "archiveHeading": "Научные публикации (аннотации RU / EN / 中文)",
-        "archiveDescription": "Каталог научных публикаций Антона Кучумова (РУС «ГЦОЛИФК») о методиках обучения и увеличения количества подтягиваний: расширенные аннотации на русском, английском и китайском языках, ключевые слова, ссылки на журналы и форматы цитирования.",
+        "archiveDescription": "Статьи Антона Кучумова о подтягиваниях: расширенные аннотации на русском, английском и китайском, ключевые слова и ссылки на журналы.",
         "archiveIntro": "Рецензируемые научные статьи по методике силовой подготовки и обучению подтягиваниям на высокой перекладине. На сайте размещены расширенные структурированные аннотации, ключевые слова, основные выводы и ссылки на официальные выпуски журналов на русском, английском и китайском языках."
       },
       "contacts": {
@@ -284,8 +284,8 @@
       }
     },
     "en": {
-      "siteTitle": "Anton Kuchumov (WasD) :: Homepage & Publications",
-      "metaDescription": "Personal homepage and scientific publications of Anton Kuchumov (Russian University of Sport GTSOLIFK): pull-up training methodology, loop resistance bands, school physical education, calisthenics projects (NaukaTurnika, SOTKA, Street Workout), and multilingual papers (EN / ZH / RU).",
+      "siteTitle": "Anton Kuchumov (WasD): Projects and Papers",
+      "metaDescription": "Anton Kuchumov (WasD): NaukaTurnika, SOTKA, and Street Workout. Research papers on pull-up training in English, Chinese, and Russian, plus awards and contacts.",
       "metaKeywords": [
         "Anton Kuchumov",
         "WasD",
@@ -447,9 +447,9 @@
       "publications": {
         "heading": "Scientific Publications",
         "readLabel": "extended abstract & cite",
-        "archiveTitle": "Scientific Publications :: Anton Kuchumov",
+        "archiveTitle": "Pull-Up Research Papers :: Anton Kuchumov",
         "archiveHeading": "Scientific Publications (Extended Abstracts in EN / ZH / RU)",
-        "archiveDescription": "Peer-reviewed scientific publications by Anton Kuchumov (Russian University of Sport, GTSOLIFK) on pull-up training methodology, loop resistance bands, and school physical education: extended English and Chinese abstracts, keywords, journal links, and APA/BibTeX/RIS citations.",
+        "archiveDescription": "Anton Kuchumov's papers on pull-up training: extended abstracts in English, Chinese, and Russian, with keywords, journal links, and citations.",
         "archiveIntro": "Peer-reviewed Russian sports science publications indexed for international researchers. Each entry provides an extended structured abstract, keywords, key findings, a direct link to the official journal page, and one-click APA, BibTeX, and RIS citations."
       },
       "contacts": {
@@ -501,7 +501,7 @@
     },
     "zh": {
       "siteTitle": "安东·库丘莫夫 (Anton Kuchumov / WasD) :: 个人主页与学术论文",
-      "metaDescription": "安东·库丘莫夫（俄罗斯国立体育大学 GTSOLIFK 博士研究生）个人主页与学术论文库：引体向上训练方法、环形弹力带辅助训练、学校体育教学辅助练习、街头健身项目及中/英/俄三语论文与引用数据。",
+      "metaDescription": "安东·库丘莫夫（WasD）个人主页与学术论文：引体向上训练方法、环形弹力带、学校体育辅助练习、街头健身项目及联系方式。",
       "metaKeywords": [
         "安东·库丘莫夫",
         "Anton Kuchumov",
@@ -665,7 +665,7 @@
         "readLabel": "扩展摘要与引用",
         "archiveTitle": "学术论文 :: 安东·库丘莫夫 (Anton Kuchumov)",
         "archiveHeading": "学术论文（中文扩展摘要与期刊索引）",
-        "archiveDescription": "安东·库丘莫夫（俄罗斯国立体育大学 GTSOLIFK）关于引体向上训练方法、环形弹力带辅助方案及学校体育教学辅助练习的同行评审论文中文扩展摘要、关键词、官方期刊链接与 BibTeX/APA/RIS 引用格式。",
+        "archiveDescription": "安东·库丘莫夫关于引体向上训练的论文目录：中文扩展摘要、关键词、官方期刊链接，以及 APA、BibTeX 与 RIS 引用格式。",
         "archiveIntro": "以下为发表于俄罗斯国家级同行评审体育期刊（VAK 核心目录）的论文中文扩展结构化摘要、关键词与结论索引，并提供官方期刊直达链接以及 APA、BibTeX、RIS 与 GOST 一键引用导出。"
       },
       "contacts": {
