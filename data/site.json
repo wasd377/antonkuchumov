@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://wasd377.github.io/antonkuchumov",
-  "assetVersion": "47",
+  "assetVersion": "48",
   "defaultLang": "ru",
   "xDefaultLang": "en",
   "languages": ["ru", "en", "zh"],
@@ -243,8 +243,8 @@
         "archiveLink": "полный список",
         "archiveTitle": "Пресса обо мне :: Антон Кучумов",
         "archiveHeading": "Пресса обо мне",
-        "archiveDescription": "Публикации СМИ, эфиры и телесюжеты об Антоне Кучумове, Street Workout и SOTKA.",
-        "archiveIntro": "Интервью, репортажи и эфиры, в которых говорится об Антоне Кучумове, движении Street Workout, программе SOTKA и социальном бизнесе проекта. В списке только материалы с рабочей ссылкой на саму публикацию."
+        "archiveDescription": "Публикации СМИ, эфиры и телесюжеты обо мне, Street Workout и SOTKA.",
+        "archiveIntro": "Интервью, репортажи и эфиры, в которых говорится обо мне, движении Street Workout, программе SOTKA и социальном бизнесе проекта. В списке только материалы с рабочей ссылкой на саму публикацию."
       },
       "contacts": {
         "heading": "Контакты",
@@ -468,8 +468,8 @@
         "archiveLink": "full list",
         "archiveTitle": "Press about me :: Anton Kuchumov",
         "archiveHeading": "Press about me",
-        "archiveDescription": "News stories, radio broadcasts, and TV reports about Anton Kuchumov, Street Workout, and SOTKA.",
-        "archiveIntro": "Interviews, reports, and broadcasts about Anton Kuchumov, the Street Workout movement, the SOTKA program, and the project's social business. The list includes only pieces whose original page still opens."
+        "archiveDescription": "News stories, radio broadcasts, and TV reports about me, Street Workout, and SOTKA.",
+        "archiveIntro": "Interviews, reports, and broadcasts about me, the Street Workout movement, the SOTKA program, and the project's social business. The list includes only pieces whose original page still opens."
       },
       "contacts": {
         "heading": "Contacts",
@@ -693,8 +693,8 @@
         "archiveLink": "完整列表",
         "archiveTitle": "媒体报道 :: 安东·库丘莫夫 (Anton Kuchumov)",
         "archiveHeading": "媒体报道",
-        "archiveDescription": "关于安东·库丘莫夫、Street Workout 与 SOTKA 的新闻报道、广播与电视节目。",
-        "archiveIntro": "这里收录谈论安东·库丘莫夫、Street Workout 运动、SOTKA 课程及其社会企业的访谈、报道与节目。列表只保留仍能打开原文页面的材料。"
+        "archiveDescription": "关于我、Street Workout 与 SOTKA 的新闻报道、广播与电视节目。",
+        "archiveIntro": "这里收录谈论我、Street Workout 运动、SOTKA 课程及其社会企业的访谈、报道与节目。列表只保留仍能打开原文页面的材料。"
       },
       "contacts": {
         "heading": "联系方式",
