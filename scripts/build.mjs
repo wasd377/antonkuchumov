@@ -338,13 +338,20 @@ function renderSiteNav(site, lang, relDir, current = "") {
   const t = site.locales[lang];
   const homeHref = hrefTo(relDir, pageRelDir(site, lang, ""));
   const papersHref = hrefTo(relDir, pageRelDir(site, lang, "papers"));
-  const navOrder = ["profile", "projects", "youtube", "awards", "education", "publications", "contacts"];
+  const pressHref = hrefTo(relDir, pageRelDir(site, lang, "press"));
+  const navOrder = ["profile", "projects", "youtube", "awards", "education", "publications", "press", "contacts"];
   const links = navOrder.map((key) => {
     if (key === "publications") {
       if (current === "papers") {
         return `<span class="sg-accent">${escHtml(t.nav[key])}</span>`;
       }
       return `<a class="sg-link" href="${escHtml(papersHref)}">${escHtml(t.nav[key])}</a>`;
+    }
+    if (key === "press") {
+      if (current === "press") {
+        return `<span class="sg-accent">${escHtml(t.nav[key])}</span>`;
+      }
+      return `<a class="sg-link" href="${escHtml(pressHref)}">${escHtml(t.nav[key])}</a>`;
     }
     const homeBase = homeHref.endsWith("/") || homeHref === "./" ? homeHref : `${homeHref}/`;
     const href = relDir === pageRelDir(site, lang, "") ? `#${key}` : `${homeBase}#${key}`;
@@ -353,7 +360,17 @@ function renderSiteNav(site, lang, relDir, current = "") {
   return `<span class="sg-label">${escHtml(t.navLabel)}</span> ` + links.join(' <span class="ascii-sep" aria-hidden="true">|</span> ');
 }
 
-function renderHomepage(site, papers, lang) {
+function renderPressItem(item, lang) {
+  return `            <li>
+              <span class="sg-bullet" aria-hidden="true">*</span>
+              <div>
+                <a class="sg-link" href="${escHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escHtml(item.title[lang])}</a> <span class="sg-count">(${item.year})</span>
+                <div class="sg-note">${escHtml(item.outlet[lang])}</div>
+              </div>
+            </li>`;
+}
+
+function renderHomepage(site, papers, pressItems, lang) {
   const t = site.locales[lang];
   const relDir = pageRelDir(site, lang, "");
   const rootPrefix = rootPrefixFor(relDir);
@@ -472,6 +489,10 @@ function renderHomepage(site, papers, lang) {
     })
     .join("\n");
 
+  const featuredPress = pressItems.filter((item) => item.featured).slice(0, 8);
+  const pressHtml = featuredPress.map((item) => renderPressItem(item, lang)).join("\n");
+  const pressArchiveHref = hrefTo(relDir, pageRelDir(site, lang, "press"));
+
   const profiles = buildAuthorProfilesList(site);
   const profilesRow = profiles.length
     ? `\n          <div class="sg-contacts-row sg-profiles-row">
@@ -553,6 +574,15 @@ ${papersHtml}
           <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
         </section>
 
+        <section class="sg-section" id="press">
+          <h2 class="sg-heading">${escHtml(t.press.heading)}</h2>
+          <ul class="sg-list">
+${pressHtml}
+          </ul>
+          <div class="sg-note">${asciiBracketSpan(`<a class="sg-link" href="${escHtml(pressArchiveHref)}">${escHtml(t.press.archiveLink)}</a>`)}</div>
+          <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
+        </section>
+
         <section class="sg-section" id="contacts">
           <h2 class="sg-heading">${escHtml(t.contacts.heading)}</h2>
           <div class="sg-contacts-row">
@@ -562,6 +592,73 @@ ${papersHtml}
           </div>${profilesRow}
         </section>
       </div>
+    </main>
+
+${renderFooter(site, lang)}
+  </div>
+</body>
+</html>
+`;
+}
+
+function renderPressArchive(site, pressItems, lang) {
+  const t = site.locales[lang];
+  const subPath = "press";
+  const relDir = pageRelDir(site, lang, subPath);
+  const homeHref = hrefTo(relDir, pageRelDir(site, lang, ""));
+  const canonicalUrl = absUrl(site, relDir);
+
+  const navHtml = renderSiteNav(site, lang, relDir, "press");
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: t.press.archiveHeading,
+    description: t.press.archiveDescription,
+    url: canonicalUrl,
+    inLanguage: site.langMeta[lang].htmlLang,
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: pressItems.map((item, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        url: item.url,
+        name: item.title[lang],
+      })),
+    },
+  };
+
+  const head = renderHead({
+    site,
+    lang,
+    relDir,
+    subPath,
+    title: t.press.archiveTitle,
+    description: t.press.archiveDescription,
+    keywords: t.metaKeywords,
+    ogType: "website",
+    jsonLd,
+  });
+
+  const listHtml = pressItems.map((item) => renderPressItem(item, lang)).join("\n");
+
+  return `${head}
+<body>
+  <div class="sg-page">
+${renderHeader({ site, lang, relDir, subPath, navHtml, homeHref })}
+
+    <main class="sg-article">
+      <header class="sg-paper-header">
+        <h1 class="sg-page-title">${escHtml(t.press.archiveHeading)}</h1>
+        <p class="sg-para">${escHtml(t.press.archiveIntro)}</p>
+        <div class="ascii-divider" aria-hidden="true">${ASCII_DASHES}</div>
+      </header>
+
+      <section aria-label="${escHtml(t.press.heading)}">
+        <ul class="sg-list">
+${listHtml}
+        </ul>
+      </section>
     </main>
 
 ${renderFooter(site, lang)}
@@ -946,6 +1043,7 @@ function buildSitemap(site, papers) {
   const groups = [
     { subPath: "", priority: "1.0" },
     { subPath: "papers", priority: "0.9" },
+    { subPath: "press", priority: "0.8" },
     ...papers.map((paper) => ({ subPath: `papers/${paper.slug}`, priority: "0.9" })),
   ];
 
@@ -1003,18 +1101,27 @@ function main() {
     .map((f) => readJson(path.join(PAPERS_DIR, f)))
     .sort((a, b) => (a.order ?? 999) - (b.order ?? 999) || b.year - a.year);
 
+  const pressItems = readJson(path.join(DATA_DIR, "press.json")).items
+    .slice()
+    .sort((a, b) => b.year - a.year);
+
   const generated = [];
 
   for (const lang of site.languages) {
     const homeDir = pageRelDir(site, lang, "");
     const homeOut = path.join(ROOT, homeDir, "index.html");
-    writeFileEnsureDir(homeOut, renderHomepage(site, papers, lang));
+    writeFileEnsureDir(homeOut, renderHomepage(site, papers, pressItems, lang));
     generated.push(path.relative(ROOT, homeOut));
 
     const archiveDir = pageRelDir(site, lang, "papers");
     const archiveOut = path.join(ROOT, archiveDir, "index.html");
     writeFileEnsureDir(archiveOut, renderPapersArchive(site, papers, lang));
     generated.push(path.relative(ROOT, archiveOut));
+
+    const pressDir = pageRelDir(site, lang, "press");
+    const pressOut = path.join(ROOT, pressDir, "index.html");
+    writeFileEnsureDir(pressOut, renderPressArchive(site, pressItems, lang));
+    generated.push(path.relative(ROOT, pressOut));
 
     for (const paper of papers) {
       const paperDir = pageRelDir(site, lang, `papers/${paper.slug}`);

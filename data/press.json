@@ -1,0 +1,352 @@
+{
+  "items": [
+    {
+      "id": "moskvich-mag-2024",
+      "year": 2024,
+      "featured": true,
+      "url": "https://moskvichmag.ru/lyudi/turnik-vas-nikogda-ne-osudit-soosnovatel-street-workout-anton-kuchumov/",
+      "outlet": { "ru": "Москвич Mag", "en": "Moskvich Mag", "zh": "Moskvich Mag" },
+      "title": {
+        "ru": "«Турник вас никогда не осудит»",
+        "en": "The pull-up bar will never judge you",
+        "zh": "单杠永远不会评判你"
+      }
+    },
+    {
+      "id": "nb-forum-2021",
+      "year": 2021,
+      "featured": true,
+      "url": "https://nb-forum.ru/interview/osobennosti-i-oshibki-sotsialnogo-biznesa-kak-za-10-let-uvelichit-oborot-v-1000-raz",
+      "outlet": { "ru": "NB Forum", "en": "NB Forum", "zh": "NB Forum" },
+      "title": {
+        "ru": "Особенности и ошибки социального бизнеса: как за 10 лет увеличить оборот в 1000 раз",
+        "en": "Social business mistakes: growing turnover 1,000-fold in 10 years",
+        "zh": "社会企业的特点与失误：十年间营业额增长一千倍"
+      }
+    },
+    {
+      "id": "nb-forum-2019",
+      "year": 2019,
+      "featured": true,
+      "url": "https://nb-forum.ru/stories/workout-pobeda-nad-samim-soboi",
+      "outlet": { "ru": "NB Forum", "en": "NB Forum", "zh": "NB Forum" },
+      "title": {
+        "ru": "WorkOut: победа над самим собой",
+        "en": "WorkOut: a victory over yourself",
+        "zh": "WorkOut：战胜自己"
+      }
+    },
+    {
+      "id": "challenger-2019",
+      "year": 2019,
+      "featured": true,
+      "url": "https://the-challenger.ru/sport-2/equip-move-sport-2/nash-vybor-besplatnoe-prilozhenie-sotka-redaktsiya-probuet-spravitsya-so-stodnevnym-vorkautom/",
+      "outlet": { "ru": "The Challenger", "en": "The Challenger", "zh": "The Challenger" },
+      "title": {
+        "ru": "Наш выбор: бесплатное приложение SOTKA",
+        "en": "Our pick: the free SOTKA app",
+        "zh": "我们的选择：免费应用 SOTKA"
+      }
+    },
+    {
+      "id": "iguides-2019",
+      "year": 2019,
+      "featured": false,
+      "url": "https://www.iguides.ru/main/gadgets/sotka_besplatnyy_100_dnevnyy_vorkaut_kotoryy_izmenit_tebya/",
+      "outlet": { "ru": "iGuides", "en": "iGuides", "zh": "iGuides" },
+      "title": {
+        "ru": "SOTKA: бесплатный 100-дневный воркаут, который изменит тебя",
+        "en": "SOTKA: a free 100-day workout that will change you",
+        "zh": "SOTKA：会改变你的免费百日街头健身"
+      }
+    },
+    {
+      "id": "vedomosti-2018",
+      "year": 2018,
+      "featured": true,
+      "url": "https://www.vedomosti.ru/partner/articles/2018/10/05/782343-mozhno-zarabotat",
+      "outlet": { "ru": "Ведомости", "en": "Vedomosti", "zh": "Vedomosti" },
+      "title": {
+        "ru": "Можно ли заработать миллион, делая жизнь лучше",
+        "en": "Can you earn a million by making life better",
+        "zh": "让生活变得更好，能否赚到一百万"
+      }
+    },
+    {
+      "id": "lifehacker-2018",
+      "year": 2018,
+      "featured": true,
+      "url": "https://lifehacker.ru/trenirovki-workaut/",
+      "outlet": { "ru": "Лайфхакер", "en": "Lifehacker", "zh": "Lifehacker" },
+      "title": {
+        "ru": "«Воркаут — это не просто занятия на турниках»",
+        "en": "Workout is more than training on pull-up bars",
+        "zh": "街头健身不只是在单杠上训练"
+      }
+    },
+    {
+      "id": "360-2018",
+      "year": 2018,
+      "featured": false,
+      "url": "https://360.ru/news/zdorove/pjat-prichin-vljubitsja-v-fitnes-gorodskih-ulits/",
+      "outlet": { "ru": "360", "en": "360", "zh": "360" },
+      "title": {
+        "ru": "Пять причин влюбиться в фитнес городских улиц",
+        "en": "Five reasons to fall for street fitness",
+        "zh": "爱上街头健身的五个理由"
+      }
+    },
+    {
+      "id": "mediametrics-2018",
+      "year": 2018,
+      "featured": false,
+      "url": "https://radio.mediametrics.ru/vzrosliy_razgovor/55247/",
+      "outlet": { "ru": "Радио Медиаметрикс", "en": "Mediametrics Radio", "zh": "Mediametrics 电台" },
+      "title": {
+        "ru": "ВоркАут: фитнес городских улиц или физкультура XXI века",
+        "en": "WorkOut: street fitness or physical culture of the 21st century",
+        "zh": "WorkOut：街头健身还是二十一世纪的体育课"
+      }
+    },
+    {
+      "id": "ria-2017",
+      "year": 2017,
+      "featured": true,
+      "url": "https://ria.ru/20171101/1507930896.html",
+      "outlet": { "ru": "РИА Новости", "en": "RIA Novosti", "zh": "俄新社" },
+      "title": {
+        "ru": "«Колян, толкни Землю к лету»: воркаутеры о крепких мышцах без тренажеров",
+        "en": "Workout athletes on strong muscles without gym machines",
+        "zh": "街头健身者谈不靠器械练出结实肌肉"
+      }
+    },
+    {
+      "id": "rg-2017",
+      "year": 2017,
+      "featured": false,
+      "url": "https://rg.ru/2017/10/11/chto-takoe-kurs-stodnevnogo-vorkauta-i-gde-ego-projti.html",
+      "outlet": { "ru": "Российская газета", "en": "Rossiyskaya Gazeta", "zh": "俄罗斯报" },
+      "title": {
+        "ru": "Что такое курс стодневного воркаута и где его пройти",
+        "en": "What the 100-day workout course is and where to take it",
+        "zh": "什么是百日街头健身课程，在哪里参加"
+      }
+    },
+    {
+      "id": "lifehacker-2017",
+      "year": 2017,
+      "featured": false,
+      "url": "https://lifehacker.ru/100-days-workout/",
+      "outlet": { "ru": "Лайфхакер", "en": "Lifehacker", "zh": "Lifehacker" },
+      "title": {
+        "ru": "Как прокачать своё тело за 100 дней",
+        "en": "How to build your body in 100 days",
+        "zh": "如何在一百天里练出身体"
+      }
+    },
+    {
+      "id": "les-2017",
+      "year": 2017,
+      "featured": true,
+      "url": "https://les.media/articles/163274-podem-perevorot",
+      "outlet": { "ru": "LES", "en": "LES", "zh": "LES" },
+      "title": {
+        "ru": "Подъём-переворот",
+        "en": "Muscle-up",
+        "zh": "借力上杠"
+      }
+    },
+    {
+      "id": "youtube-hobbies-2017",
+      "year": 2017,
+      "featured": false,
+      "url": "https://www.youtube.com/watch?v=3kyh8U67KsA",
+      "outlet": { "ru": "Увлечения Онлайн", "en": "Uvlecheniya Online", "zh": "爱好在线" },
+      "title": {
+        "ru": "Уличный воркаут как субкультура и образ жизни",
+        "en": "Street workout as a subculture and a way of life",
+        "zh": "街头健身作为一种亚文化与生活方式"
+      }
+    },
+    {
+      "id": "championat-2017",
+      "year": 2017,
+      "featured": false,
+      "url": "https://news.rambler.ru/other/36937416-priyti-v-formu-za-100-dney-dostupnyy-fitnes-vorkaut/",
+      "outlet": { "ru": "Чемпионат", "en": "Championat", "zh": "Championat" },
+      "title": {
+        "ru": "Прийти в форму за 100 дней. Доступный фитнес. Воркаут",
+        "en": "Get in shape in 100 days: accessible workout fitness",
+        "zh": "一百天恢复状态：人人可及的街头健身"
+      }
+    },
+    {
+      "id": "bizgaz-2017",
+      "year": 2017,
+      "featured": false,
+      "url": "https://bizgaz.ru/2017/04/19/geroi-s-anton-kuchumov-socialnym-predprinimatelyam-ne-hvataet-upravlencheskih-kompetenciy.html",
+      "outlet": { "ru": "Бизнес-газета", "en": "Biznes-gazeta", "zh": "商业报" },
+      "title": {
+        "ru": "Герои «S». Антон Кучумов: социальным предпринимателям не хватает управленческих компетенций",
+        "en": "Heroes of S: social entrepreneurs lack management skills",
+        "zh": "S英雄：社会企业家缺少管理能力"
+      }
+    },
+    {
+      "id": "village-2016",
+      "year": 2016,
+      "featured": false,
+      "url": "https://www.the-village.ru/service-shopping/the-village-guide/247652-workout",
+      "outlet": { "ru": "The Village", "en": "The Village", "zh": "The Village" },
+      "title": {
+        "ru": "Все на выход: как начать заниматься воркаутом прямо сейчас",
+        "en": "Everyone outside: how to start workout training now",
+        "zh": "全体出门：如何立刻开始街头健身"
+      }
+    },
+    {
+      "id": "timeout-2016",
+      "year": 2016,
+      "featured": false,
+      "url": "https://www.timeout.ru/msk/feature/460514",
+      "outlet": { "ru": "Time Out", "en": "Time Out", "zh": "Time Out" },
+      "title": {
+        "ru": "Что такое «стодневка» WorkOut и зачем она вам нужна",
+        "en": "What the WorkOut 100-day challenge is and why you need it",
+        "zh": "什么是 WorkOut 百日挑战，为什么需要它"
+      }
+    },
+    {
+      "id": "youtube-egorievsk-2016",
+      "year": 2016,
+      "featured": false,
+      "url": "https://www.youtube.com/watch?v=Xl0UlFFpexc",
+      "outlet": { "ru": "Телевидение Егорьевска", "en": "Egorievsk Television", "zh": "叶戈里耶夫斯克电视台" },
+      "title": {
+        "ru": "Спортивная программа «Пульс». Воркаут",
+        "en": "Sports program Pulse: workout",
+        "zh": "体育节目《脉搏》：街头健身"
+      }
+    },
+    {
+      "id": "moscow-times-2015",
+      "year": 2015,
+      "featured": false,
+      "url": "https://www.themoscowtimes.com/2015/09/04/participants-in-workout-street-fitness-see-moscow-as-their-playground-a49356",
+      "outlet": { "ru": "The Moscow Times", "en": "The Moscow Times", "zh": "The Moscow Times" },
+      "title": {
+        "ru": "Participants in Workout Street Fitness See Moscow as Their Playground",
+        "en": "Participants in Workout Street Fitness See Moscow as Their Playground",
+        "zh": "街头健身爱好者把莫斯科当作训练场"
+      }
+    },
+    {
+      "id": "m24-2015",
+      "year": 2015,
+      "featured": false,
+      "url": "https://www.m24.ru/shows1/16/90855",
+      "outlet": { "ru": "Москва 24", "en": "Moscow 24", "zh": "莫斯科24" },
+      "title": {
+        "ru": "«Стиль жизни»: фитнес городских улиц",
+        "en": "Lifestyle: street fitness",
+        "zh": "《生活方式》：街头健身"
+      }
+    },
+    {
+      "id": "saratov-news-2015",
+      "year": 2015,
+      "featured": false,
+      "url": "https://novosti-saratova.ru/anton-kuchumov-myi-sobiraemsya-prodvinut-workout-v-shkolyi/",
+      "outlet": { "ru": "Новости Саратова", "en": "Saratov News", "zh": "萨拉托夫新闻" },
+      "title": {
+        "ru": "Антон Кучумов: мы собираемся продвинуть WorkOut в школы",
+        "en": "Anton Kuchumov: we plan to bring WorkOut into schools",
+        "zh": "安东·库丘莫夫：我们准备把 WorkOut 推进学校"
+      }
+    },
+    {
+      "id": "nversia-2015",
+      "year": 2015,
+      "featured": false,
+      "url": "https://nversia.ru/news/odin-iz-osnovateley-rossiyskogo-parkura-priehal-na-turnir-v-saratov/",
+      "outlet": { "ru": "Версия-Саратов", "en": "Versiya-Saratov", "zh": "萨拉托夫视角" },
+      "title": {
+        "ru": "Один из основателей российского паркура приехал на турнир в Саратов",
+        "en": "One of the founders of Russian parkour came to a tournament in Saratov",
+        "zh": "俄罗斯跑酷创始人之一来到萨拉托夫参加比赛"
+      }
+    },
+    {
+      "id": "village-2014",
+      "year": 2014,
+      "featured": false,
+      "url": "https://www.the-village.ru/city/situation/163961-fitnes-na-turnichke-deshevaya-msk",
+      "outlet": { "ru": "The Village", "en": "The Village", "zh": "The Village" },
+      "title": {
+        "ru": "Как прийти в форму без спортзала",
+        "en": "How to get in shape without a gym",
+        "zh": "不去健身房如何恢复状态"
+      }
+    },
+    {
+      "id": "nb-forum-2014",
+      "year": 2014,
+      "featured": false,
+      "url": "https://nb-forum.ru/interesting/stories/fitness-goroskih-ulits.html",
+      "outlet": { "ru": "NB Forum", "en": "NB Forum", "zh": "NB Forum" },
+      "title": {
+        "ru": "Фитнес городских улиц",
+        "en": "Street fitness",
+        "zh": "街头健身"
+      }
+    },
+    {
+      "id": "youtube-avtoradio-2014",
+      "year": 2014,
+      "featured": false,
+      "url": "https://www.youtube.com/watch?v=5MHlmlSmR3g",
+      "outlet": { "ru": "Авторадио", "en": "Avtoradio", "zh": "汽车电台" },
+      "title": {
+        "ru": "Workout: как накачать мышцы?",
+        "en": "Workout: how to build muscle?",
+        "zh": "Workout：如何练出肌肉？"
+      }
+    },
+    {
+      "id": "smallbusiness-2013",
+      "year": 2013,
+      "featured": false,
+      "url": "https://www.smallbusiness.ru/interview/anton_kuchumov_esli_vy_davno_hoteli_izmenit_svoyu_zhizn_k_luchshemu_to_pochemu_by_ne_nachat_pryamo_sei.html",
+      "outlet": { "ru": "SmallBusiness.ru", "en": "SmallBusiness.ru", "zh": "SmallBusiness.ru" },
+      "title": {
+        "ru": "Если вы давно хотели изменить свою жизнь к лучшему, то почему бы не начать прямо сейчас?",
+        "en": "If you have long wanted to change your life, why not start now?",
+        "zh": "如果早就想改变生活，为什么不现在开始？"
+      }
+    },
+    {
+      "id": "village-2013",
+      "year": 2013,
+      "featured": false,
+      "url": "https://www.the-village.ru/business/svoemesto/150583-voraut",
+      "outlet": { "ru": "The Village", "en": "The Village", "zh": "The Village" },
+      "title": {
+        "ru": "WorkOut: как клуб по интересам начал продавать снаряды для уличной гимнастики",
+        "en": "WorkOut: how a hobby club began selling street-training gear",
+        "zh": "WorkOut：兴趣社团如何开始销售街头训练器材"
+      }
+    },
+    {
+      "id": "hh-2012",
+      "year": 2012,
+      "featured": false,
+      "url": "https://hh.ru/article/12862",
+      "outlet": { "ru": "HH.ru", "en": "HH.ru", "zh": "HH.ru" },
+      "title": {
+        "ru": "Антон Кучумов, 24 года, координатор проекта WorkOut",
+        "en": "Anton Kuchumov, 24, coordinator of the WorkOut project",
+        "zh": "安东·库丘莫夫，24岁，WorkOut 项目协调人"
+      }
+    }
+  ]
+}

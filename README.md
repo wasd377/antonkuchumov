@@ -6,7 +6,7 @@
 
 ## Возможности для международной индексации
 
-- **Статические языковые версии без JS-перевода:** главная страница (`/`, `/en/`, `/zh/`), каталог публикаций (`/papers/`, `/en/papers/`, `/zh/papers/`) и отдельные страницы каждой статьи (`/papers/<slug>/`, `/en/papers/<slug>/`, `/zh/papers/<slug>/`) со взаимными тегами `hreflang` (`ru`, `en`, `zh-Hans`, `x-default`) и `canonical`.
+- **Статические языковые версии без JS-перевода:** главная страница (`/`, `/en/`, `/zh/`), каталог публикаций (`/papers/`, `/en/papers/`, `/zh/papers/`), каталог прессы (`/press/`, `/en/press/`, `/zh/press/`) и отдельные страницы каждой статьи (`/papers/<slug>/`, `/en/papers/<slug>/`, `/zh/papers/<slug>/`) со взаимными тегами `hreflang` (`ru`, `en`, `zh-Hans`, `x-default`) и `canonical`.
 - **Академические метаданные:** Highwire Press (`citation_title`, `citation_author`, `citation_journal_title`, `citation_publication_date`, `citation_issn`, `citation_doi`, `citation_abstract_html_url`, `citation_public_url`), Dublin Core (`DC.*`) и Schema.org JSON-LD (`Person`, `CollectionPage`, `ScholarlyArticle` со связями `translationOfWork` / `workTranslation` и `sameAs` на журнал/DOI).
 - **Инструменты цитирования:** готовый блок **Цитирование** на каждой странице — копирование в один клик в форматах **APA**, **BibTeX**, **RIS**, **ГОСТ** и скачивание файла `citation.ris` для Zotero / Mendeley / EndNote.
 - **Оптимизация под Китай и Baidu:** убраны блокируемые в Китае запросы к Google Fonts, добавлен CJK-стек шрифтов для `zh-Hans`, `meta keywords`, `sitemap.xml` (с `xhtml:link` для `hreflang`) и `robots.txt`.
@@ -15,8 +15,9 @@
 
 - `data/site.json` — конфиг сайта (`siteUrl`, профили ORCID/Google Scholar/eLIBRARY, тексты главной и интерфейса на RU / EN / ZH).
 - `data/papers/*.json` — библиографические данные, ссылки на журналы, расширенные структурированные аннотации, ключевые слова и основные выводы по каждой статье. DOI указывается только если он резолвится.
+- `data/press.json` — живые публикации СМИ, эфиры и телесюжеты для раздела «Пресса обо мне»: издание, заголовок, год и внешняя ссылка на RU / EN / ZH.
 - `docs/preprint-to-paper-pages.md` — правила превращения авторского препринта в страницу статьи: что можно публиковать, как проверять DOI и чего нельзя делать из‑за договоров с журналами.
-- `scripts/build.mjs` — генератор на стандартном Node.js (без `node_modules`), собирающий все статические HTML-страницы, `citation.ris`, `sitemap.xml` и `robots.txt`.
+- `scripts/build.mjs` — генератор на стандартном Node.js (без `node_modules`), собирающий все статические HTML-страницы, страницы прессы, `citation.ris`, `sitemap.xml` и `robots.txt`.
 - `styles.css`, `app.js`, `fixedsys.woff2`, `avatar.jpg`, `ru.gif`, `us.gif`, `cn.gif` — оформление и статические ассеты. Флаги взяты из репозитория StreetWorkoutSU (`frontend/web/img/flags2/`), того же набора, что показывает workout.su. Таблицы, рамки и остальные блоки страниц собираются из тех же ASCII-символов, что и верхнее меню.
 
 ## Как добавить новую статью

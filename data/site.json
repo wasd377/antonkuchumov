@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://wasd377.github.io/antonkuchumov",
-  "assetVersion": "46",
+  "assetVersion": "47",
   "defaultLang": "ru",
   "xDefaultLang": "en",
   "languages": ["ru", "en", "zh"],
@@ -78,6 +78,7 @@
         "SOTKA",
         "Street Workout",
         "научные публикации",
+        "пресса",
         "подтягивания на перекладине",
         "резиновые петли",
         "подводящие упражнения",
@@ -94,6 +95,7 @@
         "awards": "Награды",
         "education": "Образование",
         "publications": "Публикации",
+        "press": "Пресса",
         "contacts": "Контакты"
       },
       "profile": {
@@ -236,6 +238,14 @@
         "archiveDescription": "Статьи Антона Кучумова о подтягиваниях: расширенные аннотации на русском, английском и китайском, ключевые слова и ссылки на журналы.",
         "archiveIntro": "Рецензируемые научные статьи по методике силовой подготовки и обучению подтягиваниям на высокой перекладине. На сайте размещены расширенные структурированные аннотации, ключевые слова, основные выводы и ссылки на официальные выпуски журналов на русском, английском и китайском языках."
       },
+      "press": {
+        "heading": "Пресса обо мне",
+        "archiveLink": "полный список",
+        "archiveTitle": "Пресса обо мне :: Антон Кучумов",
+        "archiveHeading": "Пресса обо мне",
+        "archiveDescription": "Публикации СМИ, эфиры и телесюжеты об Антоне Кучумове, Street Workout и SOTKA.",
+        "archiveIntro": "Интервью, репортажи и эфиры, в которых говорится об Антоне Кучумове, движении Street Workout, программе SOTKA и социальном бизнесе проекта. В списке только материалы с рабочей ссылкой на саму публикацию."
+      },
       "contacts": {
         "heading": "Контакты",
         "emailLabel": "E-mail:",
@@ -310,6 +320,7 @@
         "awards": "Awards",
         "education": "Education",
         "publications": "Publications",
+        "press": "Press",
         "contacts": "Contacts"
       },
       "profile": {
@@ -452,6 +463,14 @@
         "archiveDescription": "Anton Kuchumov's papers on pull-up training: extended abstracts in English, Chinese, and Russian, with keywords, journal links, and citations.",
         "archiveIntro": "Peer-reviewed Russian sports science publications indexed for international researchers. Each entry provides an extended structured abstract, keywords, key findings, a direct link to the official journal page, and one-click APA, BibTeX, and RIS citations."
       },
+      "press": {
+        "heading": "Press about me",
+        "archiveLink": "full list",
+        "archiveTitle": "Press about me :: Anton Kuchumov",
+        "archiveHeading": "Press about me",
+        "archiveDescription": "News stories, radio broadcasts, and TV reports about Anton Kuchumov, Street Workout, and SOTKA.",
+        "archiveIntro": "Interviews, reports, and broadcasts about Anton Kuchumov, the Street Workout movement, the SOTKA program, and the project's social business. The list includes only pieces whose original page still opens."
+      },
       "contacts": {
         "heading": "Contacts",
         "emailLabel": "E-mail:",
@@ -526,6 +545,7 @@
         "awards": "荣誉",
         "education": "教育",
         "publications": "学术论文",
+        "press": "媒体报道",
         "contacts": "联系"
       },
       "profile": {
@@ -667,6 +687,14 @@
         "archiveHeading": "学术论文（中文扩展摘要与期刊索引）",
         "archiveDescription": "安东·库丘莫夫关于引体向上训练的论文目录：中文扩展摘要、关键词、官方期刊链接，以及 APA、BibTeX 与 RIS 引用格式。",
         "archiveIntro": "以下为发表于俄罗斯国家级同行评审体育期刊（VAK 核心目录）的论文中文扩展结构化摘要、关键词与结论索引，并提供官方期刊直达链接以及 APA、BibTeX、RIS 与 GOST 一键引用导出。"
+      },
+      "press": {
+        "heading": "媒体报道",
+        "archiveLink": "完整列表",
+        "archiveTitle": "媒体报道 :: 安东·库丘莫夫 (Anton Kuchumov)",
+        "archiveHeading": "媒体报道",
+        "archiveDescription": "关于安东·库丘莫夫、Street Workout 与 SOTKA 的新闻报道、广播与电视节目。",
+        "archiveIntro": "这里收录谈论安东·库丘莫夫、Street Workout 运动、SOTKA 课程及其社会企业的访谈、报道与节目。列表只保留仍能打开原文页面的材料。"
       },
       "contacts": {
         "heading": "联系方式",
