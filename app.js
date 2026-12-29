@@ -66,6 +66,7 @@
     .forEach(function (widget) {
       var tabs = Array.prototype.slice.call(widget.querySelectorAll("[data-cite-tab]"));
       var panels = Array.prototype.slice.call(widget.querySelectorAll("[data-cite-panel]"));
+      var copyBtn = widget.querySelector("[data-copy-target]");
 
       tabs.forEach(function (tab) {
         tab.addEventListener("click", function () {
@@ -80,6 +81,7 @@
             p.classList.toggle("is-active", active);
             p.hidden = !active;
           });
+          if (copyBtn) copyBtn.setAttribute("data-copy-target", "cite-" + fmt);
         });
       });
     });

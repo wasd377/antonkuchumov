@@ -596,7 +596,13 @@ button {
   align-items: baseline;
   justify-content: flex-end;
   gap: 4px 10px;
-  margin-bottom: 6px;
+  margin-left: auto;
+}
+
+.sg-cite-download {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 6px;
 }
 
 .sg-cite-code {
@@ -624,6 +630,12 @@ button {
 
 .sg-footer-quote {
   color: var(--sg-text);
+}
+
+@media (max-width: 559px) {
+  .sg-cite-head .sg-heading {
+    flex: 1 0 100%;
+  }
 }
 
 @media (min-width: 560px) {

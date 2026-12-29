@@ -984,14 +984,11 @@ ${p.references.map((ref) => `            <li>${escHtml(ref)}</li>`).join("\n")}
   const citePanelsHtml = citeOrder
     .map(
       (fmt, idx) => `          <div role="tabpanel" id="cite-panel-${fmt}" aria-labelledby="cite-tab-${fmt}" class="sg-cite-panel${idx === 0 ? " is-active" : ""}" data-cite-panel="${fmt}"${idx === 0 ? "" : " hidden"}>
-            <div class="sg-cite-bar">
-              ${asciiBracketSpan(`<button type="button" class="sg-link sg-inline-btn" data-copy-target="cite-${fmt}" data-label="${escHtml(ui.copy)}" data-copied="${escHtml(ui.copied)}">${escHtml(ui.copy)}</button>`)}${
-                fmt === "ris"
-                  ? ` ${asciiBracketSpan(`<a class="sg-link" href="${escHtml(risHref)}" download="${escHtml(paper.slug)}.ris">${escHtml(ui.downloadRis)}</a>`)}`
-                  : ""
-              }
-            </div>
-            <pre class="sg-cite-code" id="cite-${fmt}">${escHtml(citations[fmt])}</pre>
+            <pre class="sg-cite-code" id="cite-${fmt}">${escHtml(citations[fmt])}</pre>${
+              fmt === "ris"
+                ? `\n            <div class="sg-cite-download">${asciiBracketSpan(`<a class="sg-link" href="${escHtml(risHref)}" download="${escHtml(paper.slug)}.ris">${escHtml(ui.downloadRis)}</a>`)}</div>`
+                : ""
+            }
           </div>`
     )
     .join("\n");
@@ -1022,6 +1019,9 @@ ${abstractHtml}
             <h2 class="sg-heading">${escHtml(ui.citeHeading)}</h2>
             <div class="sg-cite-tabs" role="tablist" aria-label="${escHtml(ui.citeHeading)}">
               ${citeTabsHtml}
+            </div>
+            <div class="sg-cite-bar">
+              ${asciiBracketSpan(`<button type="button" class="sg-link sg-inline-btn" data-copy-target="cite-${citeOrder[0]}" data-label="${escHtml(ui.copy)}" data-copied="${escHtml(ui.copied)}">${escHtml(ui.copy)}</button>`)}
             </div>
           </div>
 ${citePanelsHtml}
